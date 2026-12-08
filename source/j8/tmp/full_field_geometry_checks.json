@@ -1,0 +1,13 @@
+{
+  "scope": "Component check against independent coordinate Christoffel/curvature KK assembler; genuinely curved base, nonzero F2, variable rho",
+  "checks": {
+    "M": 117,
+    "omega": 108,
+    "beta": 12,
+    "R11": 81
+  },
+  "max_error_bound": 1e-09,
+  "passed": true,
+  "fields": "R_h=constant sectional2/7,F2_01=3/8,logrho=x0/3+x0\u00b2/5",
+  "DAG_nodes": 2153
+}

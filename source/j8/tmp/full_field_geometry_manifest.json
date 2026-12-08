@@ -1,0 +1,56 @@
+{
+  "scope": "Field-only geometric jet bridge; full action composition remains separate",
+  "files": [
+    {
+      "filename": "full_field_geometry_dag.py",
+      "bytes": 23135,
+      "sha256": "ff4d82fa19925004a9454765df9caf50c571d22c0170a46cbf9c71faf13618ac"
+    },
+    {
+      "filename": "full_field_geometry_schema.json",
+      "bytes": 805,
+      "sha256": "fc8f5657a40248b44643670df4d2182d62a4eb75bd9a87f9d7a782abfee2c390"
+    },
+    {
+      "filename": "full_field_geometry_checks.py",
+      "bytes": 5399,
+      "sha256": "10a252755716c98eacd33126b8415d7d1c99fdc2d548da32ebf79c73326bf432"
+    },
+    {
+      "filename": "full_field_geometry_checks.json",
+      "bytes": 370,
+      "sha256": "546c3c28470f72033dd055f4bbb2f50e21ba748a6d98db49a9bbdb0e9387bb24"
+    },
+    {
+      "filename": "full_field_geometry_fixed_jet_check.py",
+      "bytes": 2456,
+      "sha256": "a5800c8cc68f4379d89584710cb9ac069ceecaa7696bdba2e07bcb6d5e9fa146"
+    },
+    {
+      "filename": "full_field_geometry_fixed_jet_check.json",
+      "bytes": 386,
+      "sha256": "8ee48fa0a49ef3d325e1e4bb819962ee004c115532042aac4919cc3557216aa9"
+    },
+    {
+      "filename": "full_field_geometry_vertical_flux_check.py",
+      "bytes": 2528,
+      "sha256": "60e2acdcdad7e1610260bab63d0714d68057e8ccac2b927ec57a49a00c34b258"
+    },
+    {
+      "filename": "full_field_geometry_vertical_flux_check.json",
+      "bytes": 467,
+      "sha256": "c913f68b2c79e493e0a8c4e4e6f1cefecb9a835d5ecc85d11076c3ff7f1e6509"
+    }
+  ],
+  "interfaces": [
+    "Geometry.M",
+    "Geometry.omega",
+    "Geometry.R11",
+    "Geometry.G11",
+    "Geometry.covariant_tensor",
+    "Geometry.jet_fixed",
+    "DAG.explicit_sum_indices"
+  ],
+  "normalization": "F2_KK=rho0 F2_h, H3_KK=H3_h/rho0, s=log(rho/rho0), fixedrho0underjets",
+  "index_safety": "Typedlexicalbinders;privateEinstein0or2incidence;literalpublicsums;per-instancecache"
+}

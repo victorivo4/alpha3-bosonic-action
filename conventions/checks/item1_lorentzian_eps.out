@@ -1,0 +1,30 @@
+orientation +1: float arithmetic = real, digits 9.0
+  even float +2123712.0000102925+0.0e+00i   exact (2123712+0j)
+  odd  float -2566079.9999999991+0.0e+00i   exact (-2566080+0j)
+  J8   float -442367.9999897000+0.0e+00i   exact (-442368+0j)
+  F2_F4x7.odd            float +0.000000+0.0e+00i   exact +0   rel. diff 0.0e+00
+  F2x3_F4x5.odd          float -1508400.000000+0.0e+00i   exact -1508400   rel. diff 0.0e+00
+  F2x5_F4x3.odd          float -85608.000000+0.0e+00i   exact -85608   rel. diff 0.0e+00
+  F2x7_F4.odd            float +68184.000000+0.0e+00i   exact +68184   rel. diff 0.0e+00
+  R_F2_F4x5.odd          float +0.000000+0.0e+00i   exact +0   rel. diff 0.0e+00
+  R_F2x3_F4x3.odd        float +2065536.000000+0.0e+00i   exact +2065536   rel. diff 4.5e-16
+  R_F2x5_F4.odd          float -18432.000000+0.0e+00i   exact -18432   rel. diff 0.0e+00
+  Rx2_F2_F4x3.odd        float -27648.000000+0.0e+00i   exact -27648   rel. diff 0.0e+00
+  Rx2_F2x3_F4.odd        float -1179648.000000+0.0e+00i   exact -1179648   rel. diff 0.0e+00
+  Rx3_F2_F4.odd          float -1880064.000000+0.0e+00i   exact -1880064   rel. diff 0.0e+00
+orientation -1: float arithmetic = real, digits 10.0
+  even float +2123712.0000102925+0.0e+00i   exact (2123712+0j)
+  odd  float +2566079.9999999991+0.0e+00i   exact (2566080+0j)
+  J8   float +4689792.0000102930+0.0e+00i   exact (4689792+0j)
+  F2_F4x7.odd            float +0.000000+0.0e+00i   exact +0   rel. diff 0.0e+00
+  F2x3_F4x5.odd          float +1508400.000000+0.0e+00i   exact +1508400   rel. diff 0.0e+00
+  F2x5_F4x3.odd          float +85608.000000+0.0e+00i   exact +85608   rel. diff 0.0e+00
+  F2x7_F4.odd            float -68184.000000+0.0e+00i   exact -68184   rel. diff 0.0e+00
+  R_F2_F4x5.odd          float +0.000000+0.0e+00i   exact +0   rel. diff 0.0e+00
+  R_F2x3_F4x3.odd        float -2065536.000000+0.0e+00i   exact -2065536   rel. diff 4.5e-16
+  R_F2x5_F4.odd          float +18432.000000+0.0e+00i   exact +18432   rel. diff 0.0e+00
+  Rx2_F2_F4x3.odd        float +27648.000000+0.0e+00i   exact +27648   rel. diff 0.0e+00
+  Rx2_F2x3_F4.odd        float +1179648.000000+0.0e+00i   exact +1179648   rel. diff 0.0e+00
+  Rx3_F2_F4.odd          float +1880064.000000+0.0e+00i   exact +1880064   rel. diff 0.0e+00
+largest relative difference on the odd sectors: 4.5e-16
+PASS

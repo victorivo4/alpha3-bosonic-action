@@ -1,0 +1,4 @@
+d f1 = 0: True
+d f3 = H^B ^ f1: True (5 nonzero components of d f3)
+d f3 = 0 (a closed F3) would be: False
+PASS

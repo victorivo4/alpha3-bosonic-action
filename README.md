@@ -1,0 +1,91 @@
+# alpha3-bosonic-action
+
+Companion material for the paper on the complete tree-level bosonic alpha'^3 action of type II string theory:
+both actions as exact machine-readable tables, the evaluators that compute them on any background, the comparison of
+the two independent determinations of the IIB action, and one script per number of the paper.
+
+## The results
+
+* **Type IIA, 1 to 8 fields.** The action is obtained from the one-loop determinant of eleven-dimensional supergravity
+  on a circle (the sum over nonzero windings), computed in a general background with all fluxes (the density J8,
+  `source/j8/`), and written exactly in two complete forms: **C7** (off shell, a complete basis of 450,567 local terms, every coefficient listed, 422,771 of them nonzero) and **C10** (a complete minimal
+  on-shell basis of 108,855 terms, every coefficient listed, 105,559 of them nonzero). Every C7 value equals the J8 density.
+* **Type IIB, 4 to 8 fields, determined by two independent methods, which agree.**
+  1. *T-duality from the IIA action.* The T-duality equations (16 x the T-dualised IIA amplitude minus the exchange
+     diagrams of the lower-field IIB terms) are imposed at 4 to 8 fields, on rows that together see every independent on-shell
+     direction (the number of directions is counted by group theory, `action/basis/`). The complete set of these
+     equations, 4 to 8 fields, has a unique solution: the IIB coefficients.
+  2. *Scattering amplitudes.* The coefficients fixed directly by the IIB tree-level scattering amplitudes, which also
+     give a unique solution.
+
+  The two solutions agree in every class, 4 to 8 fields; no difference was found (`checks/README.md`). 164 classes
+  were compared term by term as exact rationals and 170 through the uniqueness of the solution (on rows taken modulo
+  primes at 4-6 fields, exact at 7 fields), 31 eight-field classes modulo primes, and the parity-odd parts of two
+  eight-field classes (7 coefficients) in floating point, to 4e-11; 29 classes are zero in both. The coefficient of the Lovelock density (the four-Riemann part of
+  eps10 eps10 R^4), which has no four-point amplitude, is fixed by the five-field equations; its status is stated in
+  `checks/README.md`.
+
+| folder | what |
+|---|---|
+| `conventions/` | `CONVENTIONS.md`: fields, normalisations, signs, epsilon, frames, and translations from other conventions. Read this first. |
+| `action/iia/` | the IIA action, exact rationals, one file per sector: **C10** and **C7** (`action/iia/FORMAT.md`) |
+| `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T) (`action/iib/FORMAT.md`) |
+| `action/basis/` | the minimal on-shell basis of the IIB action: the number of independent terms of every class (group-theory count) and the classes with no term, with reasons |
+| `checks/` | the agreement of the two IIB determinations, per number of fields and per class |
+| `source/j8/` | the J8 density (89,966 terms, 173 field-polynomial templates, format, manifest with sha256 sums) from which the IIA tables are written |
+| `tools/` | the evaluators: `C7/J` (IIA) and `iibj` (IIB), with their manuals and tests |
+| `examples/` | one script per number of the paper, with expected output and time (`examples/EXPECTED.md`) |
+| `checking-kit/` | the stored rows of two eight-field IIB sectors (1201 and 2798 columns) and a script that re-solves the T-duality equations on them and recovers the coefficients |
+
+Normalisations in one line each (full statement and signs: `conventions/CONVENTIONS.md`):
+IIA, Delta S = zeta(3) alpha'^3/(384 * 2 kappa_10^2) Int d^10x sqrt|h| rho^-2 J8, with h = e^{-2 phi/3} g_str,
+rho = e^{2 phi/3}, H3 = dB2, F2 = dC1, F4 = dC3 + B2 ^ F2.
+IIB, S = (1/2 kappa^2) Int d^10x sqrt(-g_E) [R + ... + (gamma/768) e^{-3 phi/2} L], gamma = zeta(3) alpha'^3/8, with
+g_E = e^{-phi/2} g_str the Einstein-frame metric (Lorentzian), R its scalar curvature, the Weyl^4 part of L equal
+to 768 W, in the field-redefinition scheme U (a fixed choice of the terms that field redefinitions can change).
+Supersymmetry fixes each supersymmetric invariant up to one overall constant c_w; these constants are kept free (the
+stored values are those of tree level), and no SL(2,Z) relation is imposed.
+
+## Requirements
+
+Python 3 (tested with 3.13), numpy, sympy, mpmath, and a C/C++ compiler (`cc`, `c++`; the evaluators compile their
+kernels on first use). Nothing else; nothing to install. About 1 GiB of memory for the examples.
+
+## How to reproduce each number
+
+From the top of the repository (times on 2 cores; details and expected outputs in `examples/EXPECTED.md`):
+
+| number | command | expected | time |
+|---|---|---|---|
+| evaluator checks (IIA) | `cd tools && python3 -B -m C7.J.gates c7 --black-d0` | ALL PASS | 1.5 min |
+| evaluator check (IIB) | `cd tools && python3 -B tests_iibj/blackbrane.py 1/2` | 8640.000000001863 (= 768 x 180 x a^4) | 25 s |
+| ABJM, delta F_S3 | `cd examples/iia && python3 -B abjm_s3.py c10 3 2` | zeta(3) k^2/(8 pi^2), exact | 13 s |
+| ABJM black brane, delta f | `cd examples/iia && python3 -B abjm_black_brane.py c10 16` | +11 zeta(3) k^2 T^3/(324 pi) | 1 min |
+| black D0, a1 | `cd examples/iia && python3 -B black_d0.py 6` | -12.3753811156665 | 3.6 min |
+| AdS5 x S5, AdS5 x T^{1,1} vacua | `cd examples/iib && python3 -B vacuum_check.py S5` (and `T11`) | 0 (pieces cancel to 1e-15) | 20 s each |
+| D3 black brane x S5, c | `cd examples/iib && python3 -B run_free_energy.py S5 1/2 6 0 6 out.json 4` | 15/8 (1.8750000000118) | 20 s |
+| black brane x T^{1,1}, c | `cd examples/iib && python3 -B run_free_energy.py T11 1/2 6 0 6 out.json 4` | 15/8 (1.875000000012) | 20 s |
+| Lunin-Maldacena, Pilch-Warner | stored: `examples/iib/lm_pw/README.md`; `cd examples/iib/lm_pw && python3 -B pw_one_point.py` | integrals vanish to 1e-9..1e-12 of their pieces; one node to 3.9e-8 | 2.5 min |
+| eight-field IIB coefficients from the T-duality equations | `cd checking-kit && python3 -B check_kit.py` | ALL PASS (1201 and 2798) | 6.5 min |
+| the two IIB determinations agree | `checks/README.md` | 396 classes, no difference found (status: first lines of `checks/README.md`) | (tables) |
+
+## What was verified for this version
+
+* IIA tables: loaded by the evaluator from `action/iia/`; every nonzero coefficient identical to the tables of the
+  computation, and every basis term listed, with coefficient 0 where the computation has none (C7: 382 tables,
+  450,567 basis terms, 422,771 with nonzero coefficient; C10: 790 tables, 108,855 basis terms, 105,559 with nonzero
+  coefficient).
+* IIB tables: the counts of every seven- and eight-field class in `action/basis/minimal_basis_table.tsv` checked
+  against the files; how the files
+  were written and compared with the evaluator's action: `action/iib/README.md`.
+* J8: all 77 files listed in its manifest are present and match their sha256 sums (`source/j8/README.md`).
+* Evaluators, from a clean clone (kernels compiled from scratch): C7/J gates ALL PASS, iibj black brane
+  8640.000000001863, ABJM S^3 exact (zeta(3) k^2/(8 pi^2)); C7/J `check_program --quick` ALL EQUAL (all 422,771
+  terms with nonzero coefficient); iibj unit tests `unit_letters`, `unit_eps`, `selfdual_f5`, `b48_sparse`, `precision_t11` pass.
+* Every example run once; outputs and times in `examples/EXPECTED.md`. Checking kit: both sectors PASS.
+
+`MD5SUMS` lists the md5 of every other file of the repository (`md5sum -c MD5SUMS`).
+
+## License and citation
+
+Code: MIT (`LICENSE`). Data and notes: CC BY 4.0 (`LICENSE-DATA.md`). Cite as in `CITATION.cff`.

@@ -1,0 +1,25 @@
+{
+  "scalar_rank": 1,
+  "vector_rank": 11,
+  "form2_rank": 55,
+  "form3_rank": 165,
+  "symmetric2_rank": 66,
+  "spinor_rank": 32,
+  "vector_spinor_rank": 352,
+  "weighted_supergravity_rank": 0,
+  "Clifford_words_exactly_matching_independent_matrices": 493,
+  "ordered_noncommuting_spinor_trace": true,
+  "mixed_state_four_factor_trace": [
+    [
+      2016,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "mixed_state_reduced_records": 4,
+  "ordered_two_derivative_Leibniz_rule": true,
+  "scope": "Generic exact tensor/Clifford trace and Leibniz layer. Not full field substitution or the completed local action."
+}

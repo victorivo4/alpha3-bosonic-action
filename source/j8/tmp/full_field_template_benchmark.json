@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "M",
+    "derivatives": 8,
+    "seconds": 0.09149849499954144,
+    "nodes": 10225,
+    "reachable": 3756,
+    "branches": 1,
+    "max_rss_kib": 27072
+  },
+  {
+    "kind": "A",
+    "derivatives": 7,
+    "seconds": 0.27585833400371484,
+    "nodes": 38744,
+    "reachable": 9292,
+    "branches": 1,
+    "max_rss_kib": 67492
+  },
+  {
+    "kind": "B",
+    "derivatives": 6,
+    "seconds": 0.4812463510024827,
+    "nodes": 78138,
+    "reachable": 8905,
+    "branches": 1,
+    "max_rss_kib": 121504
+  }
+]

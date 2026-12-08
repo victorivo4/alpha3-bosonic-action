@@ -1,0 +1,30 @@
+{
+  "status": "Complete fixed conformal conversion with separate constant circle-anchor exponents; not completed action",
+  "files": [
+    {
+      "path": "tmp/full_field_conformal_checks.json",
+      "bytes": 983,
+      "sha256": "ac8f36e339d352e496b4216430a1240acce27025c08c2bb0714a1e6fb3d85b77"
+    },
+    {
+      "path": "tmp/full_field_conformal_checks.py",
+      "bytes": 6358,
+      "sha256": "64907bf65c8d80c96c1c4ff4c6378d280bee9afb5062abfc3651ad31d7580659"
+    },
+    {
+      "path": "tmp/full_field_conformal_examples.json",
+      "bytes": 31551,
+      "sha256": "b5c76d916432b4b2427d995ac982ebf9cf231c534cec2438efe59f39773795ee"
+    },
+    {
+      "path": "tmp/full_field_conformal_rules.json",
+      "bytes": 1361,
+      "sha256": "251f2b6ca61776cdd26ed41908d89748319cec37dee4aa69f9b6fc596b078e82"
+    },
+    {
+      "path": "tmp/full_field_conformal_rules.py",
+      "bytes": 7584,
+      "sha256": "4623842a5d144f860c13dda7f646984500f1a5c3ad2d0d03efcd9a52da8cfcdb"
+    }
+  ]
+}

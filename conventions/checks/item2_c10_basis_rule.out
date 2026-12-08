@@ -1,0 +1,5 @@
+790 tables, 108855 basis columns, 105559 with nonzero coefficient
+basis columns with criterion (i) = 1: 0;  terms with criterion (i) = 1: 0
+largest number of derivatives on one letter, over the basis columns: {0: 21955, 1: 86412, 2: 488}
+largest number of derivatives on an R letter: {0: 106777, 1: 2078}
+PASS

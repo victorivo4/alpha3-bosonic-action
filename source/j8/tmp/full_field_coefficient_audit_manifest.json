@@ -1,0 +1,45 @@
+{
+  "status": "Coordinate half-density coefficients verified; explicit and fixed-P actual Q probes pass; not completed action",
+  "files": [
+    {
+      "path": "tmp/full_field_coefficient_audit.json",
+      "bytes": 347,
+      "sha256": "ef6f6a67d0387177cbb3090ca329b06f5110347b9fac83ba272836f5e75d7b45"
+    },
+    {
+      "path": "tmp/full_field_coefficient_audit.py",
+      "bytes": 4889,
+      "sha256": "34f2f5d5fea5e613ddeab7d2e4d45e30e45c1cc318cca8379a11a84577dd285a"
+    },
+    {
+      "path": "tmp/full_field_coefficient_kernels.py",
+      "bytes": 8403,
+      "sha256": "2db5e2c54454a5e9e254448dad5145c42d32b0bb9ab6620dc9ffe03a04d776c6"
+    },
+    {
+      "path": "tmp/full_field_coefficient_kernels_checks.json",
+      "bytes": 383,
+      "sha256": "2ed0178b9920239c6abeadfb1cb5d1a1b844e9da876884741db5e19d7c41cccf"
+    },
+    {
+      "path": "tmp/full_field_coefficient_kernels_checks.py",
+      "bytes": 3482,
+      "sha256": "901801b31be5dde81f51ef08fcd66e07079cc602326113cdfef047964c9d514a"
+    },
+    {
+      "path": "tmp/full_field_coefficient_q_fixed_jet_check.json",
+      "bytes": 703,
+      "sha256": "5fd69ca6c735a6bbf376b81c3851471b5401e248406cad35da1003449624b2a3"
+    },
+    {
+      "path": "tmp/full_field_coefficient_q_mixed_check.json",
+      "bytes": 960,
+      "sha256": "f6bf05cc2c282a07a768c03f4322ec536898001e6a2431b14d8750cab5eb7266"
+    },
+    {
+      "path": "tmp/full_field_coefficient_q_mixed_check.py",
+      "bytes": 6078,
+      "sha256": "3d580a3ed746d8eb26e28cae258e079632147b1d4fee947c41f02f57647b193e"
+    }
+  ]
+}

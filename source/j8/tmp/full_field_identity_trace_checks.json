@@ -1,0 +1,15 @@
+{
+  "identity_traces_after_fixed_10d_reduction": {
+    "h": 66,
+    "c": 165,
+    "2": 55,
+    "1": 11,
+    "s": 32,
+    "vs": 352,
+    "0": 1
+  },
+  "weighted_identity_trace": "0",
+  "literal_sum_of_one_base": 10,
+  "literal_sum_of_one_ambient": 11,
+  "passed": true
+}

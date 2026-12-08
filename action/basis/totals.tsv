@@ -1,0 +1,7 @@
+fields	classes	sum of counts (independent on-shell terms)	classes with nonzero terms	zero classes: no operator (count 0)	zero classes: forbidden by (-1)^F_L	zero classes: found by computation	zero classes total	nonzero coefficients where known
+4	16	146	13	2	1	0	3	n/a (4-6 fields: scheme-U terms, not written on a basis)
+5	47	5391	41	2	2	2	6	n/a (4-6 fields: scheme-U terms, not written on a basis)
+6	90	36354	83	1	1	5	7	n/a (4-6 fields: scheme-U terms, not written on a basis)
+7	125	62463	116	4	1	4	9	62,089 of the 62,455 directions of the 124 classes written on a basis, every other direction 0 (the class hF5^6 is the W(C,T) piece, 116 terms, plus 0 on its 8 directions)
+8	118	30810	114	2	0	2	4	30,738 of the 30,810 directions of the 118 classes, every other direction 0
+all	396	135164	367	11	5	13	29	

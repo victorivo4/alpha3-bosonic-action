@@ -1,0 +1,556 @@
+fields	class (canonical: the member with q > 0)	conjugate	self-conjugate	count (on-shell terms, ambiguities only)	rule that excludes it	U(1) charge of the class member	checked by computation
+4	GF5F5F5	GbF5F5F5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	GGF5F5	GbGbF5F5	no	15	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	GGGF5	GbGbGbF5	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	GGGG	GbGbGbGb	no	9	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	yes: the 4-point string amplitude and the action are both exactly 0
+4	GGGGb	GGbGbGb	no	14	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	yes: the 4-point string amplitude and the action are both exactly 0
+4	GGGbF5	GGbGbF5	no	18	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	PF5F5F5	PbF5F5F5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	PGF5F5	PbGbF5F5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	PGGF5	PbGbGbF5	no	5	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+4	PGGG	PbGbGbGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+4	PGGGb	PbGGbGb	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	PGGbF5	PbGGbF5	no	9	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	PGGbGb	PbGGGb	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	PGbF5F5	PbGF5F5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	PPF5F5	PbPbF5F5	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+4	PPGF5	PbPbGbF5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+4	PPGG	PbPbGbGb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+4	PPGGb	PbPbGGb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+4	PPGbF5	PbPbGF5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	PPGbGb	PbPbGG	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	yes: the 4-point string amplitude and the action are both exactly 0
+4	PPPF5	PbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+4	PPPG	PbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+4	PPPGb	PbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+4	PPPP	PbPbPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	yes: the 4-point string amplitude and the action are both exactly 0; the IIA action on the T-dual states also gives 0
+4	PPPPb	PPbPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	yes: the 4-point string amplitude and the action are both exactly 0; the IIA action on the T-dual states also gives 0
+4	PPPbF5	PPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	PPPbG	PPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	PPPbGb	PPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	PPbGF5	PPbGbF5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	PPbGG	PPbGbGb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	PbGGG	PGbGbGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hGF5F5	hGbF5F5	no	10	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hGGF5	hGbGbF5	no	13	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	hGGG	hGbGbGb	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	hGGGb	hGGbGb	no	21	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hPF5F5	hPbF5F5	no	3	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	hPGF5	hPbGbF5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	hPGG	hPbGbGb	no	7	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	yes: the 4-point string amplitude and the action are both exactly 0
+4	hPGGb	hPbGGb	no	12	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	hPGbF5	hPbGF5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hPPF5	hPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+4	hPPG	hPbPbGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+4	hPPGb	hPbPbG	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	hPPP	hPbPbPb	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+4	hPPPb	hPPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	hPPbG	hPPbGb	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hhGF5	hhGbF5	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hhGG	hhGbGb	no	18	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	yes: the 4-point string amplitude and the action are both exactly 0
+4	hhPF5	hhPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	no: zero by the rule
+4	hhPG	hhPbGb	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+4	hhPGb	hhPbG	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hhPP	hhPbPb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	yes: the 4-point string amplitude and the action are both exactly 0; the IIA action on the T-dual states also gives 0
+4	hhhG	hhhGb	no	4	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 1	no: zero by the rule
+4	hhhP	hhhPb	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 2	yes: the 4-point string amplitude and the action are both exactly 0; the IIA action on the T-dual states also gives 0
+5	GF5F5F5F5	GbF5F5F5F5	no	46	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	GGGF5F5	GbGbGbF5F5	no	170	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	GGGGF5	GbGbGbGbF5	no	124	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	GGGGG	GbGbGbGbGb	no	33	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	GGGGGb	GGbGbGbGb	no	161	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	GGGGbGb	GGGbGbGb	no	327	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	GGGbF5F5	GGbGbF5F5	no	511	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PGF5F5F5	PbGbF5F5F5	no	37	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	PGGF5F5	PbGbGbF5F5	no	109	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	PGGGF5	PbGbGbGbF5	no	82	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	PGGGG	PbGbGbGbGb	no	44	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	PGGGGb	PbGGbGbGb	no	158	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	PGGGbF5	PbGGbGbF5	no	261	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	PGGbGbF5	PbGGGbF5	no	261	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PGbF5F5F5	PbGF5F5F5	no	37	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PPF5F5F5	PbPbF5F5F5	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	PPGF5F5	PbPbGbF5F5	no	18	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	PPGGF5	PbPbGbGbF5	no	32	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	PPGGG	PbPbGbGbGb	no	13	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+5	PPGGGb	PbPbGGbGb	no	43	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	PPGGbF5	PbPbGGbF5	no	62	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	PPGGbGb	PbPbGGGb	no	43	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	PPGbF5F5	PbPbGF5F5	no	18	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	PPGbGbGb	PbPbGGG	no	13	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PPPF5F5	PbPbPbF5F5	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	PPPGF5	PbPbPbGbF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+5	PPPGG	PbPbPbGbGb	no	9	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+5	PPPGGb	PbPbPbGGb	no	15	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	PPPGbF5	PbPbPbGF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	PPPGbGb	PbPbPbGG	no	9	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	PPPPF5	PbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+5	PPPPG	PbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+5	PPPPGb	PbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+5	PPPPP	PbPbPbPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+5	PPPPPb	PPbPbPbPb	no	3	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	PPPPbF5	PPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	PPPPbG	PPbPbPbGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	PPPPbGb	PPbPbPbG	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	PPPbGF5	PPbPbGbF5	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	PPPbGG	PPbPbGbGb	no	23	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	PPPbGbF5	PPbPbGF5	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PPPbPbG	PPPbPbGb	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PPbGF5F5	PPbGbF5F5	no	36	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PPbGGG	PPbGbGbGb	no	25	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	PPbGGGb	PPbGGbGb	no	87	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	PbGGGF5	PGbGbGbF5	no	82	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hGF5F5F5	hGbF5F5F5	no	99	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hGGGF5	hGbGbGbF5	no	192	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hGGGG	hGbGbGbGb	no	87	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	hGGGbF5	hGGbGbF5	no	591	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hPGF5F5	hPbGbF5F5	no	83	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hPGGF5	hPbGbGbF5	no	120	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	hPGGG	hPbGbGbGb	no	57	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	hPGGGb	hPbGGbGb	no	178	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hPGGbGb	hPbGGGb	no	178	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hPGbF5F5	hPbGF5F5	no	83	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hPPF5F5	hPbPbF5F5	no	14	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	hPPGF5	hPbPbGbF5	no	17	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	hPPGG	hPbPbGbGb	no	31	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	hPPGGb	hPbPbGGb	no	53	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	hPPGbF5	hPbPbGF5	no	17	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hPPPF5	hPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	hPPPG	hPbPbPbGb	no	4	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+5	hPPPGb	hPbPbPbG	no	4	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	hPPPP	hPbPbPbPb	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+5	hPPPPb	hPPbPbPb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	hPPPbG	hPPbPbGb	no	13	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hPPPbGb	hPPbPbG	no	13	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hPPbGF5	hPPbGbF5	no	36	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hPbGGG	hPGbGbGb	no	57	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hhGF5F5	hhGbF5F5	no	81	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hhGGG	hhGbGbGb	no	55	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hhGGGb	hhGGbGb	no	160	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hhPGF5	hhPbGbF5	no	38	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hhPGG	hhPbGbGb	no	46	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	hhPGbF5	hhPbGF5	no	38	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hhPPF5	hhPbPbF5	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+5	hhPPG	hhPbPbGb	no	11	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+5	hhPPGb	hhPbPbG	no	11	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hhPPP	hhPbPbPb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+5	hhPPbG	hhPPbGb	no	19	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hhhGF5	hhhGbF5	no	14	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hhhPG	hhhPbGb	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 3	no: zero by the rule
+5	hhhPGb	hhhPbG	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+5	hhhPP	hhhPbPb	no	5	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 4	no: zero by the rule
+6	GF5F5F5F5F5	GbF5F5F5F5F5	no	85	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	GGGF5F5F5	GbGbGbF5F5F5	no	567	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	GGGGGF5	GbGbGbGbGbF5	no	318	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	GGGGGG	GbGbGbGbGbGb	no	112	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	GGGGGbF5	GGbGbGbGbF5	no	1669	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	GGGGbGbF5	GGGbGbGbF5	no	3347	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	GGGbF5F5F5	GGbGbF5F5F5	no	1760	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PGF5F5F5F5	PbGbF5F5F5F5	no	120	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PGGGF5F5	PbGbGbGbF5F5	no	489	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PGGGGF5	PbGbGbGbGbF5	no	388	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PGGGGG	PbGbGbGbGbGb	no	88	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	PGGGGGb	PbGGbGbGbGb	no	494	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PGGGGbGb	PbGGGbGbGb	no	998	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PGGGbF5F5	PbGGbGbF5F5	no	1510	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PGGGbGbGb	PbGGGGbGb	no	998	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PGGbGbF5F5	PbGGGbF5F5	no	1510	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PGbF5F5F5F5	PbGF5F5F5F5	no	120	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPGF5F5F5	PbPbGbF5F5F5	no	64	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PPGGF5F5	PbPbGbGbF5F5	no	204	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PPGGGF5	PbPbGbGbGbF5	no	149	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	PPGGGG	PbPbGbGbGbGb	no	92	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	PPGGGGb	PbPbGGbGbGb	no	286	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PPGGGbF5	PbPbGGbGbF5	no	473	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PPGGbGbF5	PbPbGGGbF5	no	473	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPGbF5F5F5	PbPbGF5F5F5	no	64	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPGbGbGbF5	PbPbGGGF5	no	149	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPPF5F5F5	PbPbPbF5F5F5	no	7	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PPPGF5F5	PbPbPbGbF5F5	no	22	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	PPPGGF5	PbPbPbGbGbF5	no	48	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	PPPGGG	PbPbPbGbGbGb	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+6	PPPGGGb	PbPbPbGGbGb	no	57	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	PPPGGbF5	PbPbPbGGbF5	no	88	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PPPGGbGb	PbPbPbGGGb	no	57	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PPPGbF5F5	PbPbPbGF5F5	no	22	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PPPGbGbGb	PbPbPbGGG	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPPPF5F5	PbPbPbPbF5F5	no	7	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	PPPPGF5	PbPbPbPbGbF5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+6	PPPPGG	PbPbPbPbGbGb	no	14	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+6	PPPPGGb	PbPbPbPbGGb	no	19	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	PPPPGbF5	PbPbPbPbGF5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	PPPPGbGb	PbPbPbPbGG	no	14	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PPPPPF5	PbPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+6	PPPPPG	PbPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+6	PPPPPGb	PbPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+6	PPPPPP	PbPbPbPbPbPb	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+6	PPPPPPb	PPbPbPbPbPb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	PPPPPbF5	PPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PPPPPbG	PPbPbPbPbGb	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	PPPPPbGb	PPbPbPbPbG	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PPPPbGF5	PPbPbPbGbF5	no	14	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PPPPbGG	PPbPbPbGbGb	no	34	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	PPPPbGbF5	PPbPbPbGF5	no	14	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPPPbPbG	PPPbPbPbGb	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPPPbPbGb	PPPbPbPbG	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPPbGF5F5	PPbPbGbF5F5	no	73	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPPbGGG	PPbPbGbGbGb	no	54	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	PPPbGGGb	PPbPbGGbGb	no	183	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPPbGGbGb	PPbPbGGGb	no	183	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPPbGbF5F5	PPbPbGF5F5	no	73	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPPbPbGF5	PPPbPbGbF5	no	21	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPbGF5F5F5	PPbGbF5F5F5	no	139	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPbGGGF5	PPbGbGbGbF5	no	314	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PPbGGGbF5	PPbGGbGbF5	no	967	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PPbPbGGG	PPPbGbGbGb	no	54	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PbGGGF5F5	PGbGbGbF5F5	no	489	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	PbGGGGG	PGbGbGbGbGb	no	88	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	PbGGGGGb	PGGbGbGbGb	no	494	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hGF5F5F5F5	hGbF5F5F5F5	no	154	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hGGGF5F5	hGbGbGbF5F5	no	578	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hGGGGG	hGbGbGbGbGb	no	108	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hGGGGGb	hGGbGbGbGb	no	549	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hGGGGbGb	hGGGbGbGb	no	1102	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hGGGbF5F5	hGGbGbF5F5	no	1742	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPGF5F5F5	hPbGbF5F5F5	no	171	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hPGGGF5	hPbGbGbGbF5	no	348	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hPGGGG	hPbGbGbGbGb	no	140	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	hPGGGbF5	hPbGGbGbF5	no	1057	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hPGGbGbF5	hPbGGGbF5	no	1057	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPGbF5F5F5	hPbGF5F5F5	no	171	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPPGF5F5	hPbPbGbF5F5	no	83	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hPPGGF5	hPbPbGbGbF5	no	124	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	hPPGGG	hPbPbGbGbGb	no	60	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	hPPGGGb	hPbPbGGbGb	no	184	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hPPGGbGb	hPbPbGGGb	no	184	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hPPGbF5F5	hPbPbGF5F5	no	83	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hPPGbGbGb	hPbPbGGG	no	60	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPPPF5F5	hPbPbPbF5F5	no	11	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	hPPPGF5	hPbPbPbGbF5	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	hPPPGG	hPbPbPbGbGb	no	23	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	hPPPGGb	hPbPbPbGGb	no	41	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	hPPPGbF5	hPbPbPbGF5	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hPPPPF5	hPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	hPPPPG	hPbPbPbPbGb	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+6	hPPPPGb	hPbPbPbPbG	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	hPPPPP	hPbPbPbPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+6	hPPPPPb	hPPbPbPbPb	no	3	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	hPPPPbG	hPPbPbPbGb	no	12	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hPPPPbGb	hPPbPbPbG	no	12	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hPPPbGF5	hPPbPbGbF5	no	50	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hPPPbGbF5	hPPbPbGF5	no	50	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPPPbPbG	hPPPbPbGb	no	18	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPPbGF5F5	hPPbGbF5F5	no	170	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPPbGGG	hPPbGbGbGb	no	122	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hPPbGGGb	hPPbGGbGb	no	375	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hPbGGGF5	hPGbGbGbF5	no	348	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hhGF5F5F5	hhGbF5F5F5	no	49	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hhGGGF5	hhGbGbGbF5	no	101	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hhGGGbF5	hhGGbGbF5	no	336	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hhPGF5F5	hhPbGbF5F5	no	53	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hhPGGG	hhPbGbGbGb	no	32	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hhPGGGb	hhPbGGbGb	no	115	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hhPGGbGb	hhPbGGGb	no	115	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hhPGbF5F5	hhPbGF5F5	no	53	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hhPPGF5	hhPbPbGbF5	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hhPPGG	hhPbPbGbGb	no	30	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	hhPPGbF5	hhPbPbGF5	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hhPPPF5	hhPbPbPbF5	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 6	no: zero by the rule
+6	hhPPPG	hhPbPbPbGb	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+6	hhPPPGb	hhPbPbPbG	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 5	no: zero by the rule
+6	hhPPPP	hhPbPbPbPb	no	3	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+6	hhPPPbG	hhPPbPbGb	no	9	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+6	hhPPPbGb	hhPPbPbG	no	9	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hhPPbGF5	hhPPbGbF5	no	41	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+6	hhPbGGG	hhPGbGbGb	no	32	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	GF5F5F5F5F5F5	GbF5F5F5F5F5F5	no	54	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	GGGF5F5F5F5	GbGbGbF5F5F5F5	no	495	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	GGGGGF5F5	GbGbGbGbGbF5F5	no	556	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	GGGGGGG	GbGbGbGbGbGbGb	no	46	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	GGGGGGGb	GGbGbGbGbGbGb	no	335	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	GGGGGGbGb	GGGbGbGbGbGb	no	1028	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	GGGGGbF5F5	GGbGbGbGbF5F5	no	2794	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	GGGGGbGbGb	GGGGbGbGbGb	no	1715	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	GGGGbGbF5F5	GGGbGbGbF5F5	no	5602	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	GGGbF5F5F5F5	GGbGbF5F5F5F5	no	1495	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PGF5F5F5F5F5	PbGbF5F5F5F5F5	no	85	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PGGGF5F5F5	PbGbGbGbF5F5F5	no	576	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PGGGGGF5	PbGbGbGbGbGbF5	no	337	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PGGGGGG	PbGbGbGbGbGbGb	no	96	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PGGGGGbF5	PbGGbGbGbGbF5	no	1743	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PGGGGbGbF5	PbGGGbGbGbF5	no	3493	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PGGGbF5F5F5	PbGGbGbF5F5F5	no	1766	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PGGGbGbGbF5	PbGGGGbGbF5	no	3493	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PGGbGbF5F5F5	PbGGGbF5F5F5	no	1766	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PGbF5F5F5F5F5	PbGF5F5F5F5F5	no	85	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPGF5F5F5F5	PbPbGbF5F5F5F5	no	64	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPGGGF5F5	PbPbGbGbGbF5F5	no	271	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPGGGGF5	PbPbGbGbGbGbF5	no	219	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPGGGGG	PbPbGbGbGbGbGb	no	51	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	PPGGGGGb	PbPbGGbGbGbGb	no	280	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPGGGGbGb	PbPbGGGbGbGb	no	569	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPGGGbF5F5	PbPbGGbGbF5F5	no	833	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPGGGbGbGb	PbPbGGGGbGb	no	569	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPGGbGbF5F5	PbPbGGGbF5F5	no	833	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPGGbGbGbGb	PbPbGGGGGb	no	280	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPGbF5F5F5F5	PbPbGF5F5F5F5	no	64	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPGbGbGbF5F5	PbPbGGGF5F5	no	271	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPPGF5F5F5	PbPbPbGbF5F5F5	no	23	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPPGGF5F5	PbPbPbGbGbF5F5	no	79	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPPGGGF5	PbPbPbGbGbGbF5	no	57	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	PPPGGGG	PbPbPbGbGbGbGb	no	35	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+7	PPPGGGGb	PbPbPbGGbGbGb	no	120	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPPGGGbF5	PbPbPbGGbGbF5	no	187	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPPGGbGbF5	PbPbPbGGGbF5	no	187	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPGbF5F5F5	PbPbPbGF5F5F5	no	23	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPGbGbGbF5	PbPbPbGGGF5	no	57	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPPF5F5F5	PbPbPbPbF5F5F5	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPPPGF5F5	PbPbPbPbGbF5F5	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	PPPPGGF5	PbPbPbPbGbGbF5	no	16	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+7	PPPPGGG	PbPbPbPbGbGbGb	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+7	PPPPGGGb	PbPbPbPbGGbGb	no	17	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	PPPPGGbF5	PbPbPbPbGGbF5	no	29	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPPPGGbGb	PbPbPbPbGGGb	no	17	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPPPGbF5F5	PbPbPbPbGF5F5	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPPPGbGbGb	PbPbPbPbGGG	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPPPF5F5	PbPbPbPbPbF5F5	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+7	PPPPPGF5	PbPbPbPbPbGbF5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+7	PPPPPGG	PbPbPbPbPbGbGb	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+7	PPPPPGGb	PbPbPbPbPbGGb	no	6	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+7	PPPPPGbF5	PbPbPbPbPbGF5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	PPPPPGbGb	PbPbPbPbPbGG	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPPPPPF5	PbPbPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+7	PPPPPPG	PbPbPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 13	no: zero by the rule
+7	PPPPPPGb	PbPbPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+7	PPPPPPP	PbPbPbPbPbPbPb	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 14	no: zero by the rule
+7	PPPPPPPb	PPbPbPbPbPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+7	PPPPPPbF5	PPbPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPPPPPbG	PPbPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	PPPPPPbGb	PPbPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPPPPbGF5	PPbPbPbPbGbF5	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPPPPbGG	PPbPbPbPbGbGb	no	14	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	PPPPPbGbF5	PPbPbPbPbGF5	no	5	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPPPbPbG	PPPbPbPbPbGb	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPPPbPbGb	PPPbPbPbPbG	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPPbGF5F5	PPbPbPbGbF5F5	no	31	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPPbGGG	PPbPbPbGbGbGb	no	21	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	PPPPbGGGb	PPbPbPbGGbGb	no	82	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPPbGGbGb	PPbPbPbGGGb	no	82	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPPbGbF5F5	PPbPbPbGF5F5	no	31	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPPbGbGbGb	PPbPbPbGGG	no	21	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPPPbPbGF5	PPPbPbPbGbF5	no	11	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPPbPbGbF5	PPPbPbPbGF5	no	11	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPPPbPbPbG	PPPPbPbPbGb	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPPbGF5F5F5	PPbPbGbF5F5F5	no	84	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPbGGGF5	PPbPbGbGbGbF5	no	200	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPPbGGGbF5	PPbPbGGbGbF5	no	620	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPbGGbGbF5	PPbPbGGGbF5	no	620	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPPbGbF5F5F5	PPbPbGF5F5F5	no	84	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPPbPbGF5F5	PPPbPbGbF5F5	no	50	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPPbPbGGG	PPPbPbGbGbGb	no	37	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPPbPbGGGb	PPPbPbGGbGb	no	129	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPbGF5F5F5F5	PPbGbF5F5F5F5	no	133	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPbGGGF5F5	PPbGbGbGbF5F5	no	568	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPbGGGGG	PPbGbGbGbGbGb	no	108	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	PPbGGGGGb	PPbGGbGbGbGb	no	595	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PPbGGGGbGb	PPbGGGbGbGb	no	1198	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPbGGGbF5F5	PPbGGbGbF5F5	no	1745	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PPbPbGGGF5	PPPbGbGbGbF5	no	200	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PbGGGF5F5F5	PGbGbGbF5F5F5	no	576	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PbGGGGGF5	PGbGbGbGbGbF5	no	337	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	PbGGGGGbF5	PGGbGbGbGbF5	no	1743	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	PbPbGGGGG	PPGbGbGbGbGb	no	51	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hGF5F5F5F5F5	hGbF5F5F5F5F5	no	41	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hGGGF5F5F5	hGbGbGbF5F5F5	no	261	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hGGGGGF5	hGbGbGbGbGbF5	no	141	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hGGGGGbF5	hGGbGbGbGbF5	no	760	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hGGGGbGbF5	hGGGbGbGbF5	no	1529	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hGGGbF5F5F5	hGGbGbF5F5F5	no	815	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPGF5F5F5F5	hPbGbF5F5F5F5	no	64	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPGGGF5F5	hPbGbGbGbF5F5	no	253	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPGGGGG	hPbGbGbGbGbGb	no	43	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	hPGGGGGb	hPbGGbGbGbGb	no	247	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPGGGGbGb	hPbGGGbGbGb	no	501	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPGGGbF5F5	hPbGGbGbF5F5	no	781	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPGGGbGbGb	hPbGGGGbGb	no	501	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPGGbGbF5F5	hPbGGGbF5F5	no	781	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPGbF5F5F5F5	hPbGF5F5F5F5	no	64	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPGF5F5F5	hPbPbGbF5F5F5	no	37	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPPGGGF5	hPbPbGbGbGbF5	no	79	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	hPPGGGG	hPbPbGbGbGbGb	no	43	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	hPPGGGbF5	hPbPbGGbGbF5	no	251	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPPGGbGbF5	hPbPbGGGbF5	no	251	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPGbF5F5F5	hPbPbGF5F5F5	no	37	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPGbGbGbF5	hPbPbGGGF5	no	79	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPPGF5F5	hPbPbPbGbF5F5	no	12	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	hPPPGGF5	hPbPbPbGbGbF5	no	22	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	hPPPGGG	hPbPbPbGbGbGb	no	7	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	hPPPGGGb	hPbPbPbGGbGb	no	28	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	hPPPGGbGb	hPbPbPbGGGb	no	28	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPPPGbF5F5	hPbPbPbGF5F5	no	12	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPPPGbGbGb	hPbPbPbGGG	no	7	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPPPF5F5	hPbPbPbPbF5F5	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	hPPPPGF5	hPbPbPbPbGbF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	hPPPPGG	hPbPbPbPbGbGb	no	5	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+7	hPPPPGGb	hPbPbPbPbGGb	no	6	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	hPPPPGbF5	hPbPbPbPbGF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	hPPPPPF5	hPbPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+7	hPPPPPG	hPbPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+7	hPPPPPGb	hPbPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+7	hPPPPPP	hPbPbPbPbPbPb	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+7	hPPPPPPb	hPPbPbPbPbPb	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 8	no: zero by the rule
+7	hPPPPPbG	hPPbPbPbPbGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 7	no: zero by the rule
+7	hPPPPPbGb	hPPbPbPbPbG	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPPPPbGF5	hPPbPbPbGbF5	no	9	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPPPPbGbF5	hPPbPbPbGF5	no	9	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPPPbPbG	hPPPbPbPbGb	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPPPbPbGb	hPPPbPbPbG	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPPbGF5F5	hPPbPbGbF5F5	no	44	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPPbGGG	hPPbPbGbGbGb	no	30	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+7	hPPPbGGGb	hPPbPbGGbGb	no	101	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPPbGGbGb	hPPbPbGGGb	no	101	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPPbGbF5F5	hPPbPbGF5F5	no	44	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPPbPbGF5	hPPPbPbGbF5	no	14	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPbGF5F5F5	hPPbGbF5F5F5	no	85	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPbGGGF5	hPPbGbGbGbF5	no	181	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPPbGGGbF5	hPPbGGbGbF5	no	551	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPPbPbGGG	hPPPbGbGbGb	no	30	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPbGGGF5F5	hPGbGbGbF5F5	no	253	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+7	hPbGGGGG	hPGbGbGbGbGb	no	43	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+7	hPbGGGGGb	hPGGbGbGbGb	no	247	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	GF5F5F5F5F5F5F5	GbF5F5F5F5F5F5F5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	GGGF5F5F5F5F5	GbGbGbF5F5F5F5F5	no	79	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	GGGGGF5F5F5	GbGbGbGbGbF5F5F5	no	159	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	GGGGGGGF5	GbGbGbGbGbGbGbF5	no	34	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	GGGGGGGbF5	GGbGbGbGbGbGbF5	no	333	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	GGGGGGbGbF5	GGGbGbGbGbGbF5	no	1014	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	GGGGGbF5F5F5	GGbGbGbGbF5F5F5	no	926	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	GGGGGbGbGbF5	GGGGbGbGbGbF5	no	1718	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	GGGGbGbF5F5F5	GGGbGbGbF5F5F5	no	1857	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	GGGbF5F5F5F5F5	GGbGbF5F5F5F5F5	no	288	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PGF5F5F5F5F5F5	PbGbF5F5F5F5F5F5	no	12	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PGGGF5F5F5F5	PbGbGbGbF5F5F5F5	no	138	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PGGGGGF5F5	PbGbGbGbGbGbF5F5	no	157	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PGGGGGGG	PbGbGbGbGbGbGbGb	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PGGGGGGGb	PbGGbGbGbGbGbGb	no	101	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PGGGGGGbGb	PbGGGbGbGbGbGb	no	313	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PGGGGGbF5F5	PbGGbGbGbGbF5F5	no	884	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PGGGGGbGbGb	PbGGGGbGbGbGb	no	542	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PGGGGbGbF5F5	PbGGGbGbGbF5F5	no	1774	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PGGGGbGbGbGb	PbGGGGGbGbGb	no	542	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PGGGbF5F5F5F5	PbGGbGbF5F5F5F5	no	452	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PGGGbGbGbF5F5	PbGGGGbGbF5F5	no	1774	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PGGbGbF5F5F5F5	PbGGGbF5F5F5F5	no	452	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PGbF5F5F5F5F5F5	PbGF5F5F5F5F5F5	no	12	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPGF5F5F5F5F5	PbPbGbF5F5F5F5F5	no	8	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPGGGF5F5F5	PbPbGbGbGbF5F5F5	no	81	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPGGGGGF5	PbPbGbGbGbGbGbF5	no	46	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPGGGGGG	PbPbGbGbGbGbGbGb	no	34	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPGGGGGbF5	PbPbGGbGbGbGbF5	no	279	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPGGGGbGbF5	PbPbGGGbGbGbF5	no	562	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPGGGbF5F5F5	PbPbGGbGbF5F5F5	no	273	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPGGGbGbGbF5	PbPbGGGGbGbF5	no	562	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPGGbGbF5F5F5	PbPbGGGbF5F5F5	no	273	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPGGbGbGbGbF5	PbPbGGGGGbF5	no	279	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPGbF5F5F5F5F5	PbPbGF5F5F5F5F5	no	8	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPGbGbGbF5F5F5	PbPbGGGF5F5F5	no	81	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPGF5F5F5F5	PbPbPbGbF5F5F5F5	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPGGGF5F5	PbPbPbGbGbGbF5F5	no	20	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPGGGGF5	PbPbPbGbGbGbGbF5	no	30	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPGGGGG	PbPbPbGbGbGbGbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+8	PPPGGGGGb	PbPbPbGGbGbGbGb	no	25	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPGGGGbGb	PbPbPbGGGbGbGb	no	51	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPGGGbF5F5	PbPbPbGGbGbF5F5	no	81	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPGGGbGbGb	PbPbPbGGGGbGb	no	51	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPGGbGbF5F5	PbPbPbGGGbF5F5	no	81	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPGGbGbGbGb	PbPbPbGGGGGb	no	25	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPGbF5F5F5F5	PbPbPbGF5F5F5F5	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPGbGbGbF5F5	PbPbPbGGGF5F5	no	20	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPGbGbGbGbGb	PbPbPbGGGGG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPPGF5F5F5	PbPbPbPbGbF5F5F5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPPGGF5F5	PbPbPbPbGbGbF5F5	no	14	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPPGGGF5	PbPbPbPbGbGbGbF5	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+8	PPPPGGGG	PbPbPbPbGbGbGbGb	no	11	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+8	PPPPGGGGb	PbPbPbPbGGbGbGb	no	18	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPPGGGbF5	PbPbPbPbGGbGbF5	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPPGGbGbF5	PbPbPbPbGGGbF5	no	15	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPGbF5F5F5	PbPbPbPbGF5F5F5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPGbGbGbF5	PbPbPbPbGGGF5	no	3	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPPF5F5F5	PbPbPbPbPbF5F5F5	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPPPGF5F5	PbPbPbPbPbGbF5F5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+8	PPPPPGGF5	PbPbPbPbPbGbGbF5	no	3	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+8	PPPPPGGG	PbPbPbPbPbGbGbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 13	no: zero by the rule
+8	PPPPPGGGb	PbPbPbPbPbGGbGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+8	PPPPPGGbF5	PbPbPbPbPbGGbF5	no	4	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPPPGGbGb	PbPbPbPbPbGGGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPPPGbF5F5	PbPbPbPbPbGF5F5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPPPGbGbGb	PbPbPbPbPbGGG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPPPF5F5	PbPbPbPbPbPbF5F5	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+8	PPPPPPGF5	PbPbPbPbPbPbGbF5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 13	no: zero by the rule
+8	PPPPPPGG	PbPbPbPbPbPbGbGb	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 14	no: zero by the rule
+8	PPPPPPGGb	PbPbPbPbPbPbGGb	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+8	PPPPPPGbF5	PbPbPbPbPbPbGF5	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+8	PPPPPPGbGb	PbPbPbPbPbPbGG	no	2	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPPPPPF5	PbPbPbPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 14	no: zero by the rule
+8	PPPPPPPG	PbPbPbPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 15	no: zero by the rule
+8	PPPPPPPGb	PbPbPbPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 13	no: zero by the rule
+8	PPPPPPPP	PbPbPbPbPbPbPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 16	no: zero by the rule
+8	PPPPPPPPb	PPbPbPbPbPbPbPb	no	1	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 12	no: zero by the rule
+8	PPPPPPPbF5	PPbPbPbPbPbPbF5	no	0	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPPPPPbG	PPbPbPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 11	no: zero by the rule
+8	PPPPPPPbGb	PPbPbPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPPPPbGF5	PPbPbPbPbPbGbF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPPPPbGG	PPbPbPbPbPbGbGb	no	3	|q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 10	no: zero by the rule
+8	PPPPPPbGbF5	PPbPbPbPbPbGF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPPPbPbG	PPPbPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPPPbPbGb	PPPbPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPPbGF5F5	PPbPbPbPbGbF5F5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPPbGGG	PPbPbPbPbGbGbGb	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2 AND |q| > 2(n-4): U(1) charge bound from supersymmetry, Boels arXiv:1204.4208	q = 9	no: zero by the rule
+8	PPPPPbGGGb	PPbPbPbPbGGbGb	no	7	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPPbGGbGb	PPbPbPbPbGGGb	no	7	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPPbGbF5F5	PPbPbPbPbGF5F5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPPbGbGbGb	PPbPbPbPbGGG	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPPPbPbGF5	PPPbPbPbPbGbF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPPbPbGbF5	PPPbPbPbPbGF5	no	1	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPPPbPbPbG	PPPPbPbPbPbGb	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPPPbPbPbGb	PPPPbPbPbPbG	no	0	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPPbGF5F5F5	PPbPbPbGbF5F5F5	no	10	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPbGGGF5	PPbPbPbGbGbGbF5	no	24	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPPbGGGbF5	PPbPbPbGGbGbF5	no	76	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPbGGbGbF5	PPbPbPbGGGbF5	no	76	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPPbGbF5F5F5	PPbPbPbGF5F5F5	no	10	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPPbGbGbGbF5	PPbPbPbGGGF5	no	24	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPPbPbGF5F5	PPPbPbPbGbF5F5	no	4	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPPbPbGGG	PPPbPbPbGbGbGb	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPPbPbGGGb	PPPbPbPbGGbGb	no	14	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPPbPbGGbGb	PPPbPbPbGGGb	no	14	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPPbPbGbF5F5	PPPbPbPbGF5F5	no	4	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPPbPbPbGF5	PPPPbPbPbGbF5	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPbGF5F5F5F5	PPbPbGbF5F5F5F5	no	19	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPbGGGF5F5	PPbPbGbGbGbF5F5	no	92	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPbGGGGG	PPbPbGbGbGbGbGb	no	13	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 7	no: zero by the rule
+8	PPPbGGGGGb	PPbPbGGbGbGbGb	no	102	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPPbGGGGbGb	PPbPbGGGbGbGb	no	207	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPbGGGbF5F5	PPbPbGGbGbF5F5	no	305	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPbGGGbGbGb	PPbPbGGGGbGb	no	207	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPbGGbGbF5F5	PPbPbGGGbF5F5	no	305	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPbGbF5F5F5F5	PPbPbGF5F5F5F5	no	19	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPbPbGF5F5F5	PPPbPbGbF5F5F5	no	13	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPbPbGGGF5	PPPbPbGbGbGbF5	no	34	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPPbPbGGGbF5	PPPbPbGGbGbF5	no	116	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPPbPbPbGGG	PPPPbPbGbGbGb	no	2	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPbGF5F5F5F5F5	PPbGbF5F5F5F5F5	no	29	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPbGGGF5F5F5	PPbGbGbGbF5F5F5	no	204	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPbGGGGGF5	PPbGbGbGbGbGbF5	no	123	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PPbGGGGGbF5	PPbGGbGbGbGbF5	no	634	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPbGGGGbGbF5	PPbGGGbGbGbF5	no	1267	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPbGGGbF5F5F5	PPbGGbGbF5F5F5	no	621	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPbPbGGGF5F5	PPPbGbGbGbF5F5	no	92	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PPbPbGGGGG	PPPbGbGbGbGbGb	no	13	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PPbPbGGGGGb	PPPbGGbGbGbGb	no	102	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PbGGGF5F5F5F5	PGbGbGbF5F5F5F5	no	138	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PbGGGGGF5F5	PGbGbGbGbGbF5F5	no	157	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PbGGGGGGG	PGbGbGbGbGbGbGb	no	6	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 5	no: zero by the rule
+8	PbGGGGGGGb	PGGbGbGbGbGbGb	no	101	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 3	no: zero by the rule
+8	PbGGGGGGbGb	PGGGbGbGbGbGb	no	313	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PbGGGGGbF5F5	PGGbGbGbGbF5F5	no	884	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule
+8	PbPbGGGGGF5	PPGbGbGbGbGbF5	no	46	#G+#Gb odd: the element -1 of SL(2,Z) = worldsheet parity x (-1)^F_L sends B, C2 -> -B, -C2	q = 1	no: zero by the rule

@@ -1,0 +1,36 @@
+{
+  "curvature_formula_exact_through_coordinate_degree": 4,
+  "base_dimension": 3,
+  "base_curvature": "3/5",
+  "dilaton": "2x0/3+x0x1/5+x2^2/7+x1^3/11",
+  "ordered_tensor_derivative_checks": {
+    "1": {
+      "components_checked": 27,
+      "symbolic_terms": 6,
+      "exact_agreement": true
+    },
+    "2": {
+      "components_checked": 81,
+      "symbolic_terms": 47,
+      "exact_agreement": true
+    },
+    "3": {
+      "components_checked": 3,
+      "symbolic_terms": 477,
+      "exact_agreement": true
+    }
+  },
+  "noncommuting_second_derivatives_retained": true,
+  "constant_chart_anchor_checks": {
+    "F2_KK": "same local derivative coefficients; constant anchor 2/3",
+    "H3_KK": "same local derivative coefficients; constant anchor -2/3"
+  },
+  "rho_prime_H3_prime_equals_physical_vertical_G": true,
+  "rho_prime_F2_prime_has_physical_B_weight": true,
+  "density_exponents": {
+    "measure": "-1/6",
+    "rho^-3": "-2",
+    "weight8": "2/3",
+    "total": "-3/2"
+  }
+}

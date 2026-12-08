@@ -1,0 +1,18 @@
+# output of the run of 30 Nov 2026 (2 cores, about 25 min). Two lines of a diagnostic print since removed from the script
+# (a ratio of off-diagonal components, not meaningful for a non-diagonal metric) are left out.
+jet 1:
+  C1: max |EL - sqrt|h| rho^3 (equation)| / max size = 3.6e-11   (the source term F4.H alone is 0.24 of the divergence term)
+  B: max |EL - sqrt|h| rho^-1 (equation)| / max size = 2.8e-11   (the source term with epsilon alone is 0.20 of the divergence term)
+  C3: max |EL - sqrt|h| rho^1 (equation)| / max size = 3.3e-11   (the source term with epsilon alone is 0.35 of the divergence term)
+  Ricci: max |stated equation - predicted combination of the EL expressions| / size = 2.7e-10
+  R: max |stated equation - predicted combination of the EL expressions| / size = 4.5e-17
+  phi: max |stated equation - predicted combination of the EL expressions| / size = 2.0e-09
+jet 2:
+  C1: max |EL - sqrt|h| rho^3 (equation)| / max size = 4.0e-10   (the source term F4.H alone is 0.54 of the divergence term)
+  B: max |EL - sqrt|h| rho^-1 (equation)| / max size = 3.1e-10   (the source term with epsilon alone is 0.23 of the divergence term)
+  C3: max |EL - sqrt|h| rho^1 (equation)| / max size = 6.3e-10   (the source term with epsilon alone is 0.53 of the divergence term)
+  Ricci: max |stated equation - predicted combination of the EL expressions| / size = 2.7e-09
+  R: max |stated equation - predicted combination of the EL expressions| / size = 0.0e+00
+  phi: max |stated equation - predicted combination of the EL expressions| / size = 1.8e-08
+largest relative deviation: 1.8e-08
+PASS

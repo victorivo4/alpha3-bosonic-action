@@ -1,0 +1,37 @@
+{
+  "schema": "scalar_field_dag_v1",
+  "node_types": [
+    "q",
+    "atom",
+    "add",
+    "mul",
+    "sum"
+  ],
+  "q": [
+    "q",
+    "numerator",
+    "denominator"
+  ],
+  "atom": [
+    "atom",
+    "name",
+    "indices",
+    "ordered_base_covariant_derivatives"
+  ],
+  "add": [
+    "add",
+    "child_ids"
+  ],
+  "mul": [
+    "mul",
+    "child_ids"
+  ],
+  "sum": [
+    "sum",
+    "lexically_bound_[label,base_or_ambient]_pairs",
+    "child_id"
+  ],
+  "geometry_input": "R_h,F2_KK=rho0*F2_h,H3_KK=H3_h/rho0,F4_h,s=log(rho/rho0) in a base radial parallel frame; rho0 fixed under jets; normalized rho has value1",
+  "jet_convention": "jet() returns actual ordered coordinate partial derivatives at x=0, not Taylor coefficients",
+  "scope": "Exact geometry input. Not by itself the completed field action."
+}

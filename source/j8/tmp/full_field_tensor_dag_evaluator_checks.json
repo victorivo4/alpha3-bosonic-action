@@ -1,0 +1,8 @@
+{
+  "cases": 6,
+  "all_passed": true,
+  "dynamic_domain_refresh": true,
+  "independent_reused_binders": true,
+  "unused_bound_dimension": true,
+  "max_dense_elements": 121
+}

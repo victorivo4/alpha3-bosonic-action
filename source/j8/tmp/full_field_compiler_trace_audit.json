@@ -1,0 +1,15 @@
+{
+  "heterogeneous_tensor_trace": {
+    "compiled_exact": "-1081/6",
+    "direct_projected_matrix_trace": -180.16666666666666,
+    "passed": true
+  },
+  "ordered_spinor_trace": {
+    "compiled": 2528.0,
+    "direct_96_by_96_matrix": 2528.0,
+    "normalized_Clifford": 1,
+    "reverse_last_factors": -1,
+    "passed": true
+  },
+  "scope": "Tests graph routing, projector normalization and Clifford ordering; not the values of field templates."
+}

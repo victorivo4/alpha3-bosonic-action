@@ -1,0 +1,166 @@
+{
+  "scope": "Complete explicit covariant h-frame order-eight field polynomial of the one-loop determinant on a circle, summed over the nonzero windings.",
+  "mathematical_field_polynomial_complete": true,
+  "normalization": "J8; P8=16*J8 is a separate convention change, not applied to coefficient rows",
+  "physical_fields": [
+    "h_ij",
+    "phi",
+    "F2_h",
+    "H3_h",
+    "F4_h"
+  ],
+  "geometry": "ds11^2=h+rho^2(dz+C1)^2; rho=exp(2phi/3); derivatives are ordered h-covariant derivatives",
+  "density_factor": "sqrt(det h)*rho^(-2)",
+  "fixed_tensor_basis": "Explicit numerical delta/epsilon, horizontal/vertical H,N, P_n symmetrizers, W momentum tensor and C_alt Clifford tensors. Auxiliary11D fixed indices can be split into ten horizontal values and one vertical value; all physical field leaves are10D.",
+  "source_rows": 126418,
+  "retained_coefficient_graphs": 89966,
+  "cancelled_identity_graphs": 36452,
+  "explicit_field_templates": 173,
+  "scalar_field_DAG_nodes": 2211296,
+  "full_coverage_and_structural_validation": {
+    "complete": true,
+    "normalization": "J8, without factor16 conversion to P8",
+    "source_rows": 126418,
+    "all_scalar_M_rows_cancelled_by_weighted_identity": 36452,
+    "fully_covered_nontrivial_rows": 89966,
+    "explicit_field_templates": 173,
+    "sampled_compact_vs_expanded_state_cycle_maps": 20,
+    "scalar_nodes": 2211296,
+    "no_coordinate_or_unknown_operator_leaves": true,
+    "all_rows_weight8": true,
+    "source_sha256": "1fb36ee6ab31769a9e3cce79ff8a16425b4dd95298dc1daae2e71cdde145bfb2",
+    "templates_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+    "exported_graph_rows_match_source_exactly": true,
+    "terms_sha256": "a814c4b40114aba535b0d617efb7d8288cf1142983632daf2d618056a7bcf402",
+    "scope_only_metadata_patch": {
+      "old_sha256": "40d078f3056e90b24d02ce20ec9147f2ade63eb42f439a58fda6d2036ebe8413",
+      "new_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+      "only_changed_text": [
+        "Complete field-polynomial templates; graph composition pending",
+        "Complete explicit h-frame field-polynomial templates; accompanying 89966-graph composition is complete"
+      ]
+    }
+  },
+  "files": {
+    "full_field_polynomial_templates.json.gz": {
+      "bytes": 13655327,
+      "sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a"
+    },
+    "full_field_polynomial_terms.jsonl.gz": {
+      "bytes": 1593949,
+      "sha256": "a814c4b40114aba535b0d617efb7d8288cf1142983632daf2d618056a7bcf402"
+    },
+    "full_field_polynomial_compile.py": {
+      "bytes": 16350,
+      "sha256": "ad2d169624ce6e49ee63d2cbc417d03ba4e705e2701768085d746218bbfc923f"
+    },
+    "full_field_polynomial_validate.py": {
+      "bytes": 4580,
+      "sha256": "3b069c898ae428bcca27ff23134436949472fbc13e6d0011f76aa624fea29944"
+    },
+    "full_field_coefficient_kernels.py": {
+      "bytes": 8403,
+      "sha256": "2db5e2c54454a5e9e254448dad5145c42d32b0bb9ab6620dc9ffe03a04d776c6"
+    },
+    "full_field_polynomial_format.md": {
+      "bytes": 6587,
+      "sha256": "f3f0be65314f6f69b98c243abbefe85fbff82aa4068bafb3b38b5173334051e4"
+    },
+    "full_field_geometry_dag.py": {
+      "bytes": 23135,
+      "sha256": "ff4d82fa19925004a9454765df9caf50c571d22c0170a46cbf9c71faf13618ac"
+    },
+    "general_curvature_jets.py": {
+      "bytes": 5472,
+      "sha256": "756581808a0d2ce222bbcc49f969fbab8661f824598106b8543c946713722231"
+    },
+    "full_field_symbolic_kernels.py": {
+      "bytes": 6987,
+      "sha256": "750594a3d46cd4954e5cdbfef4e229aecf7a1674008fe9f9445375d3b46a549f"
+    },
+    "full_field_symbolic_trace.py": {
+      "bytes": 11493,
+      "sha256": "0fb96d058a079ac37640056fd15e8832042ca82c721eb162172d6925850a427c"
+    },
+    "full_field_fixed_10d.py": {
+      "bytes": 8955,
+      "sha256": "8d98aa354bd303a363483ee8c1e3c6ae9dbc71c8137bebda5ffa020088d104a4"
+    },
+    "full_field_fixed_10d_dag.py": {
+      "bytes": 6648,
+      "sha256": "c755836f8f2d968787c86a5cddf497a0aaf4ac1606c3e55ec59a1e721cf02ade"
+    },
+    "full_field_coefficient_kernels_checks.py": {
+      "bytes": 4161,
+      "sha256": "39199ca7a0a24964c0222ce29b567fc1ec5adafd90ac53d5fe195439c3ac161a"
+    },
+    "full_field_coefficient_kernels_checks.json": {
+      "bytes": 562,
+      "sha256": "e0b4ea08ef95a2a3093663ff7e2299a3e92bf7f0488b8bc5d8f7442dc2de6da1"
+    },
+    "full_field_coefficient_q_mixed_check.py": {
+      "bytes": 6078,
+      "sha256": "3d580a3ed746d8eb26e28cae258e079632147b1d4fee947c41f02f57647b193e"
+    },
+    "full_field_coefficient_q_mixed_check.json": {
+      "bytes": 960,
+      "sha256": "f6bf05cc2c282a07a768c03f4322ec536898001e6a2431b14d8750cab5eb7266"
+    },
+    "full_field_coefficient_q_fixed_jet_check.json": {
+      "bytes": 703,
+      "sha256": "5fd69ca6c735a6bbf376b81c3851471b5401e248406cad35da1003449624b2a3"
+    },
+    "full_field_identity_trace_checks.py": {
+      "bytes": 1997,
+      "sha256": "15caec48e661470bc2647169f753a65853ab3d8a58f238b7f6597deef60cd51a"
+    },
+    "full_field_identity_trace_checks.json": {
+      "bytes": 270,
+      "sha256": "48a169308e6cea1b2cc455b5b360b136d3b1ea0f693b4b427446babc966426b0"
+    },
+    "full_field_finite_choice_checks.py": {
+      "bytes": 2599,
+      "sha256": "57b830adf710b38bb462342f225d2c76203993f25f54e2b7397d53506ae007b2"
+    },
+    "full_field_finite_choice_checks.json": {
+      "bytes": 415,
+      "sha256": "214a4612462e976d2d6941e7669ae65880b8af24e221d9d62ddd66694906edca"
+    },
+    "full_field_hframe_export_checks.py": {
+      "bytes": 1420,
+      "sha256": "19f3bcccc56398b361ba27f75034d9d65e39bf6d9423a7a7388783aed75ef3bd"
+    },
+    "full_field_hframe_export_checks.json": {
+      "bytes": 286,
+      "sha256": "0aa4857d405467351373e53993e1aba6b0984f95a5cc22fa12e0cc44a03dd9dc"
+    },
+    "full_field_compaction_check.py": {
+      "bytes": 1639,
+      "sha256": "4c2f947910e6400a3c77efb66f1be820e03eed55b432cc458f36269b21837f0f"
+    },
+    "full_field_compaction_check.json": {
+      "bytes": 238,
+      "sha256": "9c068ffd362f60a9b8f4af86f918b54d35769b4041935bd4e6a8604da911b8d7"
+    },
+    "full_field_polynomial_validation.json": {
+      "bytes": 1148,
+      "sha256": "a43fe22971ded9863729db49e22b0c943265f7d78155a73d10ae948cffaafee2"
+    },
+    "full_field_coefficient_b_mixed_check.py": {
+      "bytes": 11304,
+      "sha256": "3e12a6594a73323f798911599297c99fecf89fe4a41bcaece553ec83fdd28157"
+    },
+    "full_field_compiler_hostile_checks.py": {
+      "bytes": 5424,
+      "sha256": "9b8c32610fd4d5e4fac04ad43e1bd392f7e1dcba924c2846fa506a0766bf9b6d"
+    },
+    "full_field_compiler_hostile_checks.json": {
+      "bytes": 1132,
+      "sha256": "667b48663e8179ce428e15162c67fbf34cd37578288bc152231f829078a46f0b"
+    },
+    "nonflat_winding_order8_partial.json.gz": {
+      "bytes": 1818005,
+      "sha256": "1fb36ee6ab31769a9e3cce79ff8a16425b4dd95298dc1daae2e71cdde145bfb2"
+    }
+  }
+}

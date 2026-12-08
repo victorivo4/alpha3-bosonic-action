@@ -1,0 +1,24 @@
+{
+  "scope": "Independent scoped-index and derivative audit of the field-only geometry DAG; no heat/action claim",
+  "scalar_hygiene": {
+    "mixed_s_square_01": 12,
+    "checks": 30,
+    "all_exact": true,
+    "evaluator_cache_entries": 3675
+  },
+  "curvature_hygiene": {
+    "formal_R0_squared_and_R0_R1_tests": 10,
+    "all_exact": true,
+    "note": "Tests polynomial curvature-jet contractions; does not assert arbitrary chosen R1 realizes all differential Bianchi constraints.",
+    "evaluator_cache_entries": 121936
+  },
+  "ordered_covariant_derivative_slots": {
+    "coordinate_Christoffel_comparisons": 39,
+    "all_exact": true,
+    "normal_normal_Hessian_s": 13,
+    "prior_derivative_slots_present": true,
+    "nonzero_KK_F2": "1/5",
+    "evaluator_cache_entries": 14535
+  },
+  "seconds": 1.1535699367523193
+}

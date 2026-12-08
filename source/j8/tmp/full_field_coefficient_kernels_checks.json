@@ -1,0 +1,21 @@
+{
+  "scope": "Curved-base, nonzero F2 and varying radius coefficient bridge vs independent numeric matrix/Christoffel assembler",
+  "tests": {
+    "form0": {
+      "closed_ordered_A_B_A_B_words": 9,
+      "largest_word_absolute_value": 0.0,
+      "components": 13,
+      "dag_nodes": 4003,
+      "passed": true
+    },
+    "diff": {
+      "closed_ordered_A_B_A_B_words": 9,
+      "largest_word_absolute_value": 1.0562572894645414,
+      "components": 117,
+      "dag_nodes": 9509,
+      "passed": true
+    }
+  },
+  "passed": true,
+  "seconds": 0.28839111328125
+}

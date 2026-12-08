@@ -1,0 +1,18 @@
+{
+  "anchor_outside_ordered_covariant_derivatives": true,
+  "rho_test_value": 2,
+  "actual_values": [
+    5.999999999999999,
+    1.5000000000000004,
+    3,
+    2.0
+  ],
+  "expected_values": [
+    6,
+    1.5,
+    3,
+    2
+  ],
+  "double_normalization_rejected": true,
+  "passed": true
+}

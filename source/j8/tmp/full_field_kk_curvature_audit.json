@@ -1,0 +1,42 @@
+{
+  "scope": "Full KK curvature and generic split tensor derivative action; no Ricci or field equations imposed",
+  "arithmetic": "exact rational polynomial jets",
+  "curvature_convention": "R_ABCD=g(A,R(C,D)B), [nabla_C,nabla_D]v^A=R^A_BCD v^B",
+  "checks": [
+    {
+      "seed": 1,
+      "base_dimension": 3,
+      "checked_jet_degree": 1,
+      "checks": {
+        "horizontal_curvature": true,
+        "mixed_curvature": true,
+        "two_vertical_curvature": true,
+        "all_Ricci_projections": true,
+        "existing_circle_adapted_bridge_curvature": true,
+        "generic_rank2_first_derivative": true,
+        "rank2_second_derivative_including_derivative_slot": true
+      },
+      "nonzero_F2": true,
+      "nonconstant_rho": true,
+      "nonzero_base_Riemann": true,
+      "seconds": 28.813250303268433
+    },
+    {
+      "seed": 4,
+      "base_dimension": 3,
+      "checked_jet_degree": 1,
+      "checks": {
+        "horizontal_curvature": true,
+        "mixed_curvature": true,
+        "two_vertical_curvature": true,
+        "all_Ricci_projections": true,
+        "generic_rank2_first_derivative": true,
+        "rank2_second_derivative_including_derivative_slot": true
+      },
+      "nonzero_F2": true,
+      "nonconstant_rho": true,
+      "nonzero_base_Riemann": true,
+      "seconds": 21.386165857315063
+    }
+  ]
+}

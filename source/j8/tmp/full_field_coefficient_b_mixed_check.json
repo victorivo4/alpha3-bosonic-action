@@ -1,0 +1,97 @@
+{
+  "scope": "Selected mixed coupled-boson symbol components with FULL11D ambient sums and231states. No heatcoefficient computed.",
+  "background": {
+    "F2_23": "3/8",
+    "H3_012": "2/7",
+    "F4_0123": "1/2+x0/5",
+    "logrho": "x0/3+x1/4+x0*x2/5"
+  },
+  "checks": [
+    {
+      "kind": "B",
+      "direction": null,
+      "out_state": "h",
+      "in_state": "c",
+      "out_component": [
+        0,
+        0
+      ],
+      "in_component": [
+        0,
+        1,
+        10
+      ],
+      "symbolic": [
+        -0.04166666666666668,
+        0.0
+      ],
+      "matrix_reference": [
+        -0.041666666666666664,
+        0.0
+      ],
+      "absolute_error": 1.3877787807814457e-17,
+      "nonzero": true,
+      "input_projection_factor": "1/6"
+    },
+    {
+      "kind": "B",
+      "direction": null,
+      "out_state": "c",
+      "in_state": "h",
+      "out_component": [
+        1,
+        3,
+        10
+      ],
+      "in_component": [
+        2,
+        3
+      ],
+      "symbolic": [
+        -0.07142857142857142,
+        0.0
+      ],
+      "matrix_reference": [
+        -0.07142857142857142,
+        0.0
+      ],
+      "absolute_error": 0.0,
+      "nonzero": true,
+      "input_projection_factor": "1/2"
+    },
+    {
+      "kind": "A",
+      "direction": 0,
+      "out_state": "h",
+      "in_state": "c",
+      "out_component": [
+        0,
+        0
+      ],
+      "in_component": [
+        1,
+        2,
+        3
+      ],
+      "symbolic": [
+        -0.11111111111111115,
+        0.0
+      ],
+      "matrix_reference": [
+        -0.11111111111111112,
+        0.0
+      ],
+      "absolute_error": 2.7755575615628914e-17,
+      "nonzero": true,
+      "input_projection_factor": "1/6"
+    }
+  ],
+  "all_passed": true,
+  "max_error": 2.7755575615628914e-17,
+  "seconds": 5.343585968017578,
+  "evaluator_cache_entries": 4054,
+  "constant_product_optimization_error": 0.0,
+  "background_zero_specialization": "OnlyR_h and knownhigherbasefieldjets were settozero; full11Dcovariantderivatives andKKcurvature retained.",
+  "scalar_evaluation": "IEEE double withexactrationalinputcoefficients; comparison tolerance3e-11",
+  "normalization": "Unrestricted projected tensor components. Threeform input columns carry1/6, offdiagonal symmetric-tensor input columns carry1/2; the full231state operator alreadyuses the prescribed DeWitt pairing."
+}

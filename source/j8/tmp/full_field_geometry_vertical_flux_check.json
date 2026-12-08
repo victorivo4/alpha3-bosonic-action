@@ -1,0 +1,11 @@
+{
+  "background": "flat base, F2=F4=0, H012=2/5, log(rho)=(3/7)x3",
+  "first_vertical_covariant_derivative": "6/35",
+  "second_vertical_covariant_derivative": "-36/245",
+  "first_formula": "(nabla_n G)_3012=u*h",
+  "second_formula": "(nabla_n nabla_n G)_012n=-2*u^2*h",
+  "numeric_coordinate_KK_assembler_agreement": true,
+  "prior_derivative_slot_contribution_required": true,
+  "circle_partial_derivatives_identically_zero": true,
+  "seconds": 0.5558290481567383
+}

@@ -1,0 +1,13 @@
+{
+  "direct_conjugation_tests": 2,
+  "Taylor_coefficients_checked_through_degree": 3,
+  "exact_zero_residuals": true,
+  "variable_nondiagonal_metric": true,
+  "noncommuting_Omega_and_B": true,
+  "swapping_B_Omega_detected": true,
+  "metric_divergence_identity_exact": true,
+  "negative_control_first_residual": [
+    "(0, (1, 0))",
+    "-2"
+  ]
+}

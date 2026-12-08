@@ -1,0 +1,7 @@
+fields	sectors (multisets)	classes	sum of counts	classes excluded by #G+#Gb odd only	classes excluded by |q| > 2(n-4) only	classes excluded by both	classes with count 0	classes checked by computation
+4	108	54	238	0	26	28	13	9
+5	170	85	5349	24	28	33	5	0
+6	248	124	30371	62	28	34	5	0
+7	310	155	51586	99	25	31	14	0
+8	274	137	22996	99	17	21	18	0
+all	1110	555	110540	284	124	147	55	9

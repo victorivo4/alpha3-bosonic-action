@@ -1,0 +1,10 @@
+{
+  "scope": "Fixed unnormalized P_n exact jet extraction, no heat operation",
+  "rho_mixed_derivative_checks_through_order8": 27,
+  "direct_derivative_crosschecks_through_order3": true,
+  "vertical_coordinate_derivative_zero": true,
+  "P_definition": "P_n(D;I)=sum_permutations product H(D_r,I_perm(r)); no1/n!",
+  "passed": true,
+  "seconds": 5.199289321899414,
+  "DAG_nodes": 2785
+}

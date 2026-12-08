@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "normalization": "J8, without factor16 conversion to P8",
+  "source_rows": 126418,
+  "all_scalar_M_rows_cancelled_by_weighted_identity": 36452,
+  "fully_covered_nontrivial_rows": 89966,
+  "explicit_field_templates": 173,
+  "sampled_compact_vs_expanded_state_cycle_maps": 20,
+  "scalar_nodes": 2211296,
+  "no_coordinate_or_unknown_operator_leaves": true,
+  "all_rows_weight8": true,
+  "source_sha256": "1fb36ee6ab31769a9e3cce79ff8a16425b4dd95298dc1daae2e71cdde145bfb2",
+  "templates_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+  "exported_graph_rows_match_source_exactly": true,
+  "terms_sha256": "a814c4b40114aba535b0d617efb7d8288cf1142983632daf2d618056a7bcf402",
+  "scope_only_metadata_patch": {
+    "old_sha256": "40d078f3056e90b24d02ce20ec9147f2ade63eb42f439a58fda6d2036ebe8413",
+    "new_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+    "only_changed_text": [
+      "Complete field-polynomial templates; graph composition pending",
+      "Complete explicit h-frame field-polynomial templates; accompanying 89966-graph composition is complete"
+    ]
+  }
+}

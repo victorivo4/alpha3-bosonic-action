@@ -1,0 +1,204 @@
+{
+ "sector": "F2x2_Px6",
+ "parity": "even",
+ "stage": "native",
+ "n_cols": 2,
+ "rank_pointwise": 2,
+ "basis_dimension": 2,
+ "terms": [
+  {
+   "col": 0,
+   "c": [
+    -7444438,
+    688905
+   ],
+   "m": [
+    [
+     "P",
+     [
+      0
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      0
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      1
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      1
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      2
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      2
+     ],
+     []
+    ],
+    [
+     "F2",
+     [],
+     [
+      3,
+      4
+     ]
+    ],
+    [
+     "F2",
+     [],
+     [
+      3,
+      4
+     ]
+    ]
+   ],
+   "eps": null
+  },
+  {
+   "col": 1,
+   "c": [
+    6632168,
+    98415
+   ],
+   "m": [
+    [
+     "P",
+     [
+      0
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      0
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      1
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      1
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      2
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      3
+     ],
+     []
+    ],
+    [
+     "F2",
+     [],
+     [
+      2,
+      4
+     ]
+    ],
+    [
+     "F2",
+     [],
+     [
+      3,
+      4
+     ]
+    ]
+   ],
+   "eps": null
+  }
+ ],
+ "primes": [
+  2147483629,
+  2147483549,
+  2147483497
+ ],
+ "points": {
+  "fit": "rank per prime",
+  "fresh": 32
+ },
+ "inputs": {
+  "columns_source": "C7.B.basis",
+  "columns_sha256": "b4a6bccc5233a1db657206a2f5717cd77bed62eefabc5cbbc0758cb84ac22696",
+  "export_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+  "oracle": "C7.A2.sector_values"
+ },
+ "splits": [
+  {
+   "split": "F2.0x2_P.1x6",
+   "n_cols": 2,
+   "rank": 2,
+   "pointwise_rank": 2,
+   "nonzero": 2,
+   "kept": [
+    0,
+    1
+   ],
+   "points": [
+    34,
+    34,
+    34
+   ],
+   "blades": {
+    "F2.0": 2,
+    "P.1": 2
+   },
+   "oracle_seconds": [
+    0.01,
+    0.0,
+    0.0
+   ],
+   "design_seconds": [
+    0.79,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "what": "32 held-out sparse jets per prime, three primes (third prime not used for reconstruction)",
+   "ok": true
+  },
+  {
+   "what": "rank of the monomial matrix equals C pointwise rank in every split",
+   "ok": true
+  }
+ ],
+ "seconds": 0.8
+}

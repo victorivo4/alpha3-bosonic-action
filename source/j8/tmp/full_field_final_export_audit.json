@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "scope": "Completed factored local ten-dimensional h-frame scalar expression of the specified squared-determinant Gaussian; not minimal-basis/E-frame/string-invariant proof",
+  "explicit_templates": 173,
+  "template_alternatives": 854,
+  "scalar_nodes": 2211296,
+  "source_graphs": 126418,
+  "exported_field_graphs": 89966,
+  "M_only_cancelled_graphs": 36452,
+  "allowed_operations": [
+    "add",
+    "atom",
+    "exp",
+    "mul",
+    "q",
+    "sum"
+  ],
+  "physical_leaves": [
+    "F2_h",
+    "F4_h",
+    "H3_h",
+    "R_h",
+    "phi"
+  ],
+  "fixed_numeric_leaves": [
+    "H",
+    "N",
+    "P_1",
+    "P_2",
+    "P_3",
+    "P_4",
+    "P_5",
+    "P_6",
+    "P_7",
+    "P_8",
+    "delta",
+    "delta11",
+    "epsilon11"
+  ],
+  "all_template_roots_exist": true,
+  "all_template_free_indices_closed_by_public_or_selected_local_scopes": true,
+  "all_graph_references_and_arities_resolve": true,
+  "all_written_rows_independently_match_source": true,
+  "all_written_rows_weight_eight": true,
+  "source_vertical_slots_all_empty": true,
+  "max_momentum_slots": 22,
+  "normalization": "J8; flat product, vanishing connection and constant single-bundle E gives trace(E^4); no factor16 in rows",
+  "frame": "h=e^(-phi/6)g_E, circle-anchor factors restored outside derivatives",
+  "templates_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+  "terms_sha256": "a814c4b40114aba535b0d617efb7d8288cf1142983632daf2d618056a7bcf402",
+  "source_sha256": "1fb36ee6ab31769a9e3cce79ff8a16425b4dd95298dc1daae2e71cdde145bfb2",
+  "limits": [
+    "No minimal basis reduction or full Einstein-frame expansion is asserted.",
+    "Finite Clifford/projector/state sums are explicit numeric contractions, not field-dependent traces.",
+    "Global fermion phase and supersymmetric/string-theory completion are outside the supplied squared determinant."
+  ],
+  "seconds": 14.974081993103027,
+  "composition_conclusion": "All terms of the specified universal order-eight coefficient have been substituted into explicit field-only templates and finite numeric contractions. This is a completed factored h-frame local expression, conditional on the separately derived Hessian, winding prescription and analytic continuation; this audit is not an independent recomputation of every coefficient.",
+  "remaining_mathematical_assumptions": [
+    "The separately derived gauge-fixed quadratic operators and their contour/analytic-square prescription are the intended one-loop Gaussian.",
+    "The local derivative expansion and nonzero-winding integration used in the universal coefficient table are valid in their stated free-circle, periodic-spin, bulk setting.",
+    "The base-RNC, circle-connection and covariant-jet substitution identities are the separately audited ones; the serialized audit checks their complete substitution and closure, not an independent rederivation of every identity."
+  ]
+}

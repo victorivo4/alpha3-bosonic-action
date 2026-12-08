@@ -1,0 +1,4 @@
+# F5F5F5F5F5F5F5F5 (neutral): eight fields, eight F5 (self-conjugate, real coefficients); scheme U; the F5^8 term list (with the F5^8 part of W(C,T) it makes the F5^8 sector, action/iib/README.md).
+# L8 ⊃ alpha f_w sum c * M (w = q/2 = 0 here), L = K as written (conj real_as_is); phase rule: c* = (-1)^n c, n = #G+#Gb+#F5 = 8, c real; c multiplies the monomial as written; a term line is 'coefficient  monomial': factors in slot order, each field's own indices (F5 5); repeated letters contracted with the metric (mostly plus); multilinear, summed over slot -> leg maps of identical species, no extra n!; legs F5 = i(f+*f)/2; the five basis monomials with zero coefficient are dropped
+1/10616832  F5_{abcde} F5_{fghij} F5_{fghik} F5_{lmnop} F5_{jqrst} F5_{abckl} F5_{mqrst} F5_{denop}
+-59/331776  F5_{abcde} F5_{fghij} F5_{klmno} F5_{kpqrs} F5_{abfgh} F5_{lpqrt} F5_{cdeis} F5_{jmnot}

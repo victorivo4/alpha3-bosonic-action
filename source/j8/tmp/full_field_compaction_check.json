@@ -1,0 +1,10 @@
+{
+  "before_after_roots_equal": true,
+  "construction_after_compaction_preserves_prior_roots": true,
+  "component_count": 121,
+  "nonzero_components": 11,
+  "before_nodes": 1727,
+  "after_nodes": 267,
+  "templates": 5,
+  "passed": true
+}

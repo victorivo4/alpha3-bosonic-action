@@ -1,0 +1,6 @@
+{
+  "volume_minus_i_exact": true,
+  "antisymmetric_block_components_checked": 27,
+  "fixed_C_alt_serialization": true,
+  "parallel_fixed_tensors": true
+}

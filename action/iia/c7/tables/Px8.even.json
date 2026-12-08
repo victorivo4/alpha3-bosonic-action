@@ -1,0 +1,132 @@
+{
+ "sector": "Px8",
+ "parity": "even",
+ "stage": "native",
+ "n_cols": 1,
+ "rank_pointwise": 1,
+ "basis_dimension": 1,
+ "terms": [
+  {
+   "col": 0,
+   "c": [
+    46010816,
+    688905
+   ],
+   "m": [
+    [
+     "P",
+     [
+      0
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      0
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      1
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      1
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      2
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      2
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      3
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      3
+     ],
+     []
+    ]
+   ],
+   "eps": null
+  }
+ ],
+ "primes": [
+  2147483629,
+  2147483549,
+  2147483497
+ ],
+ "points": {
+  "fit": "rank per prime",
+  "fresh": 32
+ },
+ "inputs": {
+  "columns_source": "C7.B.basis",
+  "columns_sha256": "2baf45b3b065ecd982ef6c4528cf208628727d547e1d57807cc58495c0954338",
+  "export_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+  "oracle": "C7.A2.sector_values"
+ },
+ "splits": [
+  {
+   "split": "P.1x8",
+   "n_cols": 1,
+   "rank": 1,
+   "pointwise_rank": 1,
+   "nonzero": 1,
+   "kept": [
+    0
+   ],
+   "points": [
+    33,
+    33,
+    33
+   ],
+   "blades": {
+    "P.1": 2
+   },
+   "oracle_seconds": [
+    0.02,
+    0.0,
+    0.0
+   ],
+   "design_seconds": [
+    0.76,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "what": "32 held-out sparse jets per prime, three primes (third prime not used for reconstruction)",
+   "ok": true
+  },
+  {
+   "what": "rank of the monomial matrix equals C pointwise rank in every split",
+   "ok": true
+  }
+ ],
+ "seconds": 0.8
+}

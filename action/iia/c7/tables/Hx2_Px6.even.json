@@ -1,0 +1,198 @@
+{
+ "sector": "Hx2_Px6",
+ "parity": "even",
+ "stage": "native",
+ "n_cols": 2,
+ "rank_pointwise": 2,
+ "basis_dimension": 2,
+ "terms": [
+  {
+   "col": 0,
+   "c": [
+    32197778,
+    2066715
+   ],
+   "m": [
+    [
+     "H",
+     [],
+     [
+      0,
+      1,
+      2
+     ]
+    ],
+    [
+     "H",
+     [],
+     [
+      0,
+      1,
+      2
+     ]
+    ],
+    [
+     "P",
+     [
+      3
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      3
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      4
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      4
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      5
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      5
+     ],
+     []
+    ]
+   ],
+   "eps": null
+  },
+  {
+   "col": 1,
+   "c": [
+    18628976,
+    98415
+   ],
+   "m": [
+    [
+     "H",
+     [],
+     [
+      0,
+      1,
+      2
+     ]
+    ],
+    [
+     "H",
+     [],
+     [
+      0,
+      1,
+      3
+     ]
+    ],
+    [
+     "P",
+     [
+      2
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      3
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      4
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      4
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      5
+     ],
+     []
+    ],
+    [
+     "P",
+     [
+      5
+     ],
+     []
+    ]
+   ],
+   "eps": null
+  }
+ ],
+ "primes": [
+  2147483629,
+  2147483549,
+  2147483497
+ ],
+ "points": {
+  "fit": [
+   38,
+   38
+  ],
+  "fresh": 32
+ },
+ "inputs": {
+  "columns_source": "C7.B.basis",
+  "columns_sha256": "5e25e0ccec1bbc885516df84f1e930703c6a54f082623529079f2794546e1595",
+  "export_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+  "oracle": "C7.A2.degree_values",
+  "family": "H.0+P.1",
+  "family_unknowns": 38
+ },
+ "splits": [
+  {
+   "split": "H.0x2_P.1x6",
+   "n_cols": 2,
+   "rank": 2,
+   "pointwise_rank": 2,
+   "nonzero": 2,
+   "kept": [
+    0,
+    1
+   ],
+   "route": "family:H.0+P.1"
+  }
+ ],
+ "checks": [
+  {
+   "what": "joint matrix of the support H.0+P.1 invertible at both fit primes (38 coefficients)",
+   "ok": true
+  },
+  {
+   "what": "32 held-out jets at each fit prime",
+   "ok": true
+  },
+  {
+   "what": "32 fresh jets at the third prime against the reconstructed tables of every unit of the support",
+   "ok": true
+  }
+ ]
+}

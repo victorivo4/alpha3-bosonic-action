@@ -1,0 +1,72 @@
+{
+  "source_complete": true,
+  "source_rows": 126418,
+  "M_only_rows": 36452,
+  "nonmetric_rows": 89966,
+  "required_templates": 173,
+  "all_graph_weights_are_eight": true,
+  "all_graph_indices_have_two_incidents": true,
+  "base_versus_ambient_domains_checked": true,
+  "max_momentum_slots": 24,
+  "sampled_full_state_compositions": 48,
+  "compact_vs_expanded_state_compositions_equal": true,
+  "projector_rank_checks": [
+    [
+      "B",
+      "h",
+      "66",
+      "1"
+    ],
+    [
+      "B",
+      "c",
+      "165",
+      "1"
+    ],
+    [
+      "diff",
+      "1",
+      "11",
+      "-2"
+    ],
+    [
+      "form2",
+      "2",
+      "55",
+      "-2"
+    ],
+    [
+      "form1",
+      "1",
+      "11",
+      "3"
+    ],
+    [
+      "form0",
+      "0",
+      "1",
+      "-4"
+    ],
+    [
+      "VS",
+      "vs",
+      "352",
+      "-1/2"
+    ],
+    [
+      "Q",
+      "s",
+      "32",
+      "1"
+    ],
+    [
+      "D",
+      "s",
+      "32",
+      "1/2"
+    ]
+  ],
+  "M_only_weighted_dimension": "0",
+  "normalization": "source constant-B^4 coefficient is1: J8, not16J8",
+  "template_completeness_not_asserted_by_this_test": true
+}

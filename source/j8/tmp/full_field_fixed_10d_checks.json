@@ -1,0 +1,84 @@
+{
+  "Clifford11_vs_reduced10_cases": 320,
+  "nonzero_cases": 68,
+  "max_matrix_error": 0,
+  "epsilon_vertical_positions": 11,
+  "high_jet_permutation_checks": 8,
+  "W_moments": {
+    "0": [
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "2": [
+      [
+        -3,
+        4
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "4": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "6": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "8": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "contradictory_H_N_constraints": true,
+  "isolated_loop_11_equals10_plus1": true,
+  "joint_Clifford_W_contractions": {
+    "2": [
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "4": [
+      [
+        20,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "scope": "Fixed numerical tensors and index domains only; no additional physical-action coefficient supplied."
+}

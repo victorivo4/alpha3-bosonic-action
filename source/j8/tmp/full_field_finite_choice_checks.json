@@ -1,0 +1,23 @@
+{
+  "selected_locals_only": {
+    "got": 28.0,
+    "expected": 28,
+    "wrong_union_of_alternative_locals_would_give": 44
+  },
+  "exact_imaginary_coefficients_preserved": {
+    "got": 24.0,
+    "expected": 24
+  },
+  "fresh_scope_per_factor_with_identical_local_name": true,
+  "Clifford_word_order": {
+    "forward": [
+      0.0,
+      1.0
+    ],
+    "reverse": [
+      0.0,
+      -1.0
+    ]
+  },
+  "passed": true
+}

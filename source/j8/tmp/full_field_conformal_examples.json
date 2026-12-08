@@ -1,0 +1,2014 @@
+{
+  "R_h": [
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "R_E",
+          "indices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          1,
+          144
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          -1,
+          144
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "R_h_i0_R_h_i3_norm"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "R_h_i0_R_h_i3_norm"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          1,
+          144
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          -1,
+          144
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          1,
+          144
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "R_h_i0_R_h_i3_norm"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "R_h_i0_R_h_i3_norm"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          -1,
+          144
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "d"
+          ]
+        }
+      ]
+    }
+  ],
+  "nabla_h_F4": [
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "c",
+            "d",
+            "e"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "a",
+            "c",
+            "d",
+            "e"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "nabla_h_F4_step0_d0",
+            "c",
+            "d",
+            "e"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_F4_step0_d0"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "a",
+            "d",
+            "e"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "nabla_h_F4_step0_d1",
+            "d",
+            "e"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_F4_step0_d1"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "c",
+            "a",
+            "e"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "c",
+            "nabla_h_F4_step0_d2",
+            "e"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_F4_step0_d2"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "c",
+            "d",
+            "a"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "e"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        5,
+        12
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        5,
+        12
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F4",
+          "indices": [
+            "b",
+            "c",
+            "d",
+            "nabla_h_F4_step0_d3"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "e"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_F4_step0_d3"
+          ]
+        }
+      ]
+    }
+  ],
+  "nabla_h_nabla_h_s": [
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          1,
+          9
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        6
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        1,
+        6
+      ],
+      "coefficient": [
+        [
+          -1,
+          18
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_nabla_h_s_step0_d0"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_nabla_h_s_step0_d0"
+          ]
+        }
+      ]
+    }
+  ],
+  "nabla_h_G_vertical": [
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "d"
+          ],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          -5,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "a",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "nabla_h_G_vertical_step0_d0",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_G_vertical_step0_d0"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "nabla_h_G_vertical_step0_d1",
+            "d"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_G_vertical_step0_d1"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "a"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        -1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        0,
+        1
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "nabla_h_G_vertical_step0_d2"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_G_vertical_step0_d2"
+          ]
+        }
+      ]
+    }
+  ],
+  "nabla_h_F2_KK": [
+    {
+      "local_exponent_phi": [
+        1,
+        4
+      ],
+      "constant_anchor_exponent_phi0": [
+        2,
+        3
+      ],
+      "point_exponent_phi": [
+        11,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F2",
+          "indices": [
+            "b",
+            "c"
+          ],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        4
+      ],
+      "constant_anchor_exponent_phi0": [
+        2,
+        3
+      ],
+      "point_exponent_phi": [
+        11,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F2",
+          "indices": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        4
+      ],
+      "constant_anchor_exponent_phi0": [
+        2,
+        3
+      ],
+      "point_exponent_phi": [
+        11,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F2",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        4
+      ],
+      "constant_anchor_exponent_phi0": [
+        2,
+        3
+      ],
+      "point_exponent_phi": [
+        11,
+        12
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F2",
+          "indices": [
+            "nabla_h_F2_KK_step0_d0",
+            "c"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_F2_KK_step0_d0"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        4
+      ],
+      "constant_anchor_exponent_phi0": [
+        2,
+        3
+      ],
+      "point_exponent_phi": [
+        11,
+        12
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F2",
+          "indices": [
+            "b",
+            "a"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        4
+      ],
+      "constant_anchor_exponent_phi0": [
+        2,
+        3
+      ],
+      "point_exponent_phi": [
+        11,
+        12
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "F2",
+          "indices": [
+            "b",
+            "nabla_h_F2_KK_step0_d1"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_F2_KK_step0_d1"
+          ]
+        }
+      ]
+    }
+  ],
+  "nabla_h_H3_KK": [
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "d"
+          ],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "a",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "nabla_h_H3_KK_step0_d0",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_H3_KK_step0_d0"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "nabla_h_H3_KK_step0_d1",
+            "d"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_H3_KK_step0_d1"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "a"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "local_exponent_phi": [
+        1,
+        3
+      ],
+      "constant_anchor_exponent_phi0": [
+        -2,
+        3
+      ],
+      "point_exponent_phi": [
+        -1,
+        3
+      ],
+      "coefficient": [
+        [
+          -1,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "atoms": [
+        {
+          "tensor": "H3",
+          "indices": [
+            "b",
+            "c",
+            "nabla_h_H3_KK_step0_d2"
+          ]
+        },
+        {
+          "tensor": "delta",
+          "indices": [
+            "a",
+            "d"
+          ]
+        },
+        {
+          "tensor": "phi",
+          "indices": [],
+          "covariant_derivatives": [
+            "nabla_h_H3_KK_step0_d2"
+          ]
+        }
+      ]
+    }
+  ]
+}

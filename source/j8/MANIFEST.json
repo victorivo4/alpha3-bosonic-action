@@ -1,0 +1,457 @@
+{
+  "created_utc": "2026-10-24T00:35:19.521509+00:00",
+  "title": "Complete factored local finite-winding bosonic field polynomial in the ten-dimensional h frame",
+  "normalization": "Coefficient data are J8; DeltaS8=zeta(3)alphaPrime^3/[384(2kappa10^2)] integral sqrt(h)rho^-2 J8. Equivalently P8=16J8 has prefactor1/6144.",
+  "scope": "Unreduced local expression in the ten-dimensional h frame. Its reduction to a basis of local terms (C7) and to a minimal on-shell basis (C10) is in action/iia.",
+  "audit": {
+    "passed": true,
+    "scope": "Completed factored local ten-dimensional h-frame scalar expression of the one-loop determinant",
+    "explicit_templates": 173,
+    "template_alternatives": 854,
+    "scalar_nodes": 2211296,
+    "source_graphs": 126418,
+    "exported_field_graphs": 89966,
+    "M_only_cancelled_graphs": 36452,
+    "allowed_operations": [
+      "add",
+      "atom",
+      "exp",
+      "mul",
+      "q",
+      "sum"
+    ],
+    "physical_leaves": [
+      "F2_h",
+      "F4_h",
+      "H3_h",
+      "R_h",
+      "phi"
+    ],
+    "fixed_numeric_leaves": [
+      "H",
+      "N",
+      "P_1",
+      "P_2",
+      "P_3",
+      "P_4",
+      "P_5",
+      "P_6",
+      "P_7",
+      "P_8",
+      "delta",
+      "delta11",
+      "epsilon11"
+    ],
+    "all_template_roots_exist": true,
+    "all_template_free_indices_closed_by_public_or_selected_local_scopes": true,
+    "all_graph_references_and_arities_resolve": true,
+    "all_written_rows_independently_match_source": true,
+    "all_written_rows_weight_eight": true,
+    "source_vertical_slots_all_empty": true,
+    "max_momentum_slots": 22,
+    "normalization": "J8; flat product, vanishing connection and constant single-bundle E gives trace(E^4); no factor16 in rows",
+    "frame": "h=e^(-phi/6)g_E, circle-anchor factors restored outside derivatives",
+    "templates_sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a",
+    "terms_sha256": "a814c4b40114aba535b0d617efb7d8288cf1142983632daf2d618056a7bcf402",
+    "source_sha256": "1fb36ee6ab31769a9e3cce79ff8a16425b4dd95298dc1daae2e71cdde145bfb2",
+    "limits": [
+      "No minimal basis reduction or full Einstein-frame expansion is asserted.",
+      "Finite Clifford/projector/state sums are explicit numeric contractions, not field-dependent traces.",
+      "Global fermion phase and supersymmetric/string-theory completion are outside the supplied squared determinant."
+    ],
+    "seconds": 14.974081993103027,
+    "composition_conclusion": "All terms of the specified universal order-eight coefficient have been substituted into explicit field-only templates and finite numeric contractions. This is a completed factored h-frame local expression, conditional on the separately derived Hessian, winding prescription and analytic continuation; this audit is not an independent recomputation of every coefficient.",
+    "remaining_mathematical_assumptions": [
+      "The separately derived gauge-fixed quadratic operators and their contour/analytic-square prescription are the intended one-loop Gaussian.",
+      "The local derivative expansion and nonzero-winding integration used in the universal coefficient table are valid in their stated free-circle, periodic-spin, bulk setting.",
+      "The base-RNC, circle-connection and covariant-jet substitution identities are the separately audited ones; the serialized audit checks their complete substitution and closure, not an independent rederivation of every identity."
+    ]
+  },
+  "files": [
+    {
+      "path": "tmp/full_field_coefficient_audit.json",
+      "bytes": 347,
+      "sha256": "ef6f6a67d0387177cbb3090ca329b06f5110347b9fac83ba272836f5e75d7b45"
+    },
+    {
+      "path": "tmp/full_field_coefficient_audit.py",
+      "bytes": 4889,
+      "sha256": "34f2f5d5fea5e613ddeab7d2e4d45e30e45c1cc318cca8379a11a84577dd285a"
+    },
+    {
+      "path": "tmp/full_field_coefficient_audit_manifest.json",
+      "bytes": 1558,
+      "sha256": "c5eb71d9072c4a163bd95d25b76b68f47c2fce872f9dd1d44a5e4d9add77901c"
+    },
+    {
+      "path": "tmp/full_field_coefficient_b_mixed_check.json",
+      "bytes": 2348,
+      "sha256": "878902c33f1f4e9a0625ab7c2af17464d0bfe966c2d041360c46184d695d2ddb"
+    },
+    {
+      "path": "tmp/full_field_coefficient_b_mixed_check.py",
+      "bytes": 14553,
+      "sha256": "d2c15521d789f84e5427f075304b32b82a5a232568ef7bf2041240161163363c"
+    },
+    {
+      "path": "tmp/full_field_coefficient_kernels.py",
+      "bytes": 8403,
+      "sha256": "2db5e2c54454a5e9e254448dad5145c42d32b0bb9ab6620dc9ffe03a04d776c6"
+    },
+    {
+      "path": "tmp/full_field_coefficient_kernels_checks.json",
+      "bytes": 562,
+      "sha256": "e0b4ea08ef95a2a3093663ff7e2299a3e92bf7f0488b8bc5d8f7442dc2de6da1"
+    },
+    {
+      "path": "tmp/full_field_coefficient_kernels_checks.py",
+      "bytes": 4161,
+      "sha256": "39199ca7a0a24964c0222ce29b567fc1ec5adafd90ac53d5fe195439c3ac161a"
+    },
+    {
+      "path": "tmp/full_field_coefficient_q_fixed_jet_check.json",
+      "bytes": 703,
+      "sha256": "5fd69ca6c735a6bbf376b81c3851471b5401e248406cad35da1003449624b2a3"
+    },
+    {
+      "path": "tmp/full_field_coefficient_q_mixed_check.json",
+      "bytes": 960,
+      "sha256": "f6bf05cc2c282a07a768c03f4322ec536898001e6a2431b14d8750cab5eb7266"
+    },
+    {
+      "path": "tmp/full_field_coefficient_q_mixed_check.py",
+      "bytes": 6078,
+      "sha256": "3d580a3ed746d8eb26e28cae258e079632147b1d4fee947c41f02f57647b193e"
+    },
+    {
+      "path": "tmp/full_field_compaction_check.json",
+      "bytes": 238,
+      "sha256": "9c068ffd362f60a9b8f4af86f918b54d35769b4041935bd4e6a8604da911b8d7"
+    },
+    {
+      "path": "tmp/full_field_compaction_check.py",
+      "bytes": 1639,
+      "sha256": "4c2f947910e6400a3c77efb66f1be820e03eed55b432cc458f36269b21837f0f"
+    },
+    {
+      "path": "tmp/full_field_compiler_hostile_checks.json",
+      "bytes": 1132,
+      "sha256": "667b48663e8179ce428e15162c67fbf34cd37578288bc152231f829078a46f0b"
+    },
+    {
+      "path": "tmp/full_field_compiler_hostile_checks.py",
+      "bytes": 5424,
+      "sha256": "9b8c32610fd4d5e4fac04ad43e1bd392f7e1dcba924c2846fa506a0766bf9b6d"
+    },
+    {
+      "path": "tmp/full_field_compiler_trace_audit.json",
+      "bytes": 445,
+      "sha256": "4ca83e7e5d24a9fbca22f368412cc068121d0871678d6d49c333162aa51c916e"
+    },
+    {
+      "path": "tmp/full_field_compiler_trace_audit.py",
+      "bytes": 4125,
+      "sha256": "9f2b26fe2310ed001a802b7cabd00f86f19790b5e824ce21eebfed7add28bd04"
+    },
+    {
+      "path": "tmp/full_field_conformal_checks.json",
+      "bytes": 983,
+      "sha256": "ac8f36e339d352e496b4216430a1240acce27025c08c2bb0714a1e6fb3d85b77"
+    },
+    {
+      "path": "tmp/full_field_conformal_checks.py",
+      "bytes": 6358,
+      "sha256": "64907bf65c8d80c96c1c4ff4c6378d280bee9afb5062abfc3651ad31d7580659"
+    },
+    {
+      "path": "tmp/full_field_conformal_examples.json",
+      "bytes": 31551,
+      "sha256": "b5c76d916432b4b2427d995ac982ebf9cf231c534cec2438efe59f39773795ee"
+    },
+    {
+      "path": "tmp/full_field_conformal_manifest.json",
+      "bytes": 991,
+      "sha256": "8be1a152f26947d82ab51a99c182f9c63e29c6a5ef51948b2019fddd9120c2cf"
+    },
+    {
+      "path": "tmp/full_field_conformal_rules.json",
+      "bytes": 1361,
+      "sha256": "251f2b6ca61776cdd26ed41908d89748319cec37dee4aa69f9b6fc596b078e82"
+    },
+    {
+      "path": "tmp/full_field_conformal_rules.py",
+      "bytes": 7584,
+      "sha256": "4623842a5d144f860c13dda7f646984500f1a5c3ad2d0d03efcd9a52da8cfcdb"
+    },
+    {
+      "path": "tmp/full_field_final_export_audit.json",
+      "bytes": 2913,
+      "sha256": "77da786261cf0e40bb3b1d4be36f3fe3a89d16ead104378e14afeb4f8eff0d89"
+    },
+    {
+      "path": "tmp/full_field_final_export_audit.py",
+      "bytes": 8684,
+      "sha256": "d0d11a1e67190f63a65aac63849ff1d4645b32841d4844dafd82de31928b432c"
+    },
+    {
+      "path": "tmp/full_field_finite_choice_checks.json",
+      "bytes": 415,
+      "sha256": "214a4612462e976d2d6941e7669ae65880b8af24e221d9d62ddd66694906edca"
+    },
+    {
+      "path": "tmp/full_field_finite_choice_checks.py",
+      "bytes": 2599,
+      "sha256": "57b830adf710b38bb462342f225d2c76203993f25f54e2b7397d53506ae007b2"
+    },
+    {
+      "path": "tmp/full_field_fixed_10d.py",
+      "bytes": 8955,
+      "sha256": "8d98aa354bd303a363483ee8c1e3c6ae9dbc71c8137bebda5ffa020088d104a4"
+    },
+    {
+      "path": "tmp/full_field_fixed_10d_checks.json",
+      "bytes": 1076,
+      "sha256": "a10793c1affb80699bdf4f18556cf75db6d9fab1b41af84113030edce83538d2"
+    },
+    {
+      "path": "tmp/full_field_fixed_10d_checks.py",
+      "bytes": 6406,
+      "sha256": "3712b2838c2b35238ff033feb4e816e8189136dd7c382e4456937f55581d8fac"
+    },
+    {
+      "path": "tmp/full_field_fixed_10d_dag.py",
+      "bytes": 6648,
+      "sha256": "c755836f8f2d968787c86a5cddf497a0aaf4ac1606c3e55ec59a1e721cf02ade"
+    },
+    {
+      "path": "tmp/full_field_fixed_10d_dag_checks.json",
+      "bytes": 557,
+      "sha256": "6741eb2020a94a35b642dfe9d816854ef30ab6131b0f4c1115714b8af33dbc77"
+    },
+    {
+      "path": "tmp/full_field_fixed_10d_dag_checks.py",
+      "bytes": 4220,
+      "sha256": "e945873d316af4643e51bf7103af9e99c1660f34f6ff622379847a9305f4a3ab"
+    },
+    {
+      "path": "tmp/full_field_fixed_10d_manifest.json",
+      "bytes": 1807,
+      "sha256": "1cf7ce04daaf4d0741ac70ec7f9f67067ae24c7bb5fc0f2527e5a6b4e48cf043"
+    },
+    {
+      "path": "tmp/full_field_geometry_checks.json",
+      "bytes": 370,
+      "sha256": "546c3c28470f72033dd055f4bbb2f50e21ba748a6d98db49a9bbdb0e9387bb24"
+    },
+    {
+      "path": "tmp/full_field_geometry_checks.py",
+      "bytes": 5399,
+      "sha256": "10a252755716c98eacd33126b8415d7d1c99fdc2d548da32ebf79c73326bf432"
+    },
+    {
+      "path": "tmp/full_field_geometry_dag.py",
+      "bytes": 23135,
+      "sha256": "ff4d82fa19925004a9454765df9caf50c571d22c0170a46cbf9c71faf13618ac"
+    },
+    {
+      "path": "tmp/full_field_geometry_fixed_jet_check.json",
+      "bytes": 386,
+      "sha256": "8ee48fa0a49ef3d325e1e4bb819962ee004c115532042aac4919cc3557216aa9"
+    },
+    {
+      "path": "tmp/full_field_geometry_fixed_jet_check.py",
+      "bytes": 2456,
+      "sha256": "a5800c8cc68f4379d89584710cb9ac069ceecaa7696bdba2e07bcb6d5e9fa146"
+    },
+    {
+      "path": "tmp/full_field_geometry_independent_audit.json",
+      "bytes": 821,
+      "sha256": "8efa3b5162a9dcbc896795d6066c72fb08365a3f37ccd516ed05600d5337dfbd"
+    },
+    {
+      "path": "tmp/full_field_geometry_independent_audit.py",
+      "bytes": 8753,
+      "sha256": "ed82c16c9f52aa16de0ff74daa757b7eedb01b6082b3ec311e5acc41b0f7dd09"
+    },
+    {
+      "path": "tmp/full_field_geometry_manifest.json",
+      "bytes": 1889,
+      "sha256": "866fcb67d8185cd398ee7a1636b6301ae0d066dc0fa3f3ca8011e262aef15154"
+    },
+    {
+      "path": "tmp/full_field_geometry_schema.json",
+      "bytes": 805,
+      "sha256": "fc8f5657a40248b44643670df4d2182d62a4eb75bd9a87f9d7a782abfee2c390"
+    },
+    {
+      "path": "tmp/full_field_geometry_vertical_flux_check.json",
+      "bytes": 467,
+      "sha256": "c913f68b2c79e493e0a8c4e4e6f1cefecb9a835d5ecc85d11076c3ff7f1e6509"
+    },
+    {
+      "path": "tmp/full_field_geometry_vertical_flux_check.py",
+      "bytes": 2528,
+      "sha256": "60e2acdcdad7e1610260bab63d0714d68057e8ccac2b927ec57a49a00c34b258"
+    },
+    {
+      "path": "tmp/full_field_graph_schema_example.json",
+      "bytes": 1824488,
+      "sha256": "5e09a8cf48b2ca86a0c1b85c0063d45af00948193eeed48493357b375e2c5ffe"
+    },
+    {
+      "path": "tmp/full_field_hframe_export_checks.json",
+      "bytes": 286,
+      "sha256": "0aa4857d405467351373e53993e1aba6b0984f95a5cc22fa12e0cc44a03dd9dc"
+    },
+    {
+      "path": "tmp/full_field_hframe_export_checks.py",
+      "bytes": 1420,
+      "sha256": "19f3bcccc56398b361ba27f75034d9d65e39bf6d9423a7a7388783aed75ef3bd"
+    },
+    {
+      "path": "tmp/full_field_identity_trace_checks.json",
+      "bytes": 270,
+      "sha256": "48a169308e6cea1b2cc455b5b360b136d3b1ea0f693b4b427446babc966426b0"
+    },
+    {
+      "path": "tmp/full_field_identity_trace_checks.py",
+      "bytes": 1997,
+      "sha256": "15caec48e661470bc2647169f753a65853ab3d8a58f238b7f6597deef60cd51a"
+    },
+    {
+      "path": "tmp/full_field_kk_curvature_audit.json",
+      "bytes": 1340,
+      "sha256": "2303fda80d82cdc7352e60500e3476bffd212a09f824a93ae7c6f0e4dfac37f0"
+    },
+    {
+      "path": "tmp/full_field_kk_curvature_audit.py",
+      "bytes": 8931,
+      "sha256": "b7050569916fb377f04a749e08696cd3f94e157201ea2a5980cd372e5cf04f1f"
+    },
+    {
+      "path": "tmp/full_field_polynomial_compile.py",
+      "bytes": 16350,
+      "sha256": "ad2d169624ce6e49ee63d2cbc417d03ba4e705e2701768085d746218bbfc923f"
+    },
+    {
+      "path": "tmp/full_field_polynomial_format.md",
+      "bytes": 6587,
+      "sha256": "f3f0be65314f6f69b98c243abbefe85fbff82aa4068bafb3b38b5173334051e4"
+    },
+    {
+      "path": "tmp/full_field_polynomial_manifest.json",
+      "bytes": 6922,
+      "sha256": "59cc503c82b8757c5a5c88335eb08f59773de121d2241d88853fa7432cc60aa1"
+    },
+    {
+      "path": "tmp/full_field_polynomial_manifest.py",
+      "bytes": 2998,
+      "sha256": "8ce4b437ed3d8db0e8654b195ea5e7d4655b726a1e1c4a69e2bc98c4487e7309"
+    },
+    {
+      "path": "tmp/full_field_polynomial_templates.json.gz",
+      "bytes": 13655327,
+      "sha256": "913eb22d57ccdc5ad8bef440ccca501db6a44555f7110348dc965158548b505a"
+    },
+    {
+      "path": "tmp/full_field_polynomial_terms.jsonl.gz",
+      "bytes": 1593949,
+      "sha256": "a814c4b40114aba535b0d617efb7d8288cf1142983632daf2d618056a7bcf402"
+    },
+    {
+      "path": "tmp/full_field_polynomial_validate.py",
+      "bytes": 4580,
+      "sha256": "3b069c898ae428bcca27ff23134436949472fbc13e6d0011f76aa624fea29944"
+    },
+    {
+      "path": "tmp/full_field_polynomial_validation.json",
+      "bytes": 1148,
+      "sha256": "a43fe22971ded9863729db49e22b0c943265f7d78155a73d10ae948cffaafee2"
+    },
+    {
+      "path": "tmp/full_field_symbolic_fixed_clifford_checks.json",
+      "bytes": 154,
+      "sha256": "f08f8a09c594e71231659fb1e4f9b36ab51edf1759ad751c5ff6dcec7fd6bc41"
+    },
+    {
+      "path": "tmp/full_field_symbolic_fixed_clifford_checks.py",
+      "bytes": 1085,
+      "sha256": "466f778e34fb25ac5df050ee7f476af9e33319ee53d0114773364a85c1b81065"
+    },
+    {
+      "path": "tmp/full_field_symbolic_generator_checks.json",
+      "bytes": 167,
+      "sha256": "2741f24593246f7d7fe09f6a40faea7c022fddca18f12a0306211f9c59fefd1b"
+    },
+    {
+      "path": "tmp/full_field_symbolic_generator_checks.py",
+      "bytes": 2098,
+      "sha256": "582fdf84441eecdfd0b7416ecb0eca731c267ef7ecd52eec788023e2dbef14ef"
+    },
+    {
+      "path": "tmp/full_field_symbolic_kernels.py",
+      "bytes": 6987,
+      "sha256": "750594a3d46cd4954e5cdbfef4e229aecf7a1674008fe9f9445375d3b46a549f"
+    },
+    {
+      "path": "tmp/full_field_symbolic_kernels_checks.json",
+      "bytes": 2190,
+      "sha256": "b7d640db670d4d5dfc06200ac167d65f43a9417125a90f6de559dac4cc8b71b5"
+    },
+    {
+      "path": "tmp/full_field_symbolic_kernels_checks.py",
+      "bytes": 8133,
+      "sha256": "3546fc58e3f93f05441c405cb75437c7ad11c63b0b48866df85616b5748e7f7e"
+    },
+    {
+      "path": "tmp/full_field_symbolic_manifest.json",
+      "bytes": 2608,
+      "sha256": "a6714541283ca31a596d219aaf306343a8e3f8087d3bcb75a3b8cffbdc527907"
+    },
+    {
+      "path": "tmp/full_field_symbolic_trace.py",
+      "bytes": 11493,
+      "sha256": "0fb96d058a079ac37640056fd15e8832042ca82c721eb162172d6925850a427c"
+    },
+    {
+      "path": "tmp/full_field_symbolic_trace_checks.json",
+      "bytes": 618,
+      "sha256": "25515b0cca4d8ce8f4f0cdca4a43028d57932e814e187b049fe46d88800e1435"
+    },
+    {
+      "path": "tmp/full_field_symbolic_trace_checks.py",
+      "bytes": 3487,
+      "sha256": "6678e105979d03fe05b2acfbe5210516cb0d2e9aa7e0ed99a189ddae094c40b2"
+    },
+    {
+      "path": "tmp/full_field_template_benchmark.json",
+      "bytes": 516,
+      "sha256": "c56d443fd7b2e9e02c5998c4807b684d918652095609bf953fad9b4b677f5174"
+    },
+    {
+      "path": "tmp/full_field_template_benchmark.py",
+      "bytes": 778,
+      "sha256": "85de08bbd578054ed4075556e2cc58cdfce248c9bfc1843ff145147fe4ef4a6a"
+    },
+    {
+      "path": "tmp/full_field_tensor_dag_evaluator.py",
+      "bytes": 3730,
+      "sha256": "6d7f6f26551f35b5c7373603ab73d868c2241632d68fd8bcc03855081fdec32e"
+    },
+    {
+      "path": "tmp/full_field_tensor_dag_evaluator_checks.json",
+      "bytes": 174,
+      "sha256": "0ea38b0de47d31cc7d7127ff84b8ee7596bc1af7063e09ebee4e833762327a26"
+    },
+    {
+      "path": "tmp/full_field_tensor_dag_evaluator_checks.py",
+      "bytes": 1299,
+      "sha256": "2f946756c09f33fb41ec4558f3b81248b3aa76a53a94bc6208ea8c6353c2aca0"
+    },
+    {
+      "path": "tmp/nonflat_winding_order8_partial.json.gz",
+      "bytes": 1818005,
+      "sha256": "1fb36ee6ab31769a9e3cce79ff8a16425b4dd95298dc1daae2e71cdde145bfb2"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "Validated symbolic raw Hessian kernels and trace-elimination layer. Not full coordinate-KK substitution or completed field action.",
+  "files": [
+    {
+      "filename": "full_field_symbolic_trace.py",
+      "bytes": 11493,
+      "sha256": "0fb96d058a079ac37640056fd15e8832042ca82c721eb162172d6925850a427c"
+    },
+    {
+      "filename": "full_field_symbolic_kernels.py",
+      "bytes": 6987,
+      "sha256": "750594a3d46cd4954e5cdbfef4e229aecf7a1674008fe9f9445375d3b46a549f"
+    },
+    {
+      "filename": "full_field_symbolic_trace_checks.py",
+      "bytes": 3487,
+      "sha256": "6678e105979d03fe05b2acfbe5210516cb0d2e9aa7e0ed99a189ddae094c40b2"
+    },
+    {
+      "filename": "full_field_symbolic_trace_checks.json",
+      "bytes": 618,
+      "sha256": "25515b0cca4d8ce8f4f0cdca4a43028d57932e814e187b049fe46d88800e1435"
+    },
+    {
+      "filename": "full_field_symbolic_kernels_checks.py",
+      "bytes": 8133,
+      "sha256": "3546fc58e3f93f05441c405cb75437c7ad11c63b0b48866df85616b5748e7f7e"
+    },
+    {
+      "filename": "full_field_symbolic_kernels_checks.json",
+      "bytes": 2190,
+      "sha256": "b7d640db670d4d5dfc06200ac167d65f43a9417125a90f6de559dac4cc8b71b5"
+    },
+    {
+      "filename": "full_field_symbolic_generator_checks.py",
+      "bytes": 2098,
+      "sha256": "582fdf84441eecdfd0b7416ecb0eca731c267ef7ecd52eec788023e2dbef14ef"
+    },
+    {
+      "filename": "full_field_symbolic_generator_checks.json",
+      "bytes": 167,
+      "sha256": "2741f24593246f7d7fe09f6a40faea7c022fddca18f12a0306211f9c59fefd1b"
+    },
+    {
+      "filename": "full_field_symbolic_fixed_clifford_checks.py",
+      "bytes": 1085,
+      "sha256": "466f778e34fb25ac5df050ee7f476af9e33319ee53d0114773364a85c1b81065"
+    },
+    {
+      "filename": "full_field_symbolic_fixed_clifford_checks.json",
+      "bytes": 154,
+      "sha256": "f08f8a09c594e71231659fb1e4f9b36ab51edf1759ad751c5ff6dcec7fd6bc41"
+    }
+  ],
+  "raw_fields": [
+    "R(full11D)",
+    "G(full11D including ordered covariant derivatives)"
+  ],
+  "temporary_geometry": [
+    "omega"
+  ],
+  "fixed_tensors": [
+    "delta",
+    "epsilon",
+    "C",
+    "C_alt_*"
+  ],
+  "states": [
+    "scalar",
+    "vector",
+    "2form",
+    "3form",
+    "symmetric2",
+    "spinor",
+    "vector_spinor"
+  ],
+  "all8blocks": true,
+  "raw_kernel_signature": "raw_kernel(block,kind_B_or_V,out_state,in_state,out_tuple,in_tuple,prefix,P=None)",
+  "connection_signature": "connection_kernel(mu,out_state,in_state,out_tuple,in_tuple,prefix)",
+  "normalization": "Kernels before determinant weights. Spinor trace closes with32; no factor16 applied."
+}

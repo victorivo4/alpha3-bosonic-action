@@ -1,0 +1,52 @@
+{
+  "scope": "Exact fixed-tensor/index-domain postprocessor, not confirmation that the complete action has been projected.",
+  "files": [
+    {
+      "filename": "full_field_fixed_10d.py",
+      "bytes": 8955,
+      "sha256": "8d98aa354bd303a363483ee8c1e3c6ae9dbc71c8137bebda5ffa020088d104a4"
+    },
+    {
+      "filename": "full_field_fixed_10d_checks.py",
+      "bytes": 6406,
+      "sha256": "3712b2838c2b35238ff033feb4e816e8189136dd7c382e4456937f55581d8fac"
+    },
+    {
+      "filename": "full_field_fixed_10d_checks.json",
+      "bytes": 1076,
+      "sha256": "a10793c1affb80699bdf4f18556cf75db6d9fab1b41af84113030edce83538d2"
+    },
+    {
+      "filename": "full_field_fixed_10d_dag.py",
+      "bytes": 6648,
+      "sha256": "c755836f8f2d968787c86a5cddf497a0aaf4ac1606c3e55ec59a1e721cf02ade"
+    },
+    {
+      "filename": "full_field_fixed_10d_dag_checks.py",
+      "bytes": 4220,
+      "sha256": "e945873d316af4643e51bf7103af9e99c1660f34f6ff622379847a9305f4a3ab"
+    },
+    {
+      "filename": "full_field_fixed_10d_dag_checks.json",
+      "bytes": 557,
+      "sha256": "6741eb2020a94a35b642dfe9d816854ef30ab6131b0f4c1115714b8af33dbc77"
+    }
+  ],
+  "dependencies": [
+    "full_field_symbolic_trace.py",
+    "full_covariant_fermion_hessian.py",
+    "abjm_direct_fermion.py"
+  ],
+  "new_fixed_tensors": [
+    "delta10",
+    "epsilon10",
+    "C10",
+    "C10_chiral",
+    "C10*_alt_*",
+    "Gaussian10",
+    "P10_n (unnormalized high-jet symmetrizer)"
+  ],
+  "all_physical_indices_output": "10Dbase only",
+  "Clifford_volume": "gamma0...gamma10=-i; gamma10=Gamma*=i gamma0...gamma9",
+  "tests": "320Clifford cases exact; 68nonzero, epsilon11positions, Wmoments1,-1,0, jointC/W4and20, reusedbinders121, complexcoefficients. Includes native-base coordinate slots inP_n and lexicalbase/ambienttyping."
+}

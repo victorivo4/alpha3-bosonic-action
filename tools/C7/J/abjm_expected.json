@@ -1,0 +1,36 @@
+{
+ "source": "AdS4 x CP3: the value of every sector from an independent evaluation, variant \"on shell, orient +1\"",
+ "even": "2123712",
+ "odd": "-2566080",
+ "total": "-442368",
+ "counts": {
+  "used_even": 2298,
+  "used_odd": 1534,
+  "skipped_deriv_P_H": 418939
+ },
+ "sectors": {
+  "F2x2_F4x6.even": "13233342/5",
+  "F2x3_F4x5.odd": "-1508400",
+  "F2x4_F4x4.even": "13470257/5",
+  "F2x5_F4x3.odd": "-85608",
+  "F2x6_F4x2.even": "4013326/5",
+  "F2x7_F4.odd": "68184",
+  "F2x8.even": "8925679/90",
+  "F4x8.even": "47734947/2",
+  "R_F2x2_F4x4.even": "-54586912/5",
+  "R_F2x3_F4x3.odd": "2065536",
+  "R_F2x4_F4x2.even": "-18033312/5",
+  "R_F2x5_F4.odd": "-18432",
+  "R_F2x6.even": "-32495104/45",
+  "R_F4x6.even": "-246465072/5",
+  "Rx2_F2_F4x3.odd": "-27648",
+  "Rx2_F2x2_F4x2.even": "345806592/35",
+  "Rx2_F2x3_F4.odd": "-1179648",
+  "Rx2_F2x4.even": "29846784/35",
+  "Rx2_F4x4.even": "142409216/5",
+  "Rx3_F2_F4.odd": "-1880064",
+  "Rx3_F2x2.even": "-295445504/315",
+  "Rx3_F4x2.even": "-116952064/35",
+  "Rx4.even": "14557184/9"
+ }
+}

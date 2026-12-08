@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper."
+title: "Companion material: the full bosonic alpha'^3 corrections to the type IIA and IIB effective actions"
+type: dataset
+authors:
+  - family-names: "Herderschee"
+    given-names: "Aidan"
+  - family-names: "Ivo"
+    given-names: "Victor"
+  - family-names: "Lin"
+    given-names: "Henry W."
+  - family-names: "Wang"
+    given-names: "Yifan"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/victorivo4/alpha3-bosonic-action"
+version: "0.1.0"
+date-released: "2026-11-30"
+preferred-citation:
+  type: article
+  title: "The full bosonic alpha'^3 corrections to the type IIA and IIB effective actions"
+  authors:
+    - family-names: "Herderschee"
+      given-names: "Aidan"
+    - family-names: "Ivo"
+      given-names: "Victor"
+    - family-names: "Lin"
+      given-names: "Henry W."
+    - family-names: "Wang"
+      given-names: "Yifan"
+  year: 2026
