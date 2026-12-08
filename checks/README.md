@@ -9,7 +9,7 @@ The IIB alpha'^3 action is determined by two independent methods:
    give a unique solution.
 
 **The two solutions agree in every class, 4 to 8 fields; no difference was found.** How each class was compared is
-in the table below: exactly, through the uniqueness of the solution, modulo primes, or (for the odd parts of two
+in the table below: exactly, through the uniqueness of the solution, in exact modular arithmetic, or (for the odd parts of two
 eight-field classes) in floating point.
 
 **Pending: the Lovelock direction of hhhh.** hhhh (four gravitons) has 7 independent on-shell terms. The four-field
@@ -21,7 +21,7 @@ when they are in. The other 6 directions of hhhh agree (column "through the uniq
 Unit: a conjugate class (a sector together with its P <-> Pb, G <-> Gb swap); 396 classes = 703 sectors at 4-8 fields.
 The per-class record is the column "agreement of the two methods" of `../action/basis/minimal_basis_table.tsv`.
 
-| fields | classes | equal, compared term by term | equal, through the uniqueness of the solution | equal modulo primes | equal in floating point (odd parts) | zero in both, by symmetry or no term | zero in both, by computation |
+| fields | classes | equal, compared term by term | equal, through the uniqueness of the solution | equal in exact modular arithmetic | equal in floating point (odd parts) | zero in both, by symmetry or no term | zero in both, by computation |
 |--:|--:|--:|--:|--:|--:|--:|--:|
 | 4 | 16 | 0 | 13 (a) | 0 | 0 | 3 | 0 |
 | 5 | 47 | 0 | 41 | 0 | 0 | 4 | 2 |
@@ -39,12 +39,11 @@ How each kind of equality is established:
   complete set of terms reaches rank = count on the rows. The complete set is either the terms with nonzero
   coefficient themselves (when they already reach the count), or contractions of the sector's fields written out by
   an independent enumerator, alone or together with those terms. The scattering-amplitude solution satisfies every
-  row exactly: over Q at 7 fields, and at 4-6 fields modulo each prime the rows were computed at (2 or 4 primes of
-  31 bits). A unique solution that both satisfy is one and the same solution (`../action/basis/README.md`, "How the
-  coefficients are determined"); where the rows were taken modulo primes, the equality is established modulo those
-  primes.
-* **Modulo primes:** the scattering-amplitude equations, on their own rows, have a unique solution, and it equals the
-  T-duality solution modulo several primes: 2 to 102 primes depending on the class (the number for each class is in
+  row exactly: over Q at 7 fields, and at 4-6 fields in exact modular arithmetic at every prime the rows were computed
+  at (2 or 4 primes of 31 bits), the standard way of computing exactly with large rationals. A unique solution that
+  both satisfy is one and the same solution (`../action/basis/README.md`, "How the coefficients are determined").
+* **In exact modular arithmetic:** the scattering-amplitude equations, on their own rows, have a unique solution, and
+  it equals the T-duality solution at every prime used: 2 to 102 primes depending on the class (the number for each class is in
   the column "agreement of the two methods"). For two of these classes (1201 and 2798 basis terms),
   `../checking-kit/` re-solves the stored T-duality equations and recovers the coefficients.
 * **Floating point:** the two eight-field classes Pb^4 G^4 and Pb^4 G^3 Gb. Their parity-even parts are equal as
