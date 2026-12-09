@@ -6,7 +6,7 @@ F5^8 part of W(C,T) (`F5x8_WCT_macros_degree4.json`). This is exactly the action
 
 **These coefficients are the unique solution of the complete set of T-duality equations from the IIA action, 4 to 8
 fields, and equal the unique solution of the scattering-amplitude method** (`../../checks/README.md`, which also
-gives the status of the Lovelock coefficient; per class: `../basis/minimal_basis_table.tsv`). At 4-6 fields the terms are
+shows how the Lovelock coefficient is fixed; per class: `../basis/minimal_basis_table.tsv`). At 4-6 fields the terms are
 complete scheme-U expressions rather than a basis, so what the equations fix there is their on-shell content (their
 amplitudes); at 7 and 8 fields they fix every basis coefficient.
 

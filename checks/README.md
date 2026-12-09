@@ -12,11 +12,14 @@ The IIB alpha'^3 action is determined by two independent methods:
 in the table below: exactly, through the uniqueness of the solution, in exact modular arithmetic, or (for the odd parts of two
 eight-field classes) in floating point.
 
-**Pending: the Lovelock direction of hhhh.** hhhh (four gravitons) has 7 independent on-shell terms. The four-field
+**The Lovelock direction of hhhh.** hhhh (four gravitons) has 7 independent on-shell terms. The four-field
 T-duality rows have rank 6: the 7th direction, the Lovelock density (the four-Riemann part of eps10 eps10 R^4), has no
 four-point amplitude. It contributes from five points on, so its coefficient is fixed by the five-field T-duality
-equations. The five-field rows that fix it are being computed; this check is pending, and this line will be updated
-when they are in. The other 6 directions of hhhh agree (column "through the uniqueness of the solution").
+equations: on 24 five-graviton rows (target 16 x the five-point IIA amplitude from C10, minus the five-point part of
+the four-field terms), computed exactly at 4 primes of 31 bits, the four- and five-field rows together have rank 7 =
+the count, the five-field rows add exactly the one missing direction (seen on 3 of the 24 rows), and the
+scattering-amplitude coefficients of hhhh satisfy all 24 rows exactly. So all 7 coefficients of hhhh, the Lovelock
+one included, are fixed by the T-duality equations and agree with the scattering-amplitude solution.
 
 Unit: a conjugate class (a sector together with its P <-> Pb, G <-> Gb swap); 396 classes = 703 sectors at 4-8 fields.
 The per-class record is the column "agreement of the two methods" of `../action/basis/minimal_basis_table.tsv`.
@@ -30,7 +33,7 @@ The per-class record is the column "agreement of the two methods" of `../action/
 | 8 | 118 | 81 | 0 | 31 | 2 | 2 | 2 |
 | all | 396 | 164 | 170 | 31 | 2 | 16 | 13 |
 
-(a) Including hhhh, in the 6 directions with a four-point amplitude; its Lovelock direction is the pending check above.
+(a) Including hhhh: 6 directions through the four-field rows, the Lovelock direction through the five-field rows (above).
 
 How each kind of equality is established:
 

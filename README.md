@@ -22,8 +22,8 @@ the two independent determinations of the IIB action, and one script per number 
   were compared term by term as exact rationals and 170 through the uniqueness of the solution (rows computed in exact
   modular arithmetic at 4-6 fields, over Q at 7 fields), 31 eight-field classes in exact modular arithmetic, and the parity-odd parts of two
   eight-field classes (7 coefficients) in floating point, to 4e-11; 29 classes are zero in both. The coefficient of the Lovelock density (the four-Riemann part of
-  eps10 eps10 R^4), which has no four-point amplitude, is fixed by the five-field equations; its status is stated in
-  `checks/README.md`.
+  eps10 eps10 R^4), which has no four-point amplitude, is fixed by the five-field equations, and agrees
+  (`checks/README.md`).
 
 | folder | what |
 |---|---|

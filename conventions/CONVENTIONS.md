@@ -487,7 +487,7 @@ called by their number of basis terms (count): "643" = `PPbGGGGbGbGb`, "2166" = 
 
 The IIB coefficients are the unique solution of the complete set of T-duality equations from the IIA action, 4 to 8
 fields, and equal the unique solution of the scattering-amplitude method: `checks/README.md` (the comparison class by
-class, and the status of the coefficient of the Lovelock density, which has no four-point amplitude).
+class, and how the coefficient of the Lovelock density, which has no four-point amplitude, is fixed at five points).
 
 ## 6. Worked examples
 

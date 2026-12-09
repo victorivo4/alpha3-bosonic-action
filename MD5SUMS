@@ -2,7 +2,7 @@ ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 97b68f3381ce4495adaa6b197b153892  CITATION.cff
 a2d5252f5bef806a5b0910a44e19283c  LICENSE
 90cab0316b63782ff1fd66304ad72215  LICENSE-DATA.md
-bcddb75351bce33a3dd6c8ea4d7db3fe  README.md
+19369bd8f4436fe152fe56f34a21222d  README.md
 83b708eede8a20bc110e3f9bde25058e  action/basis/README.md
 bf728b11c59ed7a79190682e19b2bb45  action/basis/excluded_by_symmetry.tsv
 6c23b4eabf41f4f83d71d13103237425  action/basis/minimal_basis_table.tsv
@@ -1191,7 +1191,7 @@ cdf9c3c3cb3202905565fbf317a41356  action/iia/c7/tables/Rx3_Px2.even.json.gz
 69f026134480a2c3c813922cc9686b0c  action/iia/term_counts.tsv
 d0b538953445102a86af8bfc4ffb5cc5  action/iib/F5x8_WCT_macros_degree4.json
 d8820ccf785e78c180c20003fea859a7  action/iib/FORMAT.md
-62051a574373c19f2650a4568528924d  action/iib/README.md
+8dfb5923e626687e4e5e1fc537e7c423  action/iib/README.md
 5f6a25b7cd2caa4ad694f2f8c6e7dea5  action/iib/sectors/4-fields/F5F5F5F5.tsv.gz
 27e0f36d2d801d29bce07beae7c810ce  action/iib/sectors/4-fields/GGGbGb.tsv.gz
 973a117081b5ebc3097e4eccba76bd33  action/iib/sectors/4-fields/GGbF5F5.tsv.gz
@@ -1856,8 +1856,8 @@ fecb572df7ab604ede8e836fe25199c1  checking-kit/data/GGGGbGbGbF5F5.npz
 028e4138ae8ef58e6f7943132f7f34fe  checking-kit/data/GGGbGbF5F5F5F5.coefficients.txt.gz
 acfdeff5178377fd5e448a528dd36515  checking-kit/data/GGGbGbF5F5F5F5.npz
 ac72351ca4c96537d97b256815e476c7  checking-kit/make_kit.py
-188ceed231cfbf6ded8f51a336866170  checks/README.md
-5f0035f9b99ee8327c673abbfe1ca016  conventions/CONVENTIONS.md
+2302144e9a40f455642172ef917b1fdc  checks/README.md
+e70633ea7193bfc120ebb0a1b0c5d8f5  conventions/CONVENTIONS.md
 e4e5782e52215a5f169e80df52f1ba64  conventions/checks/item1_lorentzian_eps.out
 269ae6bf45aef18a29ce1a8dfda47a45  conventions/checks/item1_lorentzian_eps.py
 d2dcde1e3b70bbc16537265a5299f393  conventions/checks/item2_c10_basis_rule.out
