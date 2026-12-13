@@ -2,7 +2,9 @@
 
 One file per sector, exact rationals: `sectors/<n>-fields/<sector>.tsv.gz` (656 sectors, 266,301 terms), plus the
 F5^8 part of W(C,T) (`F5x8_WCT_macros_degree4.json`). This is exactly the action the IIB evaluator iibj
-(`tools/iibj`) contracts, written out term by term.
+(`tools/iibj`) contracts, written out term by term. At 7 and 8 fields, the basis terms whose coefficient is 0 and which
+the sector files do not list are in `zero_terms/<n>-fields/<sector>.tsv.gz` (407 coefficients, 800 terms, 64 files;
+below), so that every basis coefficient at 7 and 8 fields is listed, zeros included (F5^8 aside, below).
 
 **These coefficients are the unique solution of the complete set of T-duality equations from the IIA action, 4 to 8
 fields, and equal the unique solution of the scattering-amplitude method** (`../../checks/README.md`, which also
@@ -23,27 +25,69 @@ plus, in the sector F5^8, the F5^8 part of W(C,T) (below), which iibj contracts 
 
 At 4-6 fields the terms are written as complete scheme-U expressions (named objects such as `K(R^4)` or the W(C,T)
 pieces), not on a minimal basis. At 7 and 8 fields they are written on the basis of each class (count = the number of
-independent on-shell terms, `../basis/`), and the files list the basis coefficients as follows:
+independent on-shell terms, `../basis/`), and every basis coefficient is listed, zeros included, as follows:
 
-* **Only the nonzero coefficients** (the other basis directions have coefficient 0 and are not listed) in 27 classes:
+* **All in the sector files** in 202 classes: every seven- and eight-field class with nonzero terms other than the
+  27 classes and the two special cases below (for example PPbGGGbGbF5, 2610 nonzero of 2612, and PPPbPbGGbF5F5, 95 of
+  96), and the eight-field class P^2 F5^6 (both of its files, PbPbF5^6 and its conjugate PPF5^6), whose 8 coefficients
+  are all 0.
+* **The nonzero coefficients in the sector files, the others (all 0) in `zero_terms/`** in 27 classes (352
+  coefficients in `zero_terms/`, 299 at 7 fields and 53 at 8):
   - 21 seven-field classes: GGGGGGF5, PGGGGGGb, PPGGGGbF5, PPPGGGbGb, PPPGGbF5F5, PPPPGbGbF5, PPPPPbGGb, PPPPbGGF5,
     PPPPbGGbF5, PPPPbPbGG, PPPbGGGG, hGGGGGG, hPGGGGF5, hPPGGF5F5, hPPGGGGb, hPPGGGbGb, hPPPGGbF5, hPPPPGbGb,
     hPPPPbGG, hPPPbPbF5F5, hPPPbPbGGb;
   - 6 eight-field classes: PPPPPbGGF5, PGGGGGGF5, PPPGGGGbF5, PPbPbPbGbGbGbGb, PbPbGGbGbGbGbGb, PbPbPbPbGGGbGb.
 
-  The number of omitted directions of each is in the column "nonzero coefficients" of
-  `../basis/minimal_basis_table.tsv` ("X of Y; the other N directions are 0").
-* **Every basis coefficient, zeros included,** in every other seven- and eight-field class with nonzero terms (for
-  example PPbGGGbGbF5, 2610 nonzero of 2612, and PPPbPbGGbF5F5, 95 of 96), and in the eight-field class
-  P^2 F5^6 (both of its files, PbPbF5^6 and its conjugate PPF5^6), whose 8 coefficients are all 0.
-* **Special cases:** hF5^6 (7 fields) is the W(C,T) piece (`low7:W(C,T) intrinsic 7`, 116 terms, not on a basis), its
-  basis coefficients being all 0; F5^8 is described below; the other classes whose coefficients are all 0 have no
-  file (`../basis/zero_sectors.tsv`).
+  The column "nonzero coefficients" of `../basis/minimal_basis_table.tsv` gives the number of nonzero coefficients
+  of each class out of its count.
+* **All in `zero_terms/`** (all 0) in the six classes with count > 0 whose coefficients are all 0 and which have no
+  sector file: F5^7, Pb F5^6, Pb^3 F5^4, hPP F5^4, hPb^3 F5^3 (7 fields) and Pb^4 F5^4 (8 fields), 47 coefficients
+  (`../basis/zero_sectors.tsv`). The other zero classes at 7 and 8 fields, P^2 F5^6 aside (above), have count 0: no
+  term exists.
+* **Special cases:** hF5^6 (7 fields): its sector file holds the W(C,T) piece (`low7:W(C,T) intrinsic 7`, 116 terms,
+  not on a basis), and its 8 basis coefficients, all 0, are in `zero_terms/`: the class is that piece plus 0 times each
+  of its 8 basis terms. F5^8 is the term list `extra:F5x8` plus the F5^8 part of W(C,T) (below); this sum equals the
+  T-duality solution on the 7-term basis of the class, whose 7 coefficients are not listed term by term.
 
 The terms of a class are split between the files of its two members (a sector and its conjugate): the conjugate of
-each term is in the other file, so each file holds one term per coefficient. A self-conjugate sector has one file,
+each term is in the other file, so each file holds one term per coefficient (in `sectors/` and in `zero_terms/`). A self-conjugate sector has one file,
 which holds each basis term together with its conjugate, so it has twice as many terms as coefficients (except for a
 term that is its own conjugate, as in hP^3Pb^3).
+
+## Basis terms with coefficient 0 (`zero_terms/`)
+
+`zero_terms/<n>-fields/<sector>.tsv.gz` (64 files, 800 terms, 407 coefficients: 350 at 7 fields, 57 at 8) have the
+format of the sector files (`FORMAT.md`), with re = im = 0 on every line and the source label `zero:<class>` (the class
+as named in `../basis/minimal_basis_table.tsv`; k numbers the terms of the class). `zero_terms/index.tsv` gives, per
+class, the count, the number of coefficients in `sectors/` and in `zero_terms/` (they add up to the count), how the
+basis was completed, and the terms per file. Conjugates follow the rule above: in the self-conjugate classes
+hPPPbPbF5F5 and hPPPbPbGGb each term is listed with its conjugate; the terms of F5^7 and hF5^6 are their own
+conjugates (one line each).
+
+The evaluator does not read this folder (it reads `sectors/` and `sources.json`, which are unchanged). These terms add 0
+to L, so no number computed from the action changes.
+
+Each of these terms belongs to a complete basis of its class on which the T-duality equations of the class were
+solved (column "how the basis was completed" of `zero_terms/index.tsv`):
+
+* *solve* (10 classes: the six eight-field classes above, P^4 F5^4, hPPGGGbGb, hF5^6 and hPP F5^4): the class was
+  solved on a complete basis of count terms (rank = count); these are the basis terms whose coefficient came out 0.
+* *completion* (the other 20 seven-field classes above): the terms in the sector files span fewer directions than the
+  count; these are contractions of the class's fields, written out by an independent enumerator, that complete them.
+* *zero target* (F5^7, Pb F5^6, Pb^3 F5^4, hPb^3 F5^3): contractions of the class's fields from the same enumerator,
+  count of them; the target of the T-duality equations vanishes on every row of the class, at 4 primes.
+
+Checks, per class, on the stored T-duality rows (part of the computation's record, not of this repository), modulo the
+prime 2147483629 (a rank modulo a prime is at most the rank over Q, so rank = count modulo the prime proves it):
+
+1. the terms of the class in `sectors/` and `zero_terms/` together have rank = count on the rows: they are a complete
+   basis. The terms in `sectors/` are, monomial for monomial, the terms the rows were computed with.
+2. Solving the rows on this complete basis gives back the coefficients in `sectors/` and 0 on every term of
+   `zero_terms/` (rank = count, no row left over). The coefficients in `sectors/` satisfy the rows exactly over Q
+   (seven fields: checked over Q when the rows were stored; eight fields: exact solves), so this is the unique
+   solution over Q. In the zero-target classes the target is 0 on every row at all 4 primes, so every coefficient is 0.
+3. Recounted from the files: each of the 237 seven- and eight-field classes with count > 0, except F5^8 (above), lists
+   count coefficients across `sectors/` and `zero_terms/` (hF5^6: the 8 of `zero_terms/`, besides its W(C,T) piece).
 
 ## Sources
 
@@ -56,7 +100,8 @@ its term lists; they have no bearing on the coefficients. The sector G^2 Gb^2 F5
 
 **F5^8, counted once.** The F5^8 sector is the term list `extra:F5x8` (2 terms) plus the F5^8 part of the full
 W(C,T) (`macro8:W(C,T)`). This sum equals the T-duality solution of the sector on its basis of 7 terms, exactly, in all
-7 coefficients. P^4 F5^4 has all coefficients zero and is not loaded.
+7 coefficients. P^4 F5^4 has all coefficients zero and is not loaded (its 4 basis terms, with coefficient 0, are in
+`zero_terms/`).
 
 **The F5^8 part of W(C,T).** From the frame components of F5, iibj builds the rank-6 tensor
 B = 3 T0 - X, T0_{abc,def} = F_{abcmn} F_{def}^{mn}, X_{abcdef} = sum_{i,j} (-1)^(i+j) T0_{(abc without i, d_j),(def without j, a_i)},
@@ -87,8 +132,9 @@ epsilon_{0...9} = +sqrt|g|. Format: `FORMAT.md`.
 * Against an independent contraction code: `examples/iib/lm_pw/pw_one_point.py` (Pilch-Warner, all charge-0 terms,
   including the eight-field sectors) agrees with an independently computed value to 3.9e-8, within the evaluator's
   error estimate.
-* The class-by-class counts of `../basis/minimal_basis_table.tsv` (column "nonzero coefficients") are those of these
-  files.
+* The class-by-class counts of `../basis/minimal_basis_table.tsv` (column "nonzero coefficients") are those of the
+  files in `sectors/` and `zero_terms/`.
+* `zero_terms/`: the checks listed in its section above.
 
 How the files were written: they were exported from the evaluator's action in the computation's own build tree, and
 read back and compared source by source and term by term (371 sources, 266,301 terms, 0 differences). After that

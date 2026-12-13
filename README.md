@@ -34,7 +34,7 @@ the two independent determinations of the IIB action, and one script per number 
 |---|---|
 | `conventions/` | `CONVENTIONS.md`: fields, normalisations, signs, epsilon, frames, and translations from other conventions. Read this first. |
 | `action/iia/` | the IIA action, exact rationals, one file per sector: **C10** and **C7** (`action/iia/FORMAT.md`) |
-| `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T), the Weyl^4 invariant with the five-form tensor T added to the Weyl tensor C (`action/iib/FORMAT.md`, `conventions/CONVENTIONS.md` §3.6) |
+| `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T), the Weyl^4 invariant with the five-form tensor T added to the Weyl tensor C (`action/iib/FORMAT.md`, `conventions/CONVENTIONS.md` §3.6); at 7-8 fields every basis coefficient is listed, zeros included (F5^8 aside: a term list plus the F5^8 part of W(C,T)), those equal to 0 that the sector files do not list being in `action/iib/zero_terms/` (407 coefficients) |
 | `action/basis/` | the minimal on-shell basis of the IIB action: the number of independent terms of every class (group-theory count) and the classes with no term, with reasons |
 | `checks/` | the agreement of the two IIB determinations, per number of fields and per class |
 | `source/j8/` | the J8 density (89,966 terms, 173 field-polynomial templates, format, manifest with sha256 sums) from which the IIA tables are written |
@@ -83,8 +83,10 @@ From the top of the repository (times on 2 cores; details and expected outputs i
   450,567 basis terms, 422,771 with nonzero coefficient; C10: 790 tables, 108,855 basis terms, 105,559 with nonzero
   coefficient).
 * IIB tables: the counts of every seven- and eight-field class in `action/basis/minimal_basis_table.tsv` checked
-  against the files; how the files
-  were written and compared with the evaluator's action: `action/iib/README.md`.
+  against the files; every seven- and eight-field class with count > 0 lists count coefficients (sector files and
+  `action/iib/zero_terms/`; F5^8 is a term list plus the F5^8 part of W(C,T)); the basis terms of `zero_terms/` were
+  checked on the stored T-duality rows: with the terms of the sector files they have rank = count, and the solve gives
+  0 on each of them. How the files were written and compared with the evaluator's action: `action/iib/README.md`.
 * J8: all 77 files listed in its manifest are present and match their sha256 sums (`source/j8/README.md`).
 * Evaluators, from a clean clone (kernels compiled from scratch): C7/J gates ALL PASS, iibj black brane
   8640.000000001863, ABJM S^3 exact (zeta(3) k^2/(8 pi^2)); C7/J `check_program --quick` ALL EQUAL (all 422,771
