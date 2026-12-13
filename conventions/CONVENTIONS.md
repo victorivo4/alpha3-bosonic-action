@@ -164,26 +164,25 @@ C10 J8 = 431320199.29, same free-energy coefficient A = −544540815/2816. Never
 append raw flux terms to a metric polynomial simplified with zero-flux equations. C7 sums to J8 exactly with
 no identity applied.
 
-**How C10's basis was chosen** (check 2 in [checks/](checks/); the code names below are those of the reduction
-code, which is not part of this repository). C10 was built field count by
-field count; each count is a set of joint solves over groups of sectors coupled by the field equations
-(`C7.H.join.JoinedSpace`), with the native C7 terms plus all terms handed up from lower field counts as the target.
+**How C10's basis was chosen** (check 2 in [checks/](checks/); the reduction code is not part of this repository). C10 was built field count by
+field count; each count is a set of joint solves over groups of sectors coupled by the field equations,
+with the native C7 terms plus all terms handed up from lower field counts as the target.
 The solver eliminates the least preferred columns first, so the basis kept is the earliest independent set in this
 order of the columns:
-1. at four fields only, a declared list of monomials first (`C7.S.s2_checkpoint.preferred(4, …)`): the four-field
+1. at four fields only, a declared list of monomials first: the four-field
    reference monomials of the NS–NS and RR sectors (monomials only; their coefficients are not used to choose
    pivots), one extra monomial completing the seven-dimensional R⁴ basis, and four HF₄²P scalar monomials.
-   At one to three fields everything reduces to zero; at five to eight fields the
-   list is empty (`preferred` returns nothing for n ≠ 4);
-2. then `C7.C.bridge_basis.preference(m, eps)`, smaller first:
-   (i) "bad" = 1 if a letter carries a contracted derivative pair (a repeated derivative label, e.g. ∇^a∇_a on one
+   At one to three fields everything reduces to zero; at five to eight fields there
+   is no such list;
+2. then the following criteria, in this order, smaller first:
+   (i) 1 if a letter carries a contracted derivative pair (a repeated derivative label, e.g. ∇^a∇_a on one
    letter, which includes ∇²φ), an R has an index shared between its two pairs (Ricci tensor or scalar), or an H, F₂
-   or F₄ has its innermost derivative contracted into its own slots (a divergence); (ii) the largest number of
+   or F₄ has its innermost derivative contracted into its own slots (a divergence), else 0; (ii) the largest number of
    derivatives on one letter; (iii) the total number of derivatives on R, H, F₂, F₄ letters (P letters not counted);
    (iv) the string `json.dumps((m, eps), separators=(",", ":"))` of the canonical monomial.
 
-The W1–W4 tables of C10 are byte for byte the four-field on-shell checkpoint built this way, and W5–W8 come from the
-production cascade with the same rule. Consistency on the published
+The one- to four-field tables of C10 were built this way in a first stage, and the five- to eight-field tables in a
+second stage with the same rule. Consistency on the published
 tables: no basis column and no nonzero term of C10 has criterion (i) = 1, at most 2 derivatives sit on one letter
 and at most 1 on R.
 
@@ -314,8 +313,7 @@ equations of
     S₀ = (1/2κ₁₀²) { ∫ [R − 2 P_μ Pb^μ − (1/12) G_μνρ Gb^μνρ] ⋆1 − ¼ ∫ F₅ ∧ ⋆F₅ − ½ ∫ C₄ ∧ H₃ ∧ F₃ },
 
 varied before self-duality is imposed: β = i/2 is dF₅ = (i/2)G∧Gb, i.e.
-dF₅ = H₃∧F₃; e4 = 1/96 is the five-form term of this S₀; c = 1/24 and e1 = 1 were re-derived by hand from
-this S₀ while writing this file.
+dF₅ = H₃∧F₃; e4 = 1/96 is the five-form term of this S₀; c = 1/24 and e1 = 1 follow from this S₀ by hand.
 
 **a, b, e2, e3 derived by hand from S₀**, with G = e^{φ/2}F̃₃ − i e^{−φ/2}H₃,
 F̃₃ = dC₂ − χH₃ (§3.1), P = ½(dφ + i e^φ dχ), D = ∇ − iqQ, Q = −e^φ dχ/2, and the kinetic terms read in components
@@ -493,7 +491,7 @@ class, and how the coefficient of the Lovelock density, which has no four-point 
 
 ### 6.1 IIA: the four-Riemann term of C10
 
-`action/iia/c10/tables/Rx4.even.json.gz` (wave 4, `"stage": "onshell"`, basis dimension 7) lists its 7 basis terms;
+`action/iia/c10/tables/Rx4.even.json.gz` (four fields, `"stage": "onshell"`, basis dimension 7) lists its 7 basis terms;
 three have nonzero coefficient, the other four have coefficient 0. The three nonzero terms:
 
     {"c": [-24, 1], "m": [["R",[],[0,1,2,3]], ["R",[],[0,1,4,5]], ["R",[],[2,4,6,7]], ["R",[],[3,6,5,7]]], "eps": null}
@@ -506,7 +504,7 @@ With labels 0…7 = a…h, contracted with h^{−1}:
 
 No F2 or H, so ρ^{n(F₂)−n(H)} = 1; the action is ζ(3)α′³/(384·2κ₁₀²) ∫ √−h ρ^{−2} × (this). On random tensors with
 the Riemann symmetries (with or without Ricci part) the sum equals 48·W₅(R,0) to 1e-14 relative
-([examples.md](examples.md), run while writing this file), W₅(C,0) = −½M₁ + M₂. So
+([examples.md](examples.md)), W₅(C,0) = −½M₁ + M₂. So
 (ζ(3)α′³/384)·48 W = γ W, the GKT normalisation; 16 × 48 W = 768 W is the IIB operator normalisation (§3.4).
 In Einstein frame the term carries e^{−3φ/2} (§2.3).
 
