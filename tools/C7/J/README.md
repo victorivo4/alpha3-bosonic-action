@@ -180,7 +180,7 @@ lower-level command line.
       solves the two-derivative equations at this point
       invariance: the density at a point is not field-redefinition invariant ..., unless the space is homogeneous
 
-AdS4 x CP3 is homogeneous, so here the density is the invariant: R7^8 J8 = -442368 (the constant used for ABJM on S^3,
+AdS4 x CP3 is homogeneous, so here the density is the invariant: R7^8 J8 = -442368 (the density that enters the ABJM free energy on S^3,
 `examples/iia/abjm_s3.py`), the same with C7.
 
 **Example 2: the black D0** (`backgrounds/d0.py`, x = (r0/r)^7 = 7/16 at r = 1). The density at a point depends
