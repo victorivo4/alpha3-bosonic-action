@@ -333,7 +333,7 @@ and the complex executor equals the modular one on jets of small integers. The p
 5. **Execution** (`exec.c`). Every condition of a join is the equality of a small number: a joined index is
    a digit, and "c indices of a group" is a set of c values. One side of a product is *listed*: one record
    for every entry and every choice of its sets, sorted by all digits and sets. The other side is *read*
-   entry by entry and looked up, so nearly every pair that is examined contributes . The list of a tensor that many products read in the same way is made once. Products that do not
+   entry by entry and looked up, so nearly every pair that is examined contributes. The list of a tensor that many products read in the same way is made once. Products that do not
    depend on each other run on several cores; the result does not depend on the number of cores. Modulo p
    for the exact mode. In floating point the arithmetic is real: a component with n time indices is a real
    number times (-i)^n, and the signs of contracted time indices go to the lists.

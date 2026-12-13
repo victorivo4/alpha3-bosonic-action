@@ -72,13 +72,13 @@ The dilaton kinetic term is inside ρR(h); in Einstein frame it is −½(∇φ)�
 
 ### 2.3 Normalisation of the α′³ correction
 
-    ΔS₈ = ζ(3) α′³ / (384 · 2κ₁₀²) ∫ d¹⁰x √−h ρ^{−2} J₈[h, φ, F₂, H₃, F₄]          
+    ΔS₈ = ζ(3) α′³ / (384 · 2κ₁₀²) ∫ d¹⁰x √−h ρ^{−2} J₈[h, φ, F₂, H₃, F₄]
 
 - **J8 units.** All IIA files are in J8 units. P8 = 16·J8, with prefactor ζ(3)α′³/(6144·2κ₁₀²), is the
   t₈t₈R⁴ normalisation used on the IIB side. Convert at most once, outside the polynomial.
 - **Hidden weight.** Each monomial O carries ρ^{n(F₂)−n(H)}; the tables are written as if ρ = 1 at the point:
 
-      ΔS = ζ(3)α′³/(384·2κ₁₀²) ∫ d¹⁰x √|h| ρ^{−2} Σ_i c_i ρ^{n(F₂)−n(H)} O_i     
+      ΔS = ζ(3)α′³/(384·2κ₁₀²) ∫ d¹⁰x √|h| ρ^{−2} Σ_i c_i ρ^{n(F₂)−n(H)} O_i
 
   Derivatives act on the fields only, never on this factor. In the export the Kaluza–Klein factors stand
   outside the derivatives: (∇_h)ⁿF₂,KK ↦ ρ(∇_h)ⁿF₂, (∇_h)ⁿH₃,KK ↦ ρ^{−1}(∇_h)ⁿH₃, and an n > 0 derivative of the
@@ -349,7 +349,7 @@ scattering-amplitude method with no factor (e.g. `PbPbGGbF5F5F5F5`, 119 columns)
 
   with L the sum of all stored terms; √|g_E| and e^{−3φ/2} are not in the terms;
   `iibj/integrate.py` multiplies by √|g| e^{−3φ/2} by default.
-- **Map to IIA.** ζ(3)α′³/6144 is the IIA P8 prefactor (§2.3), and P8 = 16·J8. the T-duality code solves
+- **Map to IIA.** ζ(3)α′³/6144 is the IIA P8 prefactor (§2.3), and P8 = 16·J8. The T-duality code solves
   Σ_c x_c M_c = b with b = 16·S₃^IIA[φ₀^IIA] − Σ(lower IIB terms)[φ₀^IIB]: the IIB amplitude equals 16 × the IIA
   (J8-unit) amplitude of the T-dual states. All 13 four-field objects are
   reproduced with factor exactly 1. Consistency: J8 = 48 W and L = 768 W = 16·48 W on Weyl⁴.
