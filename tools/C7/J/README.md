@@ -129,7 +129,7 @@ When a background depends on a parameter t (a deformation amplitude, a mass) and
 the density (C10 on RR backgrounds: pieces of 1e21), `parameter.evaluate` gives the coefficients of t^0..t^K
 exactly. t is one more series variable that derivatives never act on, and the frame at the point is a series in t.
 The program runs at K W + 1 values of t (W = most letters in a term), or K W/2 + 1 with `even=True`, and
-interpolation gives the coefficients. `multi=n` runs n values of t in one pass of the IIB port's multi-value executor.
+interpolation gives the coefficients. `multi=n` runs n values of t in one pass of the executor.
 
     rep = parameter.evaluate(bg, point, tables, program, parameter=t, order=2, even=True, multi=10)
     rep['J8'][2], rep['integrand'][2], rep['J8_imaginary_forms'][2], rep['groups'][2]
@@ -180,8 +180,8 @@ lower-level command line.
       solves the two-derivative equations at this point
       invariance: the density at a point is not field-redefinition invariant ..., unless the space is homogeneous
 
-AdS4 x CP3 is homogeneous, so here the density is the invariant: R7^8 J8 = -442368, the round-sphere constant
-`a` of the ABJM work, the same with C7.
+AdS4 x CP3 is homogeneous, so here the density is the invariant: R7^8 J8 = -442368 (the density that enters the ABJM free energy on S^3,
+`examples/iia/abjm_s3.py`), the same with C7.
 
 **Example 2: the black D0** (`backgrounds/d0.py`, x = (r0/r)^7 = 7/16 at r = 1). The density at a point depends
 on the action:
@@ -192,7 +192,7 @@ on the action:
 Neither is an observable. The free energy is: it comes from the radial integral of the density from the
 horizon, and both actions give A = sum_k p_k / (7k - 23/2) = -544540815/2816 = 2Q/33 for
 J8 = r^-8 p((r0/r)^7), and so the free-energy coefficient aF = 3.4376058654629118 (`examples/iia/black_d0.py`)
-(`python3 -B -m C7.J.physics.rerun_c10`; the polynomial p is found exactly from 11 points, see gates_c10.d0).
+(`python3 -B -m C7.J.gates_c10`; the polynomial p is found exactly from 11 points, see `gates_c10.d0`).
 
 **Example 3: AdS2 x S3 x T5 with F2, H and F4** (`backgrounds/ads2_s3_t5.py`, AdS3 x S3 x T5 of eleven
 dimensions reduced on the fibre of AdS3):
@@ -223,8 +223,8 @@ Which outputs can be compared, and what was found (all exact numbers):
 | background | solves the equations | what is compared | C7 | C10 | known |
 |---|---|---|---|---|---|
 | AdS4 x CP3 | yes | density at a point (homogeneous) | -442,368 (even 2,123,712, odd -2,566,080) | the same three numbers | the same |
-| AdS3 x S3 x T4, NS-NS flux (new) | yes | density at a point (homogeneous) | 0 | 0 | 0 |
-| AdS3 x S3 x S3 x S1, NS-NS flux (new) | yes | density at a point (homogeneous) | 0 | 0 | 0 |
+| AdS3 x S3 x T4, NS-NS flux | yes | density at a point (homogeneous) | 0 | 0 | 0 |
+| AdS3 x S3 x S3 x S1, NS-NS flux | yes | density at a point (homogeneous) | 0 | 0 | 0 |
 | AdS3 x S3 x T4 with H and F4, and with F4 only (`ads3_s3_t4_rr.py`) | yes | density at a point (homogeneous) | 0, 0 | 0, 0 | 0 |
 | AdS3 x S3 x S3 x S1 with H and F4, and with F4 only (`ads3_s3_s3_s1_rr.py`) | yes | density at a point (homogeneous) | 0, 0 | 0, 0 | 0 |
 | AdS2 x S3 x T5 with F2, H and F4, rho = 1/2 (`ads2_s3_t5.py`) | yes | density at a point (homogeneous) | 0 | 0 | 0 |
@@ -267,7 +267,7 @@ the time of the large cases is in the contractions: 3e9 pairs of entries that co
 Two cores, floating point (one pass; the check pass of the precision guard, the default, about doubles it); `python3 -B -m C7.J.timing C7/E/tables K KIND`. Test backgrounds
 without symmetry (`backgrounds/synthetic.py`): a nearly diagonal frame, every entry a different function.
 
-| fields depend on | metric, dilaton, C1 | all five fields | the other evaluator (`iia/evaluate.py`, normal) |
+| fields depend on | metric, dilaton, C1 | all five fields | the other evaluator (`iia/evaluate.py`, normal; not part of this repository) |
 |---|---|---|---|
 | 1 coordinate | 0.6 s (exact: 8 s) | 1.3 s (exact: 17 s), 1.4 GiB | 575 s; 1181 s with all five |
 | 2 coordinates | 0.8 s | 2.7 s, 1.4 GiB | its shortcut `auto` gave no result in 10 min |
@@ -299,7 +299,7 @@ exactly -344965129517454264337369/20040801662647008502560 (184 s).
 | no symmetry, 1 coordinate: all five fields (`synthetic.warped(1, 'all')`) | 15733423347975000856/240782411363982705 = 65.34290963716329; the other evaluator: 65.34290963716322 | equal, 17.4 s | off by 8.5e-14, 1.1 s |
 
 The last two do not solve the equations of motion. Their exact values come from this code; the independent
-check is **the other evaluator** (`iia/evaluate.py`, `method="normal"`: heat-kernel traces in normal
+check is **the other evaluator** (`iia/evaluate.py`, `method="normal"`, not part of this repository: heat-kernel traces in normal
 coordinates, 575 s and 1181 s), which gives the same numbers to 13 to 15 digits. The gates keep both numbers
 and fail if they move apart.
 
@@ -333,7 +333,7 @@ and the complex executor equals the modular one on jets of small integers. The p
 5. **Execution** (`exec.c`). Every condition of a join is the equality of a small number: a joined index is
    a digit, and "c indices of a group" is a set of c values. One side of a product is *listed*: one record
    for every entry and every choice of its sets, sorted by all digits and sets. The other side is *read*
-   entry by entry and looked up, so nearly every pair that is examined contributes . The list of a tensor that many products read in the same way is made once. Products that do not
+   entry by entry and looked up, so nearly every pair that is examined contributes. The list of a tensor that many products read in the same way is made once. Products that do not
    depend on each other run on several cores; the result does not depend on the number of cores. Modulo p
    for the exact mode. In floating point the arithmetic is real: a component with n time indices is a real
    number times (-i)^n, and the signs of contracted time indices go to the lists.
@@ -351,7 +351,7 @@ and the complex executor equals the modular one on jets of small integers. The p
 the local scale, horizons, empty leaves, primes; with `backgrounds/abjm_black_brane.py` and `backgrounds/d2_black.py`); `program.py`, `terms_cost.c`,
 `exec.c` (the program and its execution); `engine.py` (exact), `floating.py` (doubles), `letters.py`,
 `letters.c` (the compiled covariant derivative); `background.py`, `core.py` (series, input format,
-reconstruction of exact numbers; also the first engine, kept as the reference for the new one);
+reconstruction of exact numbers; also a reference engine, against which the program is checked);
 `backgrounds/` (`d0.py`, `screw.py`, `ads4_cp3.py`, `ads3_s3_t4.py`, `ads3_s3_s3_s1.py`, `ads3_s3_t4_rr.py`,
 `ads3_s3_s3_s1_rr.py`, `ads2_s3_t5.py`, and `synthetic.py`: the test backgrounds without
 symmetry); `alpha3.py` (the entry point), `onshell.py` (does a background solve the two-derivative equations),

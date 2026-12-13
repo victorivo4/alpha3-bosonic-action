@@ -33,7 +33,7 @@ nonzero terms, how the T-duality equations determine its coefficients, and the a
   2(#G + #Gb) + 4 #F5 <= 2, i.e. made of h, P and Pb; in all of them except hhhh the rows reach rank = count.
 - **T-duality equations**: for each sector, one linear equation per set of momenta and polarisations ("row"): the
   sector's terms evaluated on the states equal the target b = 16 x (IIA amplitude of the T-dual states) minus the
-  exchange diagrams of the lower-field IIB terms. Each row is evaluated modulo a prime.
+  exchange diagrams of the lower-field IIB terms. Each row is computed exactly, over Q or modulo a prime.
 - **Unique solution**: the rows reach rank = count, so the equations have exactly one solution. The complete set of
   T-duality equations, 4 to 8 fields, has a unique solution; within one class this means rank = count on that class's
   rows, except for the Lovelock direction of hhhh, which is fixed by the five-field equations.

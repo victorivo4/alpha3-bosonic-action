@@ -10,9 +10,14 @@ the two independent determinations of the IIB action, and one script per number 
   on a circle (the sum over nonzero windings), computed in a general background with all fluxes (the density J8,
   `source/j8/`), and written exactly in two complete forms: **C7** (off shell, a complete basis of 450,567 local terms, every coefficient listed, 422,771 of them nonzero) and **C10** (a complete minimal
   on-shell basis of 108,855 terms, every coefficient listed, 105,559 of them nonzero). Every C7 value equals the J8 density.
-* **Type IIB, 4 to 8 fields, determined by two independent methods, which agree.**
+* **Type IIB, 4 to 8 fields, determined by two independent methods, which agree.** The fields are the Einstein-frame
+  curvature h, the axio-dilaton gradient P, the complex three-form G, their conjugates Pb and Gb, and the self-dual
+  five-form F5 (`conventions/CONVENTIONS.md` §3.1). A *sector* is a set of fields with their multiplicities (for example
+  hhhh, four gravitons); a *class* is a sector together with its conjugate under P <-> Pb, G <-> Gb, which has the same
+  coefficients up to complex conjugation.
   1. *T-duality from the IIA action.* The T-duality equations (16 x the T-dualised IIA amplitude minus the exchange
-     diagrams of the lower-field IIB terms) are imposed at 4 to 8 fields, on rows that together see every independent on-shell
+     diagrams of the lower-field IIB terms) are imposed at 4 to 8 fields, one equation ("row") per choice of momenta and
+     polarisations, on rows that together see every independent on-shell
      direction (the number of directions is counted by group theory, `action/basis/`). The complete set of these
      equations, 4 to 8 fields, has a unique solution: the IIB coefficients.
   2. *Scattering amplitudes.* The coefficients fixed directly by the IIB tree-level scattering amplitudes, which also
@@ -29,7 +34,7 @@ the two independent determinations of the IIB action, and one script per number 
 |---|---|
 | `conventions/` | `CONVENTIONS.md`: fields, normalisations, signs, epsilon, frames, and translations from other conventions. Read this first. |
 | `action/iia/` | the IIA action, exact rationals, one file per sector: **C10** and **C7** (`action/iia/FORMAT.md`) |
-| `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T) (`action/iib/FORMAT.md`) |
+| `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T), the Weyl^4 invariant with the five-form tensor T added to the Weyl tensor C (`action/iib/FORMAT.md`, `conventions/CONVENTIONS.md` §3.6) |
 | `action/basis/` | the minimal on-shell basis of the IIB action: the number of independent terms of every class (group-theory count) and the classes with no term, with reasons |
 | `checks/` | the agreement of the two IIB determinations, per number of fields and per class |
 | `source/j8/` | the J8 density (89,966 terms, 173 field-polynomial templates, format, manifest with sha256 sums) from which the IIA tables are written |
@@ -49,7 +54,9 @@ stored values are those of tree level), and no SL(2,Z) relation is imposed.
 ## Requirements
 
 Python 3 (tested with 3.13), numpy, sympy, mpmath, and a C/C++ compiler (`cc`, `c++`; the evaluators compile their
-kernels on first use). Nothing else; nothing to install. About 1 GiB of memory for the examples.
+kernels on first use). Nothing else; nothing to install. Memory (peak, measured on 13 Dec 2026): 0.6-0.8 GB for the
+examples except `black_d0.py` (2.0 GB); 2.0 GB for the C7/J gates, 2.5 GB for `check_program --quick`, 2.8 GB for
+`gates_c10` and 3.6 GB for `tests_fixes --quick`.
 
 ## How to reproduce each number
 

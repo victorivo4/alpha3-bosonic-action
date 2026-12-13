@@ -35,8 +35,8 @@ checked on two held-out nodes), `int_exact = -47104/2187`, and
 
 that is f = f0 [1 - 11 zeta(3)/(32 sqrt2 pi^3) lambda^{-3/2}] = f0 [1 - 0.009423 lambda^{-3/2}], lambda = N/k. With
 `c7` the density is another polynomial (they differ by total derivatives) with the same integral -47104/2187.
-`weyl_over_volume_part = -23/12`: the Weyl-dependent terms reverse the sign of the volume part (audit correction: the
-pure Weyl^4 term contributes +1/12 with the D3 sign; the reversal comes from the terms with two and three AdS4 Weyl
+`weyl_over_volume_part = -23/12`: the Weyl-dependent terms reverse the sign of the volume part (the
+pure Weyl^4 term contributes +1/12, with the sign it has for D3 branes; the reversal comes from the terms with two and three AdS4 Weyl
 tensors coupled to F4, F2 and the CP3 curvature). The one literature value, Garousi-Ghodsi-Khosravi arXiv:0807.1478
 (Weyl^4 only), converts to f0 (1 - 0.00107 lambda^{-3/2}): same sign, 8.8 times smaller, from an incomplete action.
 
@@ -45,13 +45,13 @@ tensors coupled to F4, F2 and the CP3 curvature). The one literature value, Garo
     python3 -B black_d0.py 6                       # 3.6 min (C7, exact, 6 nodes)
 
 Expected: `single_power: true`, the radial integrand is exactly -(1633622445/256) w^32 at every node,
-`integral_exact = -544540815/2816` (= 2Q/33), and
+`integral_exact = -544540815/2816` (= 2Q/33, Q = -1633622445/512), and
 
     aF = 3.43760586546291,   a1_energy = -12.3753811156665,   dS_over_N2_coef = -15.8129869811294
 
 in E/N^2 = 7.41 t^{14/5} + a1 t^{23/5}, t = T/lambda^{1/3}. Lattice fits with a0 = 7.41 fixed: -9.90 +- 0.31
-(arXiv:2210.04881) and -10.0 +- 0.4 (arXiv:1606.04948): ours is about 25% larger (audit correction; HILW,
-arXiv:2611.25022, calls this a ~20% tension). This number is also one of the evaluator's gates (2Q/33).
+(arXiv:2210.04881) and -10.0 +- 0.4 (arXiv:1606.04948): ours is about 25% larger (arXiv:2611.25022
+quotes this as a ~20% tension). This number is also one of the evaluator's gates (2Q/33).
 
 ## IIB (`examples/iib/`, evaluator `tools/iibj`)
 

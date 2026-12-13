@@ -17,7 +17,10 @@ written exactly in a basis of local terms: every C7 value is a value of J8. Conv
   blocks, curvature and Kaluza-Klein jets, conformal conversion) and check it; their stored outputs are the
   `*.json` files next to them. `tmp/full_field_final_export_audit.json` is the all-entry check of the exported data.
 * **Integrity.** `MANIFEST.json` records the computation of 24 Oct 2026 (its header and the audit block of the
-  exported data) and the sha256 of the 77 files in this folder that belong to it. It was last updated on 8 Dec 2026:
+  exported data) and the sha256 of the 77 files in this folder that belong to it (the data, the stage programs and
+  their outputs; the eight programs `tmp/abjm_direct_*.py`, `tmp/base_rnc_*.py`, `tmp/full_covariant_*_hessian.py`,
+  `tmp/general_curvature_jets.py` and `tmp/kk_matrix_symbol_jets.py`, and the three files at the top of the folder,
+  are not in it). It was last updated on 8 Dec 2026:
   the entries of the computation's working notes, which are not part of this release, were removed; two descriptive
   `scope` strings were reworded; and the checksums of the files edited for that (`tmp/full_field_polynomial_manifest.json`
   and `.py`, and the stage manifests `tmp/*_manifest.json`, from which the same notes were removed) were updated. The

@@ -34,7 +34,7 @@ Notation: g_str is the string-frame metric and g_E the Einstein-frame metric; th
 | hidden factor per term | ρ^{n(F2)−n(H)} | none |
 | units | J8 units (P8 = 16·J8) | P8 units: L ⊃ 768 W on Weyl⁴, = 16 × J8 units |
 | coefficient | exact rational c = [num, den] | exact complex rational re + i·im; conjugate terms already written out, so L is real |
-| files | `action/iia/c7/tables/`, `action/iia/c10/tables/` (`<sector>.<parity>.json.gz`) | `action/iib/sectors/<n>-fields/<sector>.tsv.gz` + `F5x8_WCT_macros_degree4.json` |
+| files | `action/iia/c7/tables/`, `action/iia/c10/tables/` (`<sector>.<parity>.json.gz`; 14 C7 tables plain `.json`) | `action/iib/sectors/<n>-fields/<sector>.tsv.gz` + `F5x8_WCT_macros_degree4.json` |
 | on/off shell | C7 off shell; C10 only on solutions (§2.7) | scheme U lower terms + 7–8-field on-shell bases; valid as one set only (§3.6) |
 
 ---
@@ -72,13 +72,13 @@ The dilaton kinetic term is inside ρR(h); in Einstein frame it is −½(∇φ)�
 
 ### 2.3 Normalisation of the α′³ correction
 
-    ΔS₈ = ζ(3) α′³ / (384 · 2κ₁₀²) ∫ d¹⁰x √−h ρ^{−2} J₈[h, φ, F₂, H₃, F₄]          
+    ΔS₈ = ζ(3) α′³ / (384 · 2κ₁₀²) ∫ d¹⁰x √−h ρ^{−2} J₈[h, φ, F₂, H₃, F₄]
 
 - **J8 units.** All IIA files are in J8 units. P8 = 16·J8, with prefactor ζ(3)α′³/(6144·2κ₁₀²), is the
   t₈t₈R⁴ normalisation used on the IIB side. Convert at most once, outside the polynomial.
 - **Hidden weight.** Each monomial O carries ρ^{n(F₂)−n(H)}; the tables are written as if ρ = 1 at the point:
 
-      ΔS = ζ(3)α′³/(384·2κ₁₀²) ∫ d¹⁰x √|h| ρ^{−2} Σ_i c_i ρ^{n(F₂)−n(H)} O_i     
+      ΔS = ζ(3)α′³/(384·2κ₁₀²) ∫ d¹⁰x √|h| ρ^{−2} Σ_i c_i ρ^{n(F₂)−n(H)} O_i
 
   Derivatives act on the fields only, never on this factor. In the export the Kaluza–Klein factors stand
   outside the derivatives: (∇_h)ⁿF₂,KK ↦ ρ(∇_h)ⁿF₂, (∇_h)ⁿH₃,KK ↦ ρ^{−1}(∇_h)ⁿH₃, and an n > 0 derivative of the
@@ -164,26 +164,25 @@ C10 J8 = 431320199.29, same free-energy coefficient A = −544540815/2816. Never
 append raw flux terms to a metric polynomial simplified with zero-flux equations. C7 sums to J8 exactly with
 no identity applied.
 
-**How C10's basis was chosen** (check 2 in [checks/](checks/); the code names below are those of the reduction
-code, which is not part of this repository). C10 was built field count by
-field count; each count is a set of joint solves over groups of sectors coupled by the field equations
-(`C7.H.join.JoinedSpace`), with the native C7 terms plus all terms handed up from lower field counts as the target.
+**How C10's basis was chosen** (check 2 in [checks/](checks/); the reduction code is not part of this repository). C10 was built field count by
+field count; each count is a set of joint solves over groups of sectors coupled by the field equations,
+with the native C7 terms plus all terms handed up from lower field counts as the target.
 The solver eliminates the least preferred columns first, so the basis kept is the earliest independent set in this
 order of the columns:
-1. at four fields only, a declared list of monomials first (`C7.S.s2_checkpoint.preferred(4, …)`): the four-field
+1. at four fields only, a declared list of monomials first: the four-field
    reference monomials of the NS–NS and RR sectors (monomials only; their coefficients are not used to choose
    pivots), one extra monomial completing the seven-dimensional R⁴ basis, and four HF₄²P scalar monomials.
-   At one to three fields everything reduces to zero; at five to eight fields the
-   list is empty (`preferred` returns nothing for n ≠ 4);
-2. then `C7.C.bridge_basis.preference(m, eps)`, smaller first:
-   (i) "bad" = 1 if a letter carries a contracted derivative pair (a repeated derivative label, e.g. ∇^a∇_a on one
+   At one to three fields everything reduces to zero; at five to eight fields there
+   is no such list;
+2. then the following criteria, in this order, smaller first:
+   (i) 1 if a letter carries a contracted derivative pair (a repeated derivative label, e.g. ∇^a∇_a on one
    letter, which includes ∇²φ), an R has an index shared between its two pairs (Ricci tensor or scalar), or an H, F₂
-   or F₄ has its innermost derivative contracted into its own slots (a divergence); (ii) the largest number of
+   or F₄ has its innermost derivative contracted into its own slots (a divergence), else 0; (ii) the largest number of
    derivatives on one letter; (iii) the total number of derivatives on R, H, F₂, F₄ letters (P letters not counted);
    (iv) the string `json.dumps((m, eps), separators=(",", ":"))` of the canonical monomial.
 
-The W1–W4 tables of C10 are byte for byte the four-field on-shell checkpoint built this way, and W5–W8 come from the
-production cascade with the same rule. Consistency on the published
+The one- to four-field tables of C10 were built this way in a first stage, and the five- to eight-field tables in a
+second stage with the same rule. Consistency on the published
 tables: no basis column and no nonzero term of C10 has criterion (i) = 1, at most 2 derivatives sit on one letter
 and at most 1 on R.
 
@@ -314,8 +313,7 @@ equations of
     S₀ = (1/2κ₁₀²) { ∫ [R − 2 P_μ Pb^μ − (1/12) G_μνρ Gb^μνρ] ⋆1 − ¼ ∫ F₅ ∧ ⋆F₅ − ½ ∫ C₄ ∧ H₃ ∧ F₃ },
 
 varied before self-duality is imposed: β = i/2 is dF₅ = (i/2)G∧Gb, i.e.
-dF₅ = H₃∧F₃; e4 = 1/96 is the five-form term of this S₀; c = 1/24 and e1 = 1 were re-derived by hand from
-this S₀ while writing this file.
+dF₅ = H₃∧F₃; e4 = 1/96 is the five-form term of this S₀; c = 1/24 and e1 = 1 follow from this S₀ by hand.
 
 **a, b, e2, e3 derived by hand from S₀**, with G = e^{φ/2}F̃₃ − i e^{−φ/2}H₃,
 F̃₃ = dC₂ − χH₃ (§3.1), P = ½(dφ + i e^φ dχ), D = ∇ − iqQ, Q = −e^φ dχ/2, and the kinetic terms read in components
@@ -351,7 +349,7 @@ scattering-amplitude method with no factor (e.g. `PbPbGGbF5F5F5F5`, 119 columns)
 
   with L the sum of all stored terms; √|g_E| and e^{−3φ/2} are not in the terms;
   `iibj/integrate.py` multiplies by √|g| e^{−3φ/2} by default.
-- **Map to IIA.** ζ(3)α′³/6144 is the IIA P8 prefactor (§2.3), and P8 = 16·J8. the T-duality code solves
+- **Map to IIA.** ζ(3)α′³/6144 is the IIA P8 prefactor (§2.3), and P8 = 16·J8. The T-duality code solves
   Σ_c x_c M_c = b with b = 16·S₃^IIA[φ₀^IIA] − Σ(lower IIB terms)[φ₀^IIB]: the IIB amplitude equals 16 × the IIA
   (J8-unit) amplitude of the T-dual states. All 13 four-field objects are
   reproduced with factor exactly 1. Consistency: J8 = 48 W and L = 768 W = 16·48 W on Weyl⁴.
@@ -493,7 +491,7 @@ class, and how the coefficient of the Lovelock density, which has no four-point 
 
 ### 6.1 IIA: the four-Riemann term of C10
 
-`action/iia/c10/tables/Rx4.even.json.gz` (wave 4, `"stage": "onshell"`, basis dimension 7) lists its 7 basis terms;
+`action/iia/c10/tables/Rx4.even.json.gz` (four fields, `"stage": "onshell"`, basis dimension 7) lists its 7 basis terms;
 three have nonzero coefficient, the other four have coefficient 0. The three nonzero terms:
 
     {"c": [-24, 1], "m": [["R",[],[0,1,2,3]], ["R",[],[0,1,4,5]], ["R",[],[2,4,6,7]], ["R",[],[3,6,5,7]]], "eps": null}
@@ -506,7 +504,7 @@ With labels 0…7 = a…h, contracted with h^{−1}:
 
 No F2 or H, so ρ^{n(F₂)−n(H)} = 1; the action is ζ(3)α′³/(384·2κ₁₀²) ∫ √−h ρ^{−2} × (this). On random tensors with
 the Riemann symmetries (with or without Ricci part) the sum equals 48·W₅(R,0) to 1e-14 relative
-([examples.md](examples.md), run while writing this file), W₅(C,0) = −½M₁ + M₂. So
+([examples.md](examples.md)), W₅(C,0) = −½M₁ + M₂. So
 (ζ(3)α′³/384)·48 W = γ W, the GKT normalisation; 16 × 48 W = 768 W is the IIB operator normalisation (§3.4).
 In Einstein frame the term carries e^{−3φ/2} (§2.3).
 
