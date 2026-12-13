@@ -54,7 +54,9 @@ stored values are those of tree level), and no SL(2,Z) relation is imposed.
 ## Requirements
 
 Python 3 (tested with 3.13), numpy, sympy, mpmath, and a C/C++ compiler (`cc`, `c++`; the evaluators compile their
-kernels on first use). Nothing else; nothing to install. About 1 GiB of memory for the examples.
+kernels on first use). Nothing else; nothing to install. Memory (peak, measured on 13 Dec 2026): 0.6-0.8 GB for the
+examples except `black_d0.py` (2.0 GB); 2.0 GB for the C7/J gates, 2.5 GB for `check_program --quick`, 2.8 GB for
+`gates_c10` and 3.6 GB for `tests_fixes --quick`.
 
 ## How to reproduce each number
 
