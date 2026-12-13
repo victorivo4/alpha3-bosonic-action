@@ -34,7 +34,7 @@ Notation: g_str is the string-frame metric and g_E the Einstein-frame metric; th
 | hidden factor per term | ρ^{n(F2)−n(H)} | none |
 | units | J8 units (P8 = 16·J8) | P8 units: L ⊃ 768 W on Weyl⁴, = 16 × J8 units |
 | coefficient | exact rational c = [num, den] | exact complex rational re + i·im; conjugate terms already written out, so L is real |
-| files | `action/iia/c7/tables/`, `action/iia/c10/tables/` (`<sector>.<parity>.json.gz`) | `action/iib/sectors/<n>-fields/<sector>.tsv.gz` + `F5x8_WCT_macros_degree4.json` |
+| files | `action/iia/c7/tables/`, `action/iia/c10/tables/` (`<sector>.<parity>.json.gz`; 14 C7 tables plain `.json`) | `action/iib/sectors/<n>-fields/<sector>.tsv.gz` + `F5x8_WCT_macros_degree4.json` |
 | on/off shell | C7 off shell; C10 only on solutions (§2.7) | scheme U lower terms + 7–8-field on-shell bases; valid as one set only (§3.6) |
 
 ---

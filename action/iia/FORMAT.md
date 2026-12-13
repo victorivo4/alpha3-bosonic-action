@@ -1,6 +1,8 @@
 # Format of the IIA tables (`c7/tables/`, `c10/tables/`)
 
-One file per sector and parity: `<sector>.<parity>.json.gz` (gzip of one JSON object).
+One file per sector and parity: `<sector>.<parity>.json.gz` (gzip of one JSON object). Fourteen small eight-field C7
+tables are stored uncompressed, as `<sector>.<parity>.json` (for example `c7/tables/Hx8.even.json`); the evaluator reads
+both.
 
 * **sector**: the letters and their multiplicities in the order R, H, F2, F4, P, joined by `_`, with `x<k>` for k >= 2:
   `Hx2_F2_F4x3` is two H, one F2, three F4. Weight 8: R counts 2, H, F2, F4 count 1, plus one per derivative; P counts

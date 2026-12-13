@@ -53,7 +53,8 @@ rho sqrt|h| R(h) and rho^3 sqrt|h| |F2|_h^2 become e^{-2 phi} sqrt|g| R and sqrt
 
 ## Format
 
-Native format of the evaluator, unchanged: one JSON file per table, `<sector>.<parity>.json.gz` (gzip), with
+Native format of the evaluator, unchanged: one JSON file per table, `<sector>.<parity>.json.gz` (gzip; 14 small eight-field C7 tables are plain
+`<sector>.<parity>.json`), with
 `sector`, `parity`, `terms` and the metadata of the computation. Every term is `{"c": [num, den], "m": [[letter, [derivative labels,
 outermost first], [slot labels]], ...], "eps": null | [10 labels]}`; each label occurs exactly twice and is
 contracted. Details: `FORMAT.md`. Readable listing of any table:
