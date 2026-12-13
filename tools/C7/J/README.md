@@ -192,7 +192,7 @@ on the action:
 Neither is an observable. The free energy is: it comes from the radial integral of the density from the
 horizon, and both actions give A = sum_k p_k / (7k - 23/2) = -544540815/2816 = 2Q/33 for
 J8 = r^-8 p((r0/r)^7), and so the free-energy coefficient aF = 3.4376058654629118 (`examples/iia/black_d0.py`)
-(`python3 -B -m C7.J.physics.rerun_c10`; the polynomial p is found exactly from 11 points, see gates_c10.d0).
+(`python3 -B -m C7.J.gates_c10`; the polynomial p is found exactly from 11 points, see `gates_c10.d0`).
 
 **Example 3: AdS2 x S3 x T5 with F2, H and F4** (`backgrounds/ads2_s3_t5.py`, AdS3 x S3 x T5 of eleven
 dimensions reduced on the fibre of AdS3):
@@ -267,7 +267,7 @@ the time of the large cases is in the contractions: 3e9 pairs of entries that co
 Two cores, floating point (one pass; the check pass of the precision guard, the default, about doubles it); `python3 -B -m C7.J.timing C7/E/tables K KIND`. Test backgrounds
 without symmetry (`backgrounds/synthetic.py`): a nearly diagonal frame, every entry a different function.
 
-| fields depend on | metric, dilaton, C1 | all five fields | the other evaluator (`iia/evaluate.py`, normal) |
+| fields depend on | metric, dilaton, C1 | all five fields | the other evaluator (`iia/evaluate.py`, normal; not part of this repository) |
 |---|---|---|---|
 | 1 coordinate | 0.6 s (exact: 8 s) | 1.3 s (exact: 17 s), 1.4 GiB | 575 s; 1181 s with all five |
 | 2 coordinates | 0.8 s | 2.7 s, 1.4 GiB | its shortcut `auto` gave no result in 10 min |
@@ -299,7 +299,7 @@ exactly -344965129517454264337369/20040801662647008502560 (184 s).
 | no symmetry, 1 coordinate: all five fields (`synthetic.warped(1, 'all')`) | 15733423347975000856/240782411363982705 = 65.34290963716329; the other evaluator: 65.34290963716322 | equal, 17.4 s | off by 8.5e-14, 1.1 s |
 
 The last two do not solve the equations of motion. Their exact values come from this code; the independent
-check is **the other evaluator** (`iia/evaluate.py`, `method="normal"`: heat-kernel traces in normal
+check is **the other evaluator** (`iia/evaluate.py`, `method="normal"`, not part of this repository: heat-kernel traces in normal
 coordinates, 575 s and 1181 s), which gives the same numbers to 13 to 15 digits. The gates keep both numbers
 and fail if they move apart.
 
