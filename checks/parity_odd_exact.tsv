@@ -1,0 +1,10 @@
+# Exact check of the 7 parity-odd coefficients of the classes Pb^4 G^4 and Pb^4 G^3 Gb against the zeta(3) tree-level string amplitude, modulo p = 2147483629 (checks/README.md).
+# Columns: action = the published action at the point (contact terms plus exchange diagrams); string_3_32 = 3/32 x the string amplitude (the 8-point normalisation); action_odd_zero = the action with the parity-odd coefficients set to 0 (control); odd_rows = the parity-odd basis terms evaluated at the point. At every point all parity-even basis terms vanish. Rows use the pipeline epsilon convention (conventions/CONVENTIONS.md); in the repository convention every odd row changes sign.
+sector	seed	p	action	string_3_32	equal	action_odd_zero	odd_rows
+PbPbPbPbGGGG	900000302	2147483629	984594679	984594679	yes	1891777109	901333898,853526196
+PbPbPbPbGGGG	900000306	2147483629	604188761	604188761	yes	1219833069	1830754683,540516270
+PbPbPbPbGGGGb	900000302	2147483629	1000371482	1000371482	yes	932867855	1512546025,460989740,1335852018,1659534582,414165203
+PbPbPbPbGGGGb	900000306	2147483629	327954021	327954021	yes	637993852	1995908267,545598426,367729774,268659244,1278766123
+PbPbPbPbGGGGb	900000307	2147483629	1911115008	1911115008	yes	1894058688	1830535868,1665589546,552536062,1071946074,1563544930
+PbPbPbPbGGGGb	900000309	2147483629	969405995	969405995	yes	1026605903	334178457,363200532,802686236,902889888,1069880895
+PbPbPbPbGGGGb	900000323	2147483629	142676647	142676647	yes	1493129664	1084996479,2048494084,1461142685,473156352,895209812

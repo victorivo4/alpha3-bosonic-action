@@ -9,8 +9,7 @@ The IIB alpha'^3 action is determined by two independent methods:
    give a unique solution.
 
 **The two solutions agree in every class, 4 to 8 fields; no difference was found.** How each class was compared is
-in the table below: exactly, through the uniqueness of the solution, in exact modular arithmetic, or (for the odd parts of two
-eight-field classes) in floating point.
+in the table below: exactly, through the uniqueness of the solution, or in exact modular arithmetic.
 
 **The Lovelock direction of hhhh.** hhhh (four gravitons) has 7 independent on-shell terms. The four-field
 T-duality rows have rank 6: the 7th direction, the Lovelock density (the four-Riemann part of eps10 eps10 R^4), has no
@@ -24,16 +23,17 @@ one included, are fixed by the T-duality equations and agree with the scattering
 Unit: a conjugate class (a sector together with its P <-> Pb, G <-> Gb swap); 396 classes = 703 sectors at 4-8 fields.
 The per-class record is the column "agreement of the two methods" of `../action/basis/minimal_basis_table.tsv`.
 
-| fields | classes | equal, compared term by term | equal, through the uniqueness of the solution | equal in exact modular arithmetic | equal in floating point (odd parts) | zero in both, by symmetry or no term | zero in both, by computation |
-|--:|--:|--:|--:|--:|--:|--:|--:|
-| 4 | 16 | 0 | 13 (a) | 0 | 0 | 3 | 0 |
-| 5 | 47 | 0 | 41 | 0 | 0 | 4 | 2 |
-| 6 | 90 | 0 | 83 | 0 | 0 | 2 | 5 |
-| 7 | 125 | 83 | 33 | 0 | 0 | 5 | 4 |
-| 8 | 118 | 81 | 0 | 31 | 2 | 2 | 2 |
-| all | 396 | 164 | 170 | 31 | 2 | 16 | 13 |
+| fields | classes | equal, compared term by term | equal, through the uniqueness of the solution | equal in exact modular arithmetic | zero in both, by symmetry or no term | zero in both, by computation |
+|--:|--:|--:|--:|--:|--:|--:|
+| 4 | 16 | 0 | 13 (a) | 0 | 3 | 0 |
+| 5 | 47 | 0 | 41 | 0 | 4 | 2 |
+| 6 | 90 | 0 | 83 | 0 | 2 | 5 |
+| 7 | 125 | 83 | 33 | 0 | 5 | 4 |
+| 8 | 118 | 81 | 0 | 33 (b) | 2 | 2 |
+| all | 396 | 164 | 170 | 33 | 16 | 13 |
 
 (a) Including hhhh: 6 directions through the four-field rows, the Lovelock direction through the five-field rows (above).
+(b) Including Pb^4 G^4 and Pb^4 G^3 Gb, whose parity-odd parts were compared directly with the string amplitude (below).
 
 How each kind of equality is established:
 
@@ -49,11 +49,16 @@ How each kind of equality is established:
   it equals the T-duality solution at every prime used: 2 to 102 primes depending on the class (the number for each class is in
   the column "agreement of the two methods"). For two of these classes (1201 and 2798 basis terms),
   `../checking-kit/` re-solves the stored T-duality equations and recovers the coefficients.
-* **Floating point:** the two eight-field classes Pb^4 G^4 and Pb^4 G^3 Gb. Their parity-even parts are equal as
-  exact rationals (9 of 9 and 13 of 13 coefficients). Their parity-odd parts (2 and 5 coefficients) were compared in
-  floating point only: the scattering-amplitude values used in the comparison were decimals, and the T-duality
-  rationals agree with them to 3.8e-11 and 1.7e-11 relative. For these 7 odd coefficients the agreement is therefore
-  established to that precision, not exactly.
+* **Pb^4 G^4 and Pb^4 G^3 Gb.** Their parity-even parts are equal as exact rationals (9 of 9 and 13 of 13
+  coefficients). Their parity-odd parts (2 and 5 coefficients) are checked directly against the zeta(3) tree-level
+  string amplitude, computed exactly modulo p = 2147483629 at eight-point kinematic points where every parity-even
+  basis term vanishes. At such a point the equation "action = 3/32 x string amplitude" involves only the odd
+  coefficients. The published action satisfies it exactly at 2 points of Pb^4 G^4 and 5 points of Pb^4 G^3 Gb, and the
+  odd basis terms evaluated at these points form a matrix of full rank (2 x 2 determinant 548186770, 5 x 5 determinant
+  406655625, both nonzero mod p). So the string amplitude fixes all 7 odd coefficients uniquely mod p, and they equal
+  the published ones. As a control, setting the odd coefficients to 0 breaks the equality at every point. The values
+  are in `parity_odd_exact.tsv`. (Earlier, these 7 coefficients had been compared in floating point, to 3.8e-11 and
+  1.7e-11 relative.)
 
 **F5^8:** the action in `../action/iib` writes the F5^8 sector as the term list `extra:F5x8` (2 terms) plus the F5^8
 part of the full W(C,T) (`../action/iib/README.md`). The T-duality solution of the sector, on its basis of 7 terms,
