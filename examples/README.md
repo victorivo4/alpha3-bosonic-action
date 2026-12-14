@@ -1,6 +1,6 @@
 # examples
 
-One script per number of the paper; commands, expected outputs and times in `EXPECTED.md`.
+One script per result below; commands, expected outputs and times in `EXPECTED.md`.
 
 | folder | number | script |
 |---|---|---|

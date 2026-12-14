@@ -1,4 +1,4 @@
-# Examples: one script per number of the paper, with the expected output and time
+# Examples: the expected output and time of each script
 
 Measured on 30 Nov 2026 on 2 cores (Intel Xeon 2.1 GHz, 7 GiB, shared machine), Python 3.13, with the code and data of
 this repository. The first run of the IIA evaluator compiles each action's contraction program (about 60 s for C7, 17 s

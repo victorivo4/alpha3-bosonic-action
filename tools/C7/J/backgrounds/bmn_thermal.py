@@ -5,7 +5,7 @@ drops out of the integrated first variation).
 Base: the black D0 brane in the h frame (h = exp(-2 phi/3) g_string),
     h = -(u^7 - 1) dt^2 + u^7/(u^7 - 1) du^2 + u^2 [dzeta^2/(1 - zeta^2) + zeta^2 dOmega_2 + (1 - zeta^2) dOmega_5],
     rho = exp(2 phi/3) = u^(-7/2),  C1 = (u^7 - 1) dt (F2 = 7 u^6 du ^ dt).
-Order mu (mu = mu-bar of the note):  B2 = mu b W, W = zeta^3 vol(S^2), b = 2 u^-3 Y,  C3 = -mu C dt ^ W,
+Order mu (mu = mu-bar of Santos, arXiv:2610.02305):  B2 = mu b W, W = zeta^3 vol(S^2), b = 2 u^-3 Y,  C3 = -mu C dt ^ W,
     F4 = mu [b W ^ F2 - d(C dt ^ W)],   C(u) = int_1^u 2 s^3 Y.
 Order mu^2: the h-frame components times exp(mu^2 delta): tt 2a + h2/3, uu 2z + h2/3, zeta zeta h2/3, S^2 -2 h2/3,
     S^5 h2/3;  phi -> phi - mu^2 h2/2;  F2 += mu^2 {[7 u^6 (a + z) + 4 zeta^2 u^3 Y^2] du ^ dt + 2 zeta D dzeta ^ dt},
