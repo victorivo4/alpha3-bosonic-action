@@ -2,7 +2,8 @@
 
 Companion material for the paper on the complete tree-level bosonic alpha'^3 action of type II string theory:
 both actions as exact machine-readable tables, the evaluators that compute them on any background, the comparison of
-the two independent determinations of the IIB action, and one script per number of the paper.
+the two independent determinations of the IIB action, and scripts that reproduce the paper's results for ABJM on S^3,
+the ABJM and AdS5 black branes, the black D0 brane and the AdS5 vacua.
 
 ## The results
 
@@ -38,7 +39,7 @@ the two independent determinations of the IIB action, and one script per number 
 | `checks/` | the agreement of the two IIB determinations, per number of fields and per class |
 | `source/j8/` | the J8 density (89,966 terms, 173 field-polynomial templates, format, manifest with sha256 sums) from which the IIA tables are written |
 | `tools/` | the evaluators: `C7/J` (IIA) and `iibj` (IIB), with their manuals and tests |
-| `examples/` | one script per number of the paper, with expected output and time (`examples/EXPECTED.md`) |
+| `examples/` | example scripts, with expected output and time (`examples/EXPECTED.md`) |
 | `checking-kit/` | the stored rows of two eight-field IIB sectors (1201 and 2798 columns) and a script that re-solves the T-duality equations on them and recovers the coefficients |
 
 Normalisations in one line each (full statement and signs: `conventions/CONVENTIONS.md`):

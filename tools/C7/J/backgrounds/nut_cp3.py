@@ -9,7 +9,7 @@ numerically), and the integral over r >= n of sqrt(g_4)/(sin theta) W^2 is 2 m^2
 
 The physical four-form is imaginary in Euclidean signature, F4 = 3 c i vol_4 (the continuation of ads4_cp3.py's
 real 3 c vol(AdS4)).  This file gives the REAL F4 = 3 c vol_4: J8 is a polynomial in F4, so a sector with k
-four-forms is multiplied afterwards by (-i)^k (physics/graviton_b.py).  build(n) gives the fields for a value of n.
+four-forms is multiplied afterwards by (-i)^k.  build(n) gives the fields for a value of n.
 """
 import sympy as sp
 

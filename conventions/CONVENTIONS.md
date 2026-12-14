@@ -75,7 +75,7 @@ The dilaton kinetic term is inside ρR(h); in Einstein frame it is −½(∇φ)�
     ΔS₈ = ζ(3) α′³ / (384 · 2κ₁₀²) ∫ d¹⁰x √−h ρ^{−2} J₈[h, φ, F₂, H₃, F₄]
 
 - **J8 units.** All IIA files are in J8 units. P8 = 16·J8, with prefactor ζ(3)α′³/(6144·2κ₁₀²), is the
-  t₈t₈R⁴ normalisation used on the IIB side. Convert at most once, outside the polynomial.
+  normalisation used on the IIB side, in which (t₈t₈ − ⅛ε₁₀ε₁₀)R⁴ (Euclidean ε) has coefficient 1. Convert at most once, outside the polynomial.
 - **Hidden weight.** Each monomial O carries ρ^{n(F₂)−n(H)}; the tables are written as if ρ = 1 at the point:
 
       ΔS = ζ(3)α′³/(384·2κ₁₀²) ∫ d¹⁰x √|h| ρ^{−2} Σ_i c_i ρ^{n(F₂)−n(H)} O_i
@@ -87,7 +87,7 @@ The dilaton kinetic term is inside ρR(h); in Einstein frame it is −½(∇φ)�
   factor alone fixes no dilaton-gradient term.
 - **String frame.** Measure √|g_str| e^{−14φ/3}; with J8[h] = e^{8φ/3} J8[g_str] at constant φ the overall weight
   is e^{−2φ} (from the frame relations of §2.1).
-- **Weyl⁴.** On a Weyl tensor J8 = t₈t₈R⁴/16 = 48 W (W of Gubser–Klebanov–Tseytlin, GKT), so
+- **Weyl⁴.** On a Weyl tensor J8 = (t₈t₈ − ⅛ε₁₀ε₁₀)R⁴/16 = 48 W (Euclidean ε) (W of Gubser–Klebanov–Tseytlin, GKT), so
   (ζ(3)α′³/384)·48 W = γ W, γ = ζ(3)α′³/8. The C10 four-Riemann table equals 48 W₅(R,0) (section 6.1).
 - On a flat product background with vanishing connection and constant endomorphism, J8 = Tr(E⁴).
 
@@ -429,10 +429,10 @@ invariant I_w, seeded by its maximally U(1)-violating term with 4 + w fields; a 
 c_w.
 
 Written as L₈ = α{c₀ Σ_{q=0} c M + Σ_{w≥1}(c_w Σ_{q=+2w} c M + c̄_w Σ_{q=−2w} c̄ M̄)}, α = α′³/(3·2¹²), normalised so
-that t₈t₈R⁴ has coefficient 1 (when τ is dynamical c_w → f_w(τ, τ̄), normalised so that f_w = f₀ for the tree-level
+that (t₈t₈ − ⅛ε₁₀ε₁₀)R⁴ has coefficient 1 (when τ is dynamical c_w → f_w(τ, τ̄), normalised so that f_w = f₀ for the tree-level
 solution τ₂^{3/2}), tree-level string amplitudes have every c_w = c₀, and the tree part of f₀ = E_{3/2} is
 2ζ(3)τ₂^{3/2} = 2ζ(3)e^{−3φ/2}. The stored action is this tree-level point:
-- L is t₈t₈R⁴ + … with coefficient 1 (L = 768 W on Weyl⁴, and t₈t₈R⁴ = 16·J8 = 768 W, §3.4), and
+- L is (t₈t₈ − ⅛ε₁₀ε₁₀)R⁴ + … with coefficient 1 (L = 768 W on Weyl⁴, and (t₈t₈ − ⅛ε₁₀ε₁₀)R⁴ = 16·J8 = 768 W, §3.4), and
   α·2ζ(3)e^{−3φ/2} = (ζ(3)α′³/6144)e^{−3φ/2} = (γ/768)e^{−3φ/2}, the prefactor of §3.4;
 - the T-duality targets are tree level (16 × the IIA sphere-level J8 amplitude, §3.4).
 

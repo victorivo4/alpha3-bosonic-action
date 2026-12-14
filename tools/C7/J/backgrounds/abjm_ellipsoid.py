@@ -1,6 +1,6 @@
 """The ABJM solution on the supersymmetric ellipsoid filling (Martelli-Passias-Sparks, arXiv:1110.6400), type IIA.
 
-Eleven dimensions (abjm_squashing/README.md and uplift.py on c7/final; R7 = k = 1, so rho = 1, constant dilaton):
+Eleven dimensions (R7 = k = 1, so rho = 1, constant dilaton):
 
     ds^2_11 = (1/4) g4 + ds^2(S^7) + A eta_R + A^2 / 4,
     G = -(3i/8) vol4 + (i/4) *F ^ d eta_R,   *F = -F (anti-self-dual),
@@ -15,7 +15,7 @@ R-symmetry weights (1, 1, -1, -1): eta_R = u dpsi + p1 dalpha1 + p2 dalpha2 - p3
 
 Reduced on psi: h = 10d part, rho^2 = g_psi,psi, C1 = g_psi,mu / rho^2, G = F4 + H ^ (dpsi + C1).  G is imaginary on
 this Euclidean section; build() returns the REAL forms H_r, F4_r with H = i H_r, F4 = i F4_r, and a sector with k
-three- and four-forms is multiplied afterwards by i^k (physics/abjm_squashing.py).
+three- and four-forms is multiplied afterwards by i^k.
 """
 import itertools
 
