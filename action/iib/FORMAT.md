@@ -1,4 +1,4 @@
-# Format of the IIB sector files (`sectors/<n>-fields/<sector>.tsv.gz`)
+# Format of the IIB sector files (`sectors/<n>-fields/<sector>.tsv.gz`, and `zero_terms/<n>-fields/<sector>.tsv.gz`)
 
 gzip of a tab-separated text file. Line 1: a comment (`#`). Line 2: the column names. Then one line per term:
 
@@ -17,6 +17,8 @@ gzip of a tab-separated text file. Line 1: a comment (`#`). Line 2: the column n
 * The value of a term is (re + i im) times the contraction; the sector's Lagrangian is the sum of its lines, and the
   whole Lagrangian L is the sum over all files plus the F5^8 part of W(C,T) (README.md).
 * Sector names: the letters in the order h, P, Pb, G, Gb, F5, with `h` for R or C (`hPPbGGF5F5`).
+* The files in `zero_terms/` have the same format. They hold the basis terms at 7 and 8 fields whose coefficient is 0
+  and which the sector files do not list, with re = im = 0 (`README.md`). The evaluator does not read them.
 
 Source labels. They name the term lists in the order the evaluator iibj assembles them and say only how each list is
 built; every coefficient, whatever its label, is part of the one unique solution (`README.md`).
@@ -30,8 +32,10 @@ built; every coefficient, whatever its label, is part of the one unique solution
 | `eight:<sector>` | an eight-field sector stored as a basis of terms times a coefficient vector solved from the T-duality equations (98 sectors) |
 | `eight+:<sector>` | the same for 16 further eight-field sectors, which the evaluator loads as a second group (the `+` marks that group only) |
 | `extra:F5x8` | the F5^8 term list (2 terms); with the F5^8 part of W(C,T) it makes the F5^8 sector (`README.md`) |
+| `zero:<class>` | only in `zero_terms/`: the basis terms of a class (named as in `../basis/minimal_basis_table.tsv`) with coefficient 0 that the sector files do not list; not a term list of the evaluator and not in `sources.json` |
 
-Reading in Python (standard library): `tools/iibj/repo_action.py` (`read_sector`, `sources`). In a shell:
+Reading in Python (standard library): `tools/iibj/repo_action.py` (`read_sector`, `sources`; `read_sector` also reads the
+files of `zero_terms/`). In a shell:
 `zcat sectors/4-fields/hhhh.tsv.gz | head`.
 
 `F5x8_WCT_macros_degree4.json`: the 13 degree-4 W(C,T) macro rows, each `[row number, weight (exact rational as a

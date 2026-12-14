@@ -100,6 +100,11 @@ The complete set of terms was obtained in one of two ways:
   fields). Since the rows fix the solution uniquely, these coefficients are the unique solution, and every direction
   outside their terms has coefficient 0.
 
+At 7 and 8 fields every basis term whose coefficient is 0 is written out, in the sector files or in `../iib/zero_terms/`
+(`../iib/README.md`). In the 20 seven-field classes of the second case these are the enumerator's contractions that
+complete the terms with nonzero coefficient: together with them they have rank = count on the class's rows, and the
+solve on this complete basis gives 0 on each of them.
+
 Per class, the column "how the T-duality equations determine it" of `minimal_basis_table.tsv` says which case applies
 and how many directions are 0 (at 4-6 fields the column does not separate the two cases).
 
@@ -112,9 +117,11 @@ change, `../../conventions/CONVENTIONS.md` §3.6). The counts do not depend on t
 written in scheme U as complete expressions, not on a basis, so the column "nonzero coefficients" is not defined
 there; what is fixed there is their on-shell content.
 
-The column "nonzero coefficients" at 7 and 8 fields reads "X of Y": X nonzero coefficients among the Y basis terms
-listed in the class's files (`../iib/sectors/`), followed, when Y is less than the count, by the number of the other
-directions, which have coefficient 0 and are not listed (`../iib/README.md`).
+The column "nonzero coefficients" at 7 and 8 fields reads "X of Y": X nonzero coefficients among the Y basis
+coefficients listed for the class, Y = the count, in the sector files (`../iib/sectors/`) and, for the coefficients
+that are 0 and not in the sector files, in `../iib/zero_terms/` (`../iib/README.md`). It reads "0" in the classes with
+count 0, "W(C,T) piece (116 terms) plus 0 of 8" in hF5^6, and "7 of 7" in F5^8, whose sector file holds the term list
+`extra:F5x8` that, with the F5^8 part of W(C,T), makes the 7 coefficients (`../iib/README.md`).
 
 ## Zero classes (29)
 
@@ -127,6 +134,10 @@ directions, which have coefficient 0 and are not listed (`../iib/README.md`).
   PF5^6, P^3F5^4, hP^3F5^3, hP^2F5^4 (7); P^4F5^4, P^2F5^6 (8). The unique solution of the T-duality equations is zero:
   the target vanishes on rows that see every on-shell direction (5-7 fields, at 4 primes), or a full-rank solve gives
   all coefficients 0 (hPPF5^4 at 7 fields, and both eight-field classes). No symmetry reason is known for these.
+
+The basis terms of the zero classes with count > 0, each with coefficient 0, are in the sector files of P^2F5^6 and in
+`../iib/zero_terms/` for the other six at 7 and 8 fields (F5^7, PF5^6, P^3F5^4, hP^3F5^3, hP^2F5^4, P^4F5^4); at 4-6
+fields the action is not written on a basis.
 
 ## Checks
 
