@@ -2,10 +2,10 @@ ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 97b68f3381ce4495adaa6b197b153892  CITATION.cff
 a2d5252f5bef806a5b0910a44e19283c  LICENSE
 90cab0316b63782ff1fd66304ad72215  LICENSE-DATA.md
-51b19f3ae834bfe51a9759f39f7f6103  README.md
+b00ba5c9a5485d3e768b473b2a18a673  README.md
 422f40162f58457f6c01df33f6eba86d  action/basis/README.md
 bf728b11c59ed7a79190682e19b2bb45  action/basis/excluded_by_symmetry.tsv
-b86fb8ee3e8026af1232542b719cc97e  action/basis/minimal_basis_table.tsv
+159acc5582b2d38b52c0b87408e4fb8e  action/basis/minimal_basis_table.tsv
 47ef3315c934142a5cf5048d40c99580  action/basis/tools/excl_classes.tsv
 885427fb36622203d082385d40c6aa8c  action/basis/tools/hcount_all.tsv
 d0028d1f4671e7c1e94cd2f06fc4347e  action/basis/tools/hcount_excluded.tsv
@@ -1921,7 +1921,8 @@ fecb572df7ab604ede8e836fe25199c1  checking-kit/data/GGGGbGbGbF5F5.npz
 028e4138ae8ef58e6f7943132f7f34fe  checking-kit/data/GGGbGbF5F5F5F5.coefficients.txt.gz
 acfdeff5178377fd5e448a528dd36515  checking-kit/data/GGGbGbF5F5F5F5.npz
 ac72351ca4c96537d97b256815e476c7  checking-kit/make_kit.py
-2302144e9a40f455642172ef917b1fdc  checks/README.md
+cc3d723b62a8f410adc43c2454939021  checks/README.md
+1c0642f3c943612367dc60263b431f4b  checks/parity_odd_exact.tsv
 eac873c0ef3a8f0476cd19e1ef099b45  conventions/CONVENTIONS.md
 e4e5782e52215a5f169e80df52f1ba64  conventions/checks/item1_lorentzian_eps.out
 269ae6bf45aef18a29ce1a8dfda47a45  conventions/checks/item1_lorentzian_eps.py
