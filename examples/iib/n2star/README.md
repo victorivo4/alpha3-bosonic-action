@@ -8,6 +8,9 @@ N=2* solution, its contributions per number of fields, and the bulk value of X6.
 
 `verify.py` also checks the term counts against `action/iib/sectors/` when those files are present.
 
+The localization value X6 = -2160 (appendix "Localization computation") has its data, scripts and checks in
+`localization/` (`cd localization && python3 -B verify.py`).
+
 ## Where each number of the paper is
 
 | paper | value | file, key or line | check |
