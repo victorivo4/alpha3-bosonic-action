@@ -25,7 +25,7 @@ conventions, not fitted:
 
 so s_4 = -8/3, s_5 = -32/3, s_6 = -128/3, s_7 = -512/3, s_8 = -2048/3. KN3 and NH2 relate the three-point vertex and
 the propagator of the two conventions and A4 the four-point amplitude; they are fixed at three and four points
-(the amplitude code, `R4full/fermion_5pt/projconv.py`) and the same constants are used at every n. Each line gives
+(`amplitudes/README.md`) and the same constants are used at every n. Each line gives
 ratio = string / (s_n x action) and deviation = |ratio - 1|.
 
 The IIA amplitude has two orientations (the left- or the right-moving side carries the opposite chirality), exchanged
@@ -95,3 +95,11 @@ tables are identical; the tables of this repository also list the basis terms wh
   ed866726c698921020c90dea5983b4dc) and the C10 tables of that kit: `provenance/run45.sh 4 1,2` (all 70 state
   combinations, seeds 1 and 2; 9-65 s each) and `provenance/run45.sh 5 1` (seed 1, cheapest first; the 5-point
   combinations with RR legs take 3-10 min and 2-3 GB each, and those not reached are listed in `not_verified.tsv`).
+* The string side of this code is published in `amplitudes/`, which recomputes the string values from (states, seed)
+  alone. In the order of operations of the original computation (its mode `full`) it reproduces the stored 4- and
+  5-point values to 1e-15 or better (bit for bit for 156 of the 166 lines); its default evaluation agrees with every
+  stored value checked within the rounding error of the stored value (`amplitudes/README.md`, Validation). At 7 and 8
+  points the stored values used an equivalent form of the zeta(3) disk matrix (Berends-Giele currents of
+  bi-adjoint scalars with alpha'^3 contact vertices, matched to the recursion at four to six points), which agrees
+  with the tables of `amplitudes/data/` to 5e-14 at 7 points and 4e-13 at 8 points (four random complex kinematic
+  points each).
