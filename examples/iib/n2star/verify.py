@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute every number of the N=2* section quoted from the bulk computation, from the stored results.
+"""Check the numerical evaluation of the N=2* bulk integral against the exact value 55296 pi, from the stored results.
 
     python3 -B verify.py
 
@@ -30,7 +30,7 @@ A, B = (mp.mpf(k6[r]['total'][0]) for r in ('runA', 'runB'))
 print('run A (u1 = %s): Ktilde_6 = %s' % (k6['runA']['plan_params']['u1'], mp.nstr(A, 16)))
 print('run B (u1 = %s): Ktilde_6 = %s' % (k6['runB']['plan_params']['u1'], mp.nstr(B, 16)))
 unc = abs(A - B)
-check('Ktilde_6 = 173,717.529 +- 0.107 (paper eq. N2star-K6-result)',
+check('numerical Ktilde_6 = 173,717.529 +- 0.107 (runs A and B)',
       mp.nstr(A, 9) == '173717.529' and mp.nstr(B, 9) == '173717.422' and mp.nstr(unc, 3) == '0.107'
       and A == mp.mpf(k6['value']) and abs(unc - mp.mpf(k6['uncertainty'])) < mp.mpf('1e-25'))
 cands = [mp.mpf(v) for v in k6['uncertainty_candidates'].values()]
@@ -38,10 +38,14 @@ check('the uncertainty |A - B| is the largest of the three candidates', abs(unc 
 
 X6, dX6 = -5 * A / (128 * mp.pi), 5 * unc / (128 * mp.pi)
 print('X6 = -5 Ktilde_6/(128 pi) = %s +- %s, relative %s' % (mp.nstr(X6, 12), mp.nstr(dX6, 3), mp.nstr(dX6 / abs(X6), 2)))
-check('X6 = -2160.0003 +- 0.0013, relative uncertainty 6e-7 (paper eq. N2star-X6-bulk)',
+check('numerical X6 = -2160.0003 +- 0.0013, relative uncertainty 6e-7',
       mp.nstr(X6, 8) == '-2160.0003' and mp.nstr(dX6, 2) == '0.0013' and mp.nstr(dX6 / abs(X6), 1) == '6.0e-7')
 check('consistent with the localization value -2160 (difference %s, below the uncertainty)' % mp.nstr(X6 + 2160, 2),
       abs(X6 + 2160) < dX6)
+
+K6 = 55296 * mp.pi
+print('exact Ktilde_6 = 55296 pi = %s (paper eq. N2star-K6-result; exact/check_j6.py)' % mp.nstr(K6, 16))
+check('the numerical value agrees with 55296 pi (difference %s, below the uncertainty)' % mp.nstr(A - K6, 3), abs(A - K6) < unc)
 
 per = defaultdict(lambda: mp.mpf(0))
 for g, v in k6['groups_runA'].items():
@@ -50,7 +54,7 @@ tot = sum(per.values())
 paper = {4: '-1.899e+7', 5: '1.315e+9', 6: '-3.918e+14', 7: '1.0507e+16', 8: '-1.0115e+16'}
 for n in sorted(per):
     print('  %d fields: %s' % (n, mp.nstr(per[n], 14)))
-check('contributions per number of fields as in Table N2star-fields',
+check('contributions per number of fields: about 1e16 with 7 and 8 fields, opposite signs (paper section N2star)',
       all(mp.nstr(per[n], 5 if n in (7, 8) else 4) == paper[n] for n in paper))
 check('the contributions add up to the run-A total (to 1e-20 of the largest)',
       abs(tot - A) < mp.mpf('1e-20') * max(abs(x) for x in per.values()))
@@ -63,7 +67,7 @@ for f, n, t, t6 in rows:
     terms6[int(n)] += int(t6)
 print('terms per number of fields:', dict(sorted(terms.items())), 'total', sum(terms.values()))
 print('of which can contribute at order m^6:', dict(sorted(terms6.items())), 'total', sum(terms6.values()))
-check('796, 9,784, 69,886, 124,341, 61,494 terms; 266,301 in all (Table N2star-fields)',
+check('796, 9,784, 69,886, 124,341, 61,494 terms; 266,301 in all (the monomials of the repository, paper section 1)',
       [terms[n] for n in range(4, 9)] == [796, 9784, 69886, 124341, 61494] and sum(terms.values()) == 266301)
 root = os.path.join(HERE, '..', '..', '..')
 if os.path.isdir(os.path.join(root, 'action', 'iib', 'sectors')):

@@ -1,38 +1,36 @@
 # N=2* super Yang-Mills on S^4: the order-m^6 coefficient
 
-Stored results and checks for the type IIB example of the paper (section "Leading alpha' correction to N=2* super
-Yang-Mills on S^4" and its appendix): the bulk integral Ktilde_6 of the alpha'^3 correction on the ten-dimensional
-N=2* solution, its contributions per number of fields, and the bulk value of X6.
+Data and checks for the type IIB example of the paper (section "Leading alpha' correction to N=2* super Yang-Mills
+on S^4" and its appendix).
 
-    python3 -B verify.py                                   # bulk numbers from the stored results: ALL PASS, 2 s
-
-`verify.py` also checks the term counts against `action/iib/sectors/` when those files are present.
-
-The localization value X6 = -2160 (appendix "Localization computation") has its data, scripts and checks in
-`localization/` (`cd localization && python3 -B verify.py`).
+    cd exact && python3 -B check_j6.py        # the exact radial integral, Ktilde_6 = 55296 pi: ALL PASS, 1 s
+    python3 -B verify.py                      # the numerical evaluation of the bulk integral: ALL PASS, 2 s
+    cd localization && python3 -B verify.py   # the localization value X6 = -2160: ALL PASS, 15 s
 
 ## Where each number of the paper is
 
-| paper | value | file, key or line | check |
+| paper | value | file | check |
 |---|---|---|---|
-| eq. (N2star-K6-result), u1 = 0.3 | 173,717.529 | `results/k6.json`: `runA.total` = 173717.52900200702 | `verify.py` |
-| same, u1 = 0.6 | 173,717.422 | `results/k6.json`: `runB.total` = 173717.42227081262 | `verify.py` |
-| eq. (N2star-K6-result), uncertainty | 0.107 = A - B | `results/k6.json`: `uncertainty`; it is the largest of `uncertainty_candidates` (the error estimate of run A, 0.030, and the quadrature sum of its error budget, 0.024) | `verify.py` |
-| eq. (N2star-X6-bulk) | X6 = -2160.0003 +- 0.0013, relative 6e-7 | X6 = -5 Ktilde_6/(128 pi), eq. (N2star-X6-K6) | `verify.py` |
-| Table (N2star-fields), contributions | -1.899e7, +1.315e9, -3.918e14, +1.0507e16, -1.0115e16; total +1.737e5 | `results/k6.json`: `groups_runA` (run A per group of terms, with the number of fields of each group) | `verify.py` sums the groups per number of fields and checks that they add up to the total |
-| Table (N2star-fields), monomials | 796, 9,784, 69,886, 124,341, 61,494; 266,301 | `results/term_counts.tsv`: the terms of each sector file of `action/iib/sectors/` | `verify.py` (and against the files) |
-| 2144 pointwise evaluations | 960 (run A) + 1184 (run B) | `results/k6.json`: `evaluations_computed` + `evaluations_reused` of each run | `verify.py` |
-| half a minute, one gigabyte per evaluation | median 34 s on one core, peak memory 1.0 GB | `results/evaluation_costs.tsv` (the 1876 evaluations computed in the two runs) | `verify.py` |
+| eqs. (N2star-P), (N2star-Qint): the polynomials P and Q | 37 coefficients p_ik, 33 coefficients q_ik | `exact/j6.m` (the ancillary file of the paper) | `exact/check_j6.py` |
+| eq. (N2star-Q) | (x^2-1) dQ/dx + 2(1+xr) dQ/dr - 2xQ = P | `exact/j6.m` | `exact/check_j6.py`, exactly |
+| boundary values | Q = dQ/dr = 0 and dQ/dx = -110592 at x = 1, rho = -1; Q(x, rho(x)) = O(x^-3) at large x | `exact/j6.m` | `exact/check_j6.py` |
+| eq. (N2star-K6-result) | Ktilde_6 = 55296 pi, so X6 = -2160 by eq. (N2star-X6-K6) | `exact/j6.m` | `exact/check_j6.py` |
+| section N2star: the monomials with 7 and 8 fields each contribute about 1e16, with opposite signs; the total is of order 1e5 | +1.0507e16 and -1.0115e16; the contributions with 4, 5, 6 fields are -1.899e7, +1.315e9, -3.918e14 | `results/k6.json`: `groups_runA` | `verify.py` |
+| section 1: 266,301 monomials in the IIB action | 796, 9,784, 69,886, 124,341, 61,494 with 4 to 8 fields | `results/term_counts.tsv` | `verify.py` (and against `action/iib/sectors/`) |
+| appendix "Localization computation" | X6 = -2160 from the matrix integral | `localization/` | `localization/verify.py` |
 
 Of the 266,301 terms, 94,862 can contribute at order m^6 on this background (795, 7,277, 33,992, 40,118 and 12,680 with
-4 to 8 fields; column `terms_m6` of `results/term_counts.tsv`); all 266,301 were evaluated.
+4 to 8 fields; column `terms_m6` of `results/term_counts.tsv`).
 
-## The bulk computation
+The exact value was also checked by an independent numerical evaluation of the bulk integral (below), which gives
+Ktilde_6 = 173,717.529 +- 0.107; 55296 pi = 173,717.507 lies within the uncertainty.
+
+## The numerical evaluation
 
 The density j_6(u) (the coefficient of (ma)^6 of the alpha'^3 action on the solution, integrated over the four-sphere
 and the internal space) was evaluated in complex double-double arithmetic (about 32 digits) by an evaluator compiled
 from the IIB action of this repository, with the expansion in m done exactly as a series. The internal angles were
-integrated with a 4 x 2 Gauss-Legendre rule. The radial integral was split at u1 as in eq. (N2star-split): on
+integrated with a 4 x 2 Gauss-Legendre rule. The radial integral was split at a radius u1: on
 [0, u1], the Laurent coefficients from Cauchy's formula on a circle of radius u1 (N nodes, odd modes only, by the
 parity of j_6), integrated term by term; on [u1, infinity), Gauss-Legendre quadrature in e^-u (20 nodes, with a
 16-node check rule). Two runs:
