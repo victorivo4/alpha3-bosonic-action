@@ -83,7 +83,8 @@ From the top of the repository (times on 2 cores; details and expected outputs i
 | eps10 eps10 R^4 coefficient from the five-graviton T-duality equations | `cd checks/lovelock_five_graviton && python3 -B verify.py` | PASS (rank 6, then 7, at 4 primes; 0 equations violated) | 1 s |
 | eps10 eps10 R^4 coefficient against the five-graviton string amplitude | `cd checks/five_graviton_string_amplitude && python3 -B run.py 1 1` | ratio_action 1 to 1e-15; ratio_t8t8_only 1.00056 | 90 s |
 | IIA action against the IIA string amplitudes, 4-8 points | `cd checks/iia_string_amplitudes && python3 -B verify.py` | PASS (stored comparisons; largest deviation 7.3e-5, at 8 points) | 1 s |
-| N=2* on S^4: Ktilde_6, X6 | `cd examples/iib/n2star && python3 -B verify.py` | ALL PASS (Ktilde_6 = 173717.529 +- 0.107, X6 = -2160.0003 +- 0.0013) | 2 s |
+| N=2* on S^4: Ktilde_6 = 55296 pi, X6 = -2160 | `cd examples/iib/n2star/exact && python3 -B check_j6.py` | ALL PASS (exact) | 1 s |
+| N=2* on S^4: numerical bulk integral | `cd examples/iib/n2star && python3 -B verify.py` | ALL PASS (Ktilde_6 = 173717.529 +- 0.107, agrees with 55296 pi) | 2 s |
 | N=2* on S^4: X6 from localization | `cd examples/iib/n2star/localization && python3 -B verify.py` | ALL PASS (X6 = -2160 to 5.3e-10 in all 70 fits) | 15 s |
 | N=2* on S^4: X8, X10 from localization | `cd examples/iib/n2star/localization/higher_orders && python3 -B verify.py` | ALL PASS (X8 = 100799.96, X10 = -7937990) | 1 s |
 | thermal BMN, b2 | `cd examples/iia/bmn_thermal && python3 -B verify.py` | ALL PASS (b2 = -0.00120997657642068) | 10 s |

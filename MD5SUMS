@@ -2,7 +2,7 @@ ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 ddda0d9ea16b71737de2c2055dea7d7d  CITATION.cff
 a2d5252f5bef806a5b0910a44e19283c  LICENSE
 90cab0316b63782ff1fd66304ad72215  LICENSE-DATA.md
-58565b445c67e3fd9264d7bee14a9f75  README.md
+2ce2a2708e08393d5763c9341b654a2a  README.md
 422f40162f58457f6c01df33f6eba86d  action/basis/README.md
 bf728b11c59ed7a79190682e19b2bb45  action/basis/excluded_by_symmetry.tsv
 159acc5582b2d38b52c0b87408e4fb8e  action/basis/minimal_basis_table.tsv
@@ -1972,7 +1972,7 @@ c21bdd5e550f6c98b1ea33ed58c30064  conventions/checks/item4_f3_bianchi.out
 6f3a92be7875f6499384309906f24fb6  conventions/checks/item4_f3_bianchi.py
 7e76fd92f8703c6aee62cb8461e0d32f  conventions/examples.md
 d57b86bd45f1176bc72280ca481e39b5  examples/EXPECTED.md
-83af7772e7727f714afc0709f3a99f1e  examples/README.md
+40d35d967c0a6de90b8311c7f7be395e  examples/README.md
 787ae1f5be762b17e04268f363a604eb  examples/iia/abjm_black_brane.py
 cc6dcde46fad1b1f50201e390f7939da  examples/iia/abjm_s3.py
 def09fc1c8148f068bf3cd2701ed330a  examples/iia/abjm_squashed/DERIVATION.txt
@@ -2221,7 +2221,9 @@ d41d8cd98f00b204e9800998ecf8427e  examples/iib/lm_pw/lmpw/__init__.py
 1d6aca133a3c68f07f9ef0642e5dd0d3  examples/iib/lm_pw/lmpw/pw.py
 213e13ff11dba3e985defee194ef2fe8  examples/iib/lm_pw/lmpw/sl2.py
 e360959ea323fc4681fff58b7ac40383  examples/iib/lm_pw/pw_one_point.py
-2dae50f1027840a7a2ef85948cea0bc2  examples/iib/n2star/README.md
+595f39aed47fd4796c871a72afcaadbf  examples/iib/n2star/README.md
+9e4fd170c9b39e60bf85d098eb973b9d  examples/iib/n2star/exact/check_j6.py
+df2447a99f355aede0337352d8b71b0d  examples/iib/n2star/exact/j6.m
 6ba5e1cb3b1953cb2667996573e3a6d3  examples/iib/n2star/localization/README.md
 ccb0055e87cacb1fa7650625db61edc7  examples/iib/n2star/localization/data/convergence_check.txt
 f9cf8686ebc89b3869a74b9095ead2fa  examples/iib/n2star/localization/data/f2k_diagnostics.txt
@@ -2249,7 +2251,7 @@ f3ecba86b0e30bf13d8d01a2ee1e26b1  examples/iib/n2star/localization/scripts/solve
 bffbd989c37a2b7a2004066b62daaef5  examples/iib/n2star/results/evaluation_costs.tsv
 7404835ce727e24c22ce88fe8b2feecb  examples/iib/n2star/results/k6.json
 3c571176a1ebb76d6b34d389f986894d  examples/iib/n2star/results/term_counts.tsv
-2fc42c2a859efc0bbd45effad0da3cbf  examples/iib/n2star/verify.py
+e3d8de35d13f624294b82abb84f74d0b  examples/iib/n2star/verify.py
 1723c915e1e2b2d80a0a2442e67676bd  examples/iib/run_free_energy.py
 0e5683365155277adc3d6bab355e8ef7  examples/iib/vacuum_check.py
 074f980d9761a0bb027816129a9defc3  source/j8/MANIFEST.json
