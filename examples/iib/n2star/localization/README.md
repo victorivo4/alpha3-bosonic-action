@@ -49,7 +49,7 @@ a rerun reproduced all 36 rows in every printed digit.
 
 ## Source
 
-The computation was done on 8 December 2026 and is stored in the repository alpha3-string-corrections, branch
+The computation was done on 8 December 2026 and is stored in the authors' private working repository (alpha3-string-corrections), branch
 `aidan/AIDAN_RES`, commit 1bf79c82e, folder `AIDAN_RES/ZETA3_APPS/N2STAR/weak_points/loc_blind`. This copy differs from
 it as follows: the first line of each script is `#!/usr/bin/env python3`; `fit_strong_coupling.py` prints the table
 path relative to this folder (and the first line of `data/fit_results.txt` accordingly); the comment on the cutoff in

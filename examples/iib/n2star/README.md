@@ -49,7 +49,7 @@ run A is 1.5e-21), so the integral needs no subtraction at the boundary.
 The contributions per group of terms (`groups_runA`) cancel to 11 orders of magnitude: the 7- and 8-field terms give
 +1.0507e16 and -1.0115e16.
 
-Source of the stored results: the bulk computation in the repository alpha3-string-corrections, branch
+Source of the stored results: the bulk computation in the authors' private working repository (alpha3-string-corrections), branch
 `aidan/AIDAN_RES`, commit 73ff79bff (8 Dec 2026), folder `AIDAN_RES/ZETA3_APPS/N2STAR/cseries`: the frozen result
 `run/RESULT_K6.frozen.json`, the two runs `run/work/prodA03` (7 Dec, 20:17-22:48) and `run/work/prodB06` (7 Dec 22:48
 to 8 Dec 00:49), the per-group diagnostics `run/work/prodA03/diagnostics_m4.json` and the term census
