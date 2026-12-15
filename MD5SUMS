@@ -2,7 +2,7 @@ ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 ddda0d9ea16b71737de2c2055dea7d7d  CITATION.cff
 a2d5252f5bef806a5b0910a44e19283c  LICENSE
 90cab0316b63782ff1fd66304ad72215  LICENSE-DATA.md
-58565b445c67e3fd9264d7bee14a9f75  README.md
+4a310aeff19a3e21a12b2ab11ad6baca  README.md
 422f40162f58457f6c01df33f6eba86d  action/basis/README.md
 bf728b11c59ed7a79190682e19b2bb45  action/basis/excluded_by_symmetry.tsv
 159acc5582b2d38b52c0b87408e4fb8e  action/basis/minimal_basis_table.tsv
@@ -1924,6 +1924,13 @@ e283cec423aa9b7d291d887149a46a5d  action/iib/zero_terms/8-fields/PPbPbPbGbGbGbGb
 a02ffe7fb9372f781d654b7bfa2d1790  action/iib/zero_terms/8-fields/PbPbPbPbF5F5F5F5.tsv.gz
 6cf9ad6de07788e5e27a58d26929c6a4  action/iib/zero_terms/8-fields/PbPbPbPbGGGbGb.tsv.gz
 64e444738d00fda0d71f73746f6c9db3  action/iib/zero_terms/index.tsv
+42dccd0eb932aa941f8ed4f5b5409984  action/pdf/IIA_action_off_shell.pdf
+624eed819589336a3977e815e499a4f4  action/pdf/IIA_action_on_shell.pdf
+4ee4fe52db12536d3381c87edd6d760e  action/pdf/IIB_action_4-5-6_fields.pdf
+92913cbc7dfdf351c203f20c0954a29c  action/pdf/IIB_action_7_fields.pdf
+cf5f56cbdcbe19ed718fc973b6e20a2b  action/pdf/IIB_action_8_fields_part1.pdf
+d98e07be94f4c586046d2b99386d4665  action/pdf/IIB_action_8_fields_part2.pdf
+0e32c8e1bce60ef592eb0e8f5ddec6f3  action/pdf/README.md
 56e0bc4176f2933c33f17c927e196d1f  checking-kit/README.md
 9c4f3df2d5c19410ed9207acbf2044e9  checking-kit/check_kit.py
 d13d373ad7a7c358109baedbddc06bef  checking-kit/data/GGGGbGbGbF5F5.coefficients.txt.gz
@@ -2384,6 +2391,9 @@ f64016e3d69ebe54b4d28b238e6efe52  tools/C7/J/run.py
 bd3bbb81fc72709d18f296570dbb1ced  tools/C7/J/tests_fixes.py
 add936e845da4a1aa1de1e32f819408d  tools/C7/J/timing.py
 94e448674311b568a7e30ebd3809404c  tools/README.md
+4e46ec3be59e830cb59d478ecb01230b  tools/action_pdf/README.md
+cb1ba133b1c1664c9553c1ca38da6b69  tools/action_pdf/make_pdf_iia.py
+b68815f06cd7e4a5ae46a910092f3b37  tools/action_pdf/make_pdf_iib.py
 45a1c29ff754c0c16dd5b0e9516fd555  tools/iibj/README.md
 d41d8cd98f00b204e9800998ecf8427e  tools/iibj/__init__.py
 a94d4b8ca75a8b35d4dea5956ae79e8b  tools/iibj/action.py
