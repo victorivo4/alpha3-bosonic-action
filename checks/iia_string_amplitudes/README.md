@@ -82,19 +82,20 @@ tables are identical; the tables of this repository also list the basis terms wh
 
 ## Sources
 
-* 6 to 8 points: the records in the repository R4-results-01, commit 7f58d0a8, folders `results/torch_iia6`,
-  `torch_iia6b`, `torch_iia6c`, `torch_iia6p`, `torch_iia6s2`, `torch_iia6s2p`, `ias_iia6p` (6 points) and
-  `torch_iia78`, `ias_iia78` (7 and 8 points), computed on the Torch and IAS clusters from 1 Dec 2026 with the code
-  of R4 `code/iia6*_2026-12-01` and `code/iia78*_2026-12-02`/`-03` (the comparison code is `kit78/code5`: `cmp6.py`,
-  `cmp7.py`, `num5.py`, `str5.py`-`str7.py`, `recon.py`). Not used, because they are not string comparisons: `ias_iia6null`, `ias_iia6null2`, `torch_iia6null3`
-  (which combinations of five-point-invisible terms six points see) and `torch_iia78diag`, `torch_iia78diag2`
-  (timing).
-* 4 and 5 points: not in these records; computed for this folder on 14 Dec 2026 with the same code (R4
-  `code/iia78pz3_2026-12-03/kit78`, commit 6ba6c44112; md5 of `cmp6.py` 22394dd553344fc64584746dd15c7e04,
-  `num5.py` 2ef2c77407a68c0db220b029f66d2d77, `str6.py` 441286a8bffc9cd5cfc299731c78ed1a, `recon.py`
-  ed866726c698921020c90dea5983b4dc) and the C10 tables of that kit: `provenance/run45.sh 4 1,2` (all 70 state
-  combinations, seeds 1 and 2; 9-65 s each) and `provenance/run45.sh 5 1` (seed 1, cheapest first; the 5-point
-  combinations with RR legs take 3-10 min and 2-3 GB each, and those not reached are listed in `not_verified.tsv`).
+* 6 to 8 points: stored records of runs computed on computing clusters from 1 Dec 2026, kept in the authors' private
+  working repositories (results repository at commit 7f58d0a8; code folders `code/iia6*_2026-12-01` and
+  `code/iia78*_2026-12-02`/`-03`, comparison scripts `cmp6.py`, `cmp7.py`, `num5.py`, `str5.py`-`str7.py`, `recon.py`).
+  The column `source` gives the run labels: `torch_iia6`, `torch_iia6b`, `torch_iia6c`, `torch_iia6p`, `torch_iia6s2`,
+  `torch_iia6s2p`, `ias_iia6p` (6 points) and `torch_iia78`, `ias_iia78` (7 and 8 points). Not used, because they are
+  not string comparisons: `ias_iia6null`, `ias_iia6null2`, `torch_iia6null3` (which combinations of five-point-invisible
+  terms six points see) and `torch_iia78diag`, `torch_iia78diag2` (timing).
+* 4 and 5 points: not in these records; computed for this folder on 14 Dec 2026 with the same code (folder
+  `code/iia78pz3_2026-12-03/kit78` of the authors' private working repository, commit 6ba6c44112; md5 of `cmp6.py`
+  22394dd553344fc64584746dd15c7e04, `num5.py` 2ef2c77407a68c0db220b029f66d2d77, `str6.py`
+  441286a8bffc9cd5cfc299731c78ed1a, `recon.py` ed866726c698921020c90dea5983b4dc) and the C10 tables of that code:
+  `provenance/run45.sh 4 1,2` (all 70 state combinations, seeds 1 and 2; 9-65 s each) and `provenance/run45.sh 5 1`
+  (seed 1, cheapest first; the 5-point combinations with RR legs take 3-10 min and 2-3 GB each, and those not reached
+  are listed in `not_verified.tsv`).
 * The string side of this code is published in `amplitudes/`, which recomputes the string values from (states, seed)
   alone. In the order of operations of the original computation (its mode `full`) it reproduces the stored 4- and
   5-point values to 1e-15 or better (bit for bit for 156 of the 166 lines); its default evaluation agrees with every
