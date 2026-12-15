@@ -86,7 +86,7 @@ def title_lines(total, ntab, nfiles):
         body = [
             f'All {total:,} nonzero coefficients of the off-shell form of the tree-level IIA α′³ action, with 1 to 8 fields: '
             f'{nfiles} sector tables, {ntab} of them with nonzero terms. Each table is a basis of the monomials of its sector '
-            'modulo the symmetries of the letters, the Bianchi identities and the identities of ten dimensions; '
+            'modulo the symmetries of the letters, the Bianchi identities of R, H and F_{2} (not dF_{4} = H∧F_{2}) and the identities of ten dimensions; '
             'the derivatives are not commuted. The coefficients are exact rational numbers.',
             f'Source: action/iia/c7/tables of {repo}, printed by tools/action_pdf/make_pdf_iia.py.',
         ]
@@ -103,7 +103,7 @@ def title_lines(total, ntab, nfiles):
             f'Source: action/iia/c10/tables of {repo}, printed by tools/action_pdf/make_pdf_iia.py.',
         ]
     notation = [
-        'Normalization (conventions/CONVENTIONS.md): ΔS = ζ(3) α′^{3} / (384 · 2κ_{10}^{2}) ∫ d^{10}x √|h| ρ^{−2} J_{8}, '
+        'Normalization (Lorentzian action; conventions/CONVENTIONS.md): ΔS = ζ(3) α′^{3} / (384 · 2κ_{10}^{2}) ∫ d^{10}x √|h| ρ^{−2} J_{8}, '
         'with h = e^{−2φ/3} g_{str}, ρ = e^{2φ/3}. The tables give J_{8} as a local density in terms of h'
         + (' (on shell and up to total derivatives)' if KIND == 'c10' else '') + ', '
         'written at a point where ρ = 1; a monomial with n(F_{2}) two-forms and n(H) three-forms carries the implicit factor '

@@ -390,16 +390,18 @@ SOURCE_LINES = [
     '      (action/iib/README.md, F5x8_WCT_macros_degree4.json), is not printed term by term.',
 ]
 STATUS_LINES = [
-    'Every coefficient is exact, in the field-redefinition scheme U. The action was determined by two independent methods, T-duality from',
+    'Every coefficient is exact, in the field-redefinition scheme of the paper (scheme U of CONVENTIONS.md). The action was determined by two independent methods, T-duality from',
     '      the IIA action and the IIB tree-level string amplitudes, 4 to 8 fields; they agree in every class (checks/README.md).',
 ]
 NOTATION_LINES = [
-    'Fields (conventions/CONVENTIONS.md \u00a73.1): P = (d\u03c6 + i e^\u03c6 d\u03c7)/2, G = e^(\u03c6/2)(F3 \u2212 \u03c7 H3) \u2212 i e^(\u2212\u03c6/2) H3, their conjugates P\u0304 and G\u0304 (drawn with an overbar),',
+    'Fields (as in the paper; conventions/CONVENTIONS.md \u00a73.1): P = i d\u03c4/(2\u03c4\u2082), G = (F3 \u2212 \u03c4 H)/\u221a\u03c4\u2082, \u03c4 = C0 + i e^(\u2212\u03c6), H = dB, F3 = dC2;',
+    '      P\u0304, G\u0304 their conjugates (drawn with an overbar);',
     '      F = F5, the self-dual five-form; R = Riemann tensor of the Einstein metric g_E = e^(\u2212\u03c6/2) g_str; C = Weyl tensor (only in the W(C,T) pieces).',
-    'Derivative indices: repeated covariant derivatives D = \u2207 \u2212 iqQ, outermost first, with Q = \u2212e^\u03c6 d\u03c7/2 and charges q(P) = 2, q(G) = 1. \u03b5 is the Levi-Civita tensor (action/iib/FORMAT.md).',
+    'Derivative indices: repeated covariant derivatives D = \u2207 \u2212 iqQ, outermost first, with Q = \u2212e^\u03c6 dC0/2, charges q(P) = 2, q(G) = 1.',
+    '      \u03b5 is the Levi-Civita tensor (action/iib/FORMAT.md).',
     'Indices are lower letters a-z, then A-Z; every repeated letter is contracted with the Einstein metric. Each entry is one term: its coefficient, then the monomial.',
     'The value of a term is its coefficient (re + i im, with i written explicitly) times the contraction. L is the sum of all terms plus the F5^8 part of W(C,T),',
-    '      and enters as S \u2283 (1/2\u03ba\u00b2) \u222b d^10x \u221a(\u2212g_E) (\u03b3/768) e^(\u22123\u03c6/2) L, \u03b3 = \u03b6(3)\u03b1\u2032\u00b3/8 (its Weyl^4 part is 768 W).',
+    '      and enters the Lorentzian action as S \u2283 (1/2\u03ba\u00b2) \u222b d^10x \u221a(\u2212g_E) (\u03b3/768) e^(\u22123\u03c6/2) L, \u03b3 = \u03b6(3)\u03b1\u2032\u00b3/8; its part with only g and F5 is 768 Re W(C,T).',
     'Tables with very long coefficients give one common denominator D at the table start; their entries are then integers N, and the coefficient is N/D.',
     'Order: by number of fields, then by sector (file name; h stands for R or C), even parity before odd (odd = one \u03b5), then by term list (source label, FORMAT.md).',
 ]
