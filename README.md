@@ -85,6 +85,7 @@ From the top of the repository (times on 2 cores; details and expected outputs i
 | IIA action against the IIA string amplitudes, 4-8 points | `cd checks/iia_string_amplitudes && python3 -B verify.py` | PASS (stored comparisons; largest deviation 7.3e-5, at 8 points) | 1 s |
 | N=2* on S^4: Ktilde_6, X6 | `cd examples/iib/n2star && python3 -B verify.py` | ALL PASS (Ktilde_6 = 173717.529 +- 0.107, X6 = -2160.0003 +- 0.0013) | 2 s |
 | N=2* on S^4: X6 from localization | `cd examples/iib/n2star/localization && python3 -B verify.py` | ALL PASS (X6 = -2160 to 5.3e-10 in all 70 fits) | 15 s |
+| N=2* on S^4: X8, X10 from localization | `cd examples/iib/n2star/localization/higher_orders && python3 -B verify.py` | ALL PASS (X8 = 100799.96, X10 = -7937990) | 1 s |
 | thermal BMN, b2 | `cd examples/iia/bmn_thermal && python3 -B verify.py` | ALL PASS (b2 = -0.00120997657642068) | 10 s |
 | ABJM on the squashed sphere: j2 = 294912 f^2, c1..c4, a1 = a2 = a3 = 0 | `cd examples/iia/abjm_squashed && python3 integrate.py && python3 integrate_ball.py` | the values in `RESULTS.txt` | 1 min |
 

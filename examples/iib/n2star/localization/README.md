@@ -30,7 +30,8 @@ w = lambda^(3/2) or w = 1.
 | the same fit at order m^4 gives 96 | largest deviation 6.9e-9, relative 7e-11 | `data/fit_log_check.txt` | `verify.py` |
 
 The fits of `data/fit_results.txt` also give -16 for f_2 and 100800 for f_8 (largest relative deviation 1.5e-9), the
-values of the closed form of the appendix. In `data/fit_log_check.txt`, the fit with J = 16 and the logarithm on
+values of the closed form of the appendix. The numerical X8 and X10 of the footnote of the appendix, from the tenth
+derivative, are in `higher_orders/` (`cd higher_orders && python3 -B verify.py`). In `data/fit_log_check.txt`, the fit with J = 16 and the logarithm on
 [22500, 10^6] has as many parameters as points.
 
 ## How to run
