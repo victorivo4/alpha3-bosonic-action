@@ -28,7 +28,8 @@ the ABJM and AdS5 black branes, the black D0 brane and the AdS5 vacua.
   were compared term by term as exact rationals and 170 through the uniqueness of the solution (rows computed in exact
   modular arithmetic at 4-6 fields, over Q at 7 fields), and 33 eight-field classes in exact modular arithmetic; 29 classes are zero in both. The coefficient of the Lovelock density (the four-Riemann part of
   eps10 eps10 R^4), which has no four-point amplitude, is fixed by the five-field equations, and agrees
-  (`checks/README.md`).
+  (`checks/lovelock_five_graviton/`); the five-graviton string amplitude confirms it directly
+  (`checks/five_graviton_string_amplitude/`).
 
 | folder | what |
 |---|---|
@@ -75,6 +76,8 @@ From the top of the repository (times on 2 cores; details and expected outputs i
 | Lunin-Maldacena, Pilch-Warner | stored: `examples/iib/lm_pw/README.md`; `cd examples/iib/lm_pw && python3 -B pw_one_point.py` | integrals vanish to 1e-9..1e-12 of their pieces; one node to 3.9e-8 | 2.5 min |
 | eight-field IIB coefficients from the T-duality equations | `cd checking-kit && python3 -B check_kit.py` | ALL PASS (1201 and 2798) | 6.5 min |
 | the two IIB determinations agree | `checks/README.md` | 396 classes, no difference found (status: first lines of `checks/README.md`) | (tables) |
+| eps10 eps10 R^4 coefficient from the five-graviton T-duality equations | `cd checks/lovelock_five_graviton && python3 -B verify.py` | PASS (rank 6, then 7, at 4 primes; 0 equations violated) | 1 s |
+| eps10 eps10 R^4 coefficient against the five-graviton string amplitude | `cd checks/five_graviton_string_amplitude && python3 -B run.py 1 1` | ratio_action 1 to 1e-15; ratio_t8t8_only 1.00056 | 90 s |
 
 ## What was verified for this version
 

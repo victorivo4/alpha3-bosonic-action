@@ -401,7 +401,7 @@ You do not need any of the rules below to use them; they say how the files were 
   all-`A` rows of `F5x8_WCT_macros_degree4.json`, divided by 48⁴. The T-duality solution of the
   F5⁸ sector on its 7-term basis already contains the four-T piece of W(C,T) (it equals the term list plus the
   four-T piece, exactly, in all 7 coefficients); it is therefore **not** added to the stored action, which would count that piece
-  twice.
+  twice. `U_hhhF5F5`, `U6_hhF5F5F5F5` and `extra:F5x8` together convert K(R⁴), written with the Riemann tensor, to K(C⁴) with the Weyl tensor; the stored metric + F5 action therefore equals 768 Re W(C,T).
 - "Absorbed in U": content carried by U; a scheme choice, not a computed or symmetry zero.
 
 ### 3.7 Discrete symmetries, zeros and excluded classes

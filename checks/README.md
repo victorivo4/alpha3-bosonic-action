@@ -18,7 +18,10 @@ equations: on 24 five-graviton rows (target 16 x the five-point IIA amplitude fr
 the four-field terms), computed exactly at 4 primes of 31 bits, the four- and five-field rows together have rank 7 =
 the count, the five-field rows add exactly the one missing direction (seen on 3 of the 24 rows), and the
 scattering-amplitude coefficients of hhhh satisfy all 24 rows exactly. So all 7 coefficients of hhhh, the Lovelock
-one included, are fixed by the T-duality equations and agree with the scattering-amplitude solution.
+one included, are fixed by the T-duality equations and agree with the scattering-amplitude solution. The rows, the
+coefficients and a script that recomputes these numbers are in `lovelock_five_graviton/`. The same coefficient is
+confirmed directly by the five-graviton string amplitude, which differs from the action without the eps10 eps10 term
+(`five_graviton_string_amplitude/`).
 
 Unit: a conjugate class (a sector together with its P <-> Pb, G <-> Gb swap); 396 classes = 703 sectors at 4-8 fields.
 The per-class record is the column "agreement of the two methods" of `../action/basis/minimal_basis_table.tsv`.
@@ -62,4 +65,4 @@ How each kind of equality is established:
 
 **F5^8:** the action in `../action/iib` writes the F5^8 sector as the term list `extra:F5x8` (2 terms) plus the F5^8
 part of the full W(C,T) (`../action/iib/README.md`). The T-duality solution of the sector, on its basis of 7 terms,
-equals this sum exactly, in all 7 coefficients.
+equals this sum exactly, in all 7 coefficients. `U_hhhF5F5`, `U6_hhF5F5F5F5` and `extra:F5x8` together convert K(R^4), written with the Riemann tensor, to K(C^4) with the Weyl tensor; the stored metric + F5 action therefore equals 768 Re W(C,T).
