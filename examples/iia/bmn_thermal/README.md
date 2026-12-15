@@ -43,7 +43,7 @@ Steps 1-4 need `tools/` (found from the scripts' location), sympy and mpmath; ru
 The paper writes the result as the integral I of the closed form above. `verify.py` checks that this integral equals
 the stored Q2/Q0 + 16c/63 (0.27230561924713542089) to 1e-20, the precision of Q2.
 
-Source: the repository alpha3-string-corrections, branch `victor-della/flux-round4`, commit cd8f7668c (28 Nov 2026),
+Source: the repository alpha3-string-corrections, branch `c7/background-eval-c10`, commit cd8f7668c (28 Nov 2026),
 folder `research/compact-continuation/explicit_action/iia/J8compact/C7/J`: `physics/bmn_*.py` and
 `results/physics/bmn/` (with `results/physics/bmn_radial.json`). The results are unchanged, except `results/b2.txt`,
 rerun here, whose second line has a shorter label. The scripts are unchanged except for the paths (they now use

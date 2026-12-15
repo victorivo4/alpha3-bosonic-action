@@ -1,0 +1,44 @@
+certified-mps  64 certified values
+certified-ball  30 certified values
+octic  6 certified values
+certified-baseline  -442368
+Quartic raw pointwise coefficients [-239606403617/6, 58702888229269/420, 4325376/5, -104792064/35, 16023552/35]
+Sextic raw pointwise coefficients [-106779577577353/11340, 1174575353350883/22680]
+Integrated quartic wxi, wxi² 0 0
+Integrated sextic wxi² 0
+Quartic current coefficients (v, V v, H v) [-239606403617/12, -4325376/35, 16023552/35]
+Sextic current coefficient (v) -106779577577353/22680
+a1 0
+a2 0
+Holdouts passed: s=3, separate quartic and sextic, and t=4 at one local point.
+Pointwise quadratic polynomial / f² 2654208*r_squared**2 + 4412560661631*r_squared/160 - 1470936129237/80
+Integrated ball projection 110592
+Effective coefficient multiplying f² 294912
+a0 -1
+Held-out radius r=1/3 passed.
+F is parallel for g4 / (x+y)^2, verified symbolically for arbitrary s.
+g4 norm of d(x+y): -s**2 + x**2 + y**2 - 1
+g4 Laplacian of x+y: 2*(-s**2 + 2*x**2 + 2*x*y + 2*y**2 - 1)/(x + y)
+v² (-s**2 + x**2 + y**2 - 1)/(x + y)**2
+trH (-s**2 + 3*x**2 + 4*x*y + 3*y**2 - 1)/(x + y)**2
+vHv (-s**4 + s**2*x**2 - s**2*x*y + s**2*y**2 - s**2 + x**3*y - x**2*y**2 + x**2 + x*y**3 - x*y + y**2 - 1)/(x + y)**4
+Jv H Jv (-s**2*x**2 - s**2*x*y - s**2*y**2 + s**2 + x**4 + x**3*y + x**2*y**2 - x**2 + x*y**3 - x*y + y**4 - y**2)/(x + y)**4
+v H Jv 0
+tr(H²) (3*s**4 - 4*s**2*x**2 - 2*s**2*x*y - 4*s**2*y**2 + 3*x**4 + 6*x**3*y + 12*x**2*y**2 - 4*x**2 + 6*x*y**3 - 2*x*y + 3*y**4 - 4*y**2 + 3)/(x + y)**4
+tr(HJHJ) -2*(s**4 - s**2*x**2 - s**2*x*y - s**2*y**2 - s**2 + x**4 + 3*x**3*y + 5*x**2*y**2 - x**2 + 3*x*y**3 - x*y + y**4 - y**2 + 1)/(x + y)**4
+2 1 3*(s - 1)**2/(8*s)
+4 1 (s - 1)**4/(160*s*(s + 1)**2)
+4 v2 (s - 1)**4/(560*s*(s + 1)**2)
+4 trH (s - 1)**4/(70*s*(s + 1)**2)
+4 v4 (s - 1)**4*(5*s**2 + 8*s + 5)/(6720*s*(s + 1)**4)
+4 v2_trH (s - 1)**4*(29*s**2 + 56*s + 29)/(6720*s*(s + 1)**4)
+4 vHv (s - 1)**4*(11*s**2 + 8*s + 11)/(13440*s*(s + 1)**4)
+4 JvHJv (s - 1)**4*(7*s**2 + 8*s + 7)/(4480*s*(s + 1)**4)
+4 trH_sq (s - 1)**4*(221*s**2 + 440*s + 221)/(6720*s*(s + 1)**4)
+4 trH2 (s - 1)**4*(23*s**2 + 32*s + 23)/(2240*s*(s + 1)**4)
+4 trHJHJ -(s - 1)**4*(8*s**2 + 11*s + 8)/(840*s*(s + 1)**4)
+6 1 (s - 1)**6/(1920*s*(s + 1)**4)
+6 v2 (s - 1)**6/(10560*s*(s + 1)**4)
+6 trH (s - 1)**6/(880*s*(s + 1)**4)
+8 1 3*(s - 1)**8/(46592*s*(s + 1)**6)
+Verified the four available bulk functions: w, w*xi, w*xi**2, w*xi**3.
