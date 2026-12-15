@@ -12,6 +12,9 @@ black branes, the black D0 brane, the AdS5 vacua, N=2* super Yang-Mills on S^4 (
   on a circle (the sum over nonzero windings), computed in a general background with all fluxes (the density J8,
   `source/j8/`), and written exactly in two complete forms: **C7** (off shell, a complete basis of 450,567 local terms, every coefficient listed, 422,771 of them nonzero) and **C10** (a complete minimal
   on-shell basis of 108,855 terms, every coefficient listed, 105,559 of them nonzero). Every C7 value equals the J8 density.
+  Both forms are written with the metric h = e^{-2 phi/3} g_str = e^{-phi/6} g_E, the ten-dimensional part of the
+  eleven-dimensional metric: curvatures, covariant derivatives and index contractions are those of h, not of the
+  Einstein-frame or string-frame metric (see `action/iia/README.md`).
 * **Type IIB, 4 to 8 fields, determined by two independent methods, which agree.** The fields are the Einstein-frame
   curvature h, the axio-dilaton gradient P, the complex three-form G, their conjugates Pb and Gb, and the self-dual
   five-form F5 (`conventions/CONVENTIONS.md` §3.1). A *sector* is a set of fields with their multiplicities (for example

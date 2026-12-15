@@ -2,7 +2,7 @@ ee0ddfac36a14ff01578b1a9fab32ed8  .gitignore
 ddda0d9ea16b71737de2c2055dea7d7d  CITATION.cff
 a2d5252f5bef806a5b0910a44e19283c  LICENSE
 90cab0316b63782ff1fd66304ad72215  LICENSE-DATA.md
-ff8f9f21a34a72f8490e415c4dcdbcc2  README.md
+2279570c84084693c95547eafa00aaca  README.md
 422f40162f58457f6c01df33f6eba86d  action/basis/README.md
 bf728b11c59ed7a79190682e19b2bb45  action/basis/excluded_by_symmetry.tsv
 159acc5582b2d38b52c0b87408e4fb8e  action/basis/minimal_basis_table.tsv
@@ -14,7 +14,7 @@ d0028d1f4671e7c1e94cd2f06fc4347e  action/basis/tools/hcount_excluded.tsv
 852742bed308cca855f28ce9b02b9b6c  action/basis/zero_sectors.tsv
 a50fe3c5c35485a0b087a8fe258eb0c0  action/iia/FORMAT.md
 a1d99e1110508b8ec9ed1a0c64995115  action/iia/LISTING.md
-e0d2a3e3c11e91bca319796255433862  action/iia/README.md
+161dd68c5bad6f7bd9d607251fcc5a9d  action/iia/README.md
 cb774209ce7f1a16447b5548e125a1df  action/iia/basis_count/README.md
 9dc2db3c3abe311ea8135c311aeddfcf  action/iia/basis_count/atlas.py
 ee61de2cd94839fc03af59bc830d3ecb  action/iia/basis_count/gram_rank.py
