@@ -1,6 +1,0 @@
-# sha256 of the source files before the comment and label edits described in ../README.md
-40a6aacaaa929ed3f1d70ece5685ed80faf8d3cd8913d63d4cdf84fbf70f5ecd  scripts/fit_higher.py
-2b91d12d995c667f42fb0e236bbe1d76715469f5e7b668f93156da0806005a48  scripts/numeric_omega.py
-6a0b19be138055d1c78a4ee4b05cc404e93911f5d4fcdc2ae42bbd794f69a198  scripts/numeric_xy.py
-e021fb8e55ba3dfa0955217f59dff34a642eba2a30a1f1dc57ed62e2d69cb46f  scripts/run_tbasis.py
-d8b6fde3a8a64bd409e530cfd0d2a93cd4d1c9c0cf825ae1b65c2554e28be6bd  scripts/tbasis.py

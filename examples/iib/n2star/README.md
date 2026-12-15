@@ -2,11 +2,9 @@
 
 Stored results and checks for the type IIB example of the paper (section "Leading alpha' correction to N=2* super
 Yang-Mills on S^4" and its appendix): the bulk integral Ktilde_6 of the alpha'^3 correction on the ten-dimensional
-N=2* solution, its contributions per number of fields, the bulk value of X6, and the localization fit that gives
-X6 = -2160.
+N=2* solution, its contributions per number of fields, and the bulk value of X6.
 
     python3 -B verify.py                                   # bulk numbers from the stored results: ALL PASS, 2 s
-    cd localization && python3 -B scripts/fit_higher.py    # localization fits, reproduces out/fit_higher.txt, 3 s
 
 `verify.py` also checks the term counts against `action/iib/sectors/` when those files are present.
 
@@ -22,8 +20,6 @@ X6 = -2160.
 | Table (N2star-fields), monomials | 796, 9,784, 69,886, 124,341, 61,494; 266,301 | `results/term_counts.tsv`: the terms of each sector file of `action/iib/sectors/` | `verify.py` (and against the files) |
 | 2144 pointwise evaluations | 960 (run A) + 1184 (run B) | `results/k6.json`: `evaluations_computed` + `evaluations_reused` of each run | `verify.py` |
 | half a minute, one gigabyte per evaluation | median 34 s on one core, peak memory 1.0 GB | `results/evaluation_costs.tsv` (the 1876 evaluations computed in the two runs) | `verify.py` |
-| eq. (N2star-X6-localization), X6 = -2160 | fits of a_3/zeta(3) for f_6 | `localization/out/fit_higher.txt`, blocks "(F) blind fits for f_6" and "(C) semi-constrained fits" | `scripts/fit_higher.py` |
-| m^4 check, 96 | fits of a_3/zeta(3) for f_4 | `localization/out/fit_higher.txt`, block "(F) blind fits for f_4" | `scripts/fit_higher.py` |
 
 Of the 266,301 terms, 94,862 can contribute at order m^6 on this background (795, 7,277, 33,992, 40,118 and 12,680 with
 4 to 8 fields; column `terms_m6` of `results/term_counts.tsv`); all 266,301 were evaluated.
@@ -58,27 +54,3 @@ Source of the stored results: the bulk computation in the repository alpha3-stri
 to 8 Dec 00:49), the per-group diagnostics `run/work/prodA03/diagnostics_m4.json` and the term census
 `engine/data/census.json`. The evaluator (`engine/`, md5s in `results/k6.json`, `evaluator_md5`), the driver and the
 assembly (`run/`) are there; they are not repeated here. `results/` holds the numbers taken from these files, unchanged.
-
-## The localization fit (appendix "Localization computation")
-
-`localization/scripts/tbasis.py` solves the planar saddle-point equation of the matrix integral exactly in lambda,
-order by order in M^2 = (ma)^2 (Chebyshev basis, float64), and gives f_2p = d^2p/dM^2p (N^-2 log Z) at M = 0,
-p = 1..4. `run_tbasis.py` computed it twice per lambda (base and refined settings) for 34 values of lambda from 300 to
-10^6 (`out/tbasis_results.txt`; the last four columns are the refined minus base differences, at most 2.2e-13 for
-f_6). `numeric_xy.py` and `numeric_omega.py` compute f_2 to 40 digits by two other methods (`out/xy_results.txt`,
-`out/omega_results.txt`); the float64 f_2 agrees with them to 2.5e-15 (block (A) of `out/fit_higher.txt`).
-
-`fit_higher.py` fits f_2p = sum_j a_j lambda^(-j/2) (optionally with log lambda and log lambda/lambda) by weighted
-least squares, with all powers free (blind fits), for several numbers of terms and lower limits of lambda (300, 1000,
-3000), and then with a_0, a_1 = a_2 = 0 imposed (semi-constrained fits). For f_6, the two blind fits without log terms that have chi2/dof < 10 give a_3/zeta(3) = -2160 to 1.8e-8 (10 terms,
-lambda >= 1000) and 1.2e-7 (8 terms, lambda >= 3000); the blind fit with free log terms that passes gives -2160 to
-2.0e-6. The semi-constrained fits give -2160 to 2.3e-9 (10 terms, lambda >= 1000, a_4 free) and to 1.3e-10 (a_4 = 0).
-For f_4, the blind fits without log terms give 96 to 3.4e-9 (best chi2/dof) and to 4.4e-8 (all four with
-chi2/dof < 10). The same fits give a_0 = -60 and 6, a_1 and a_2 consistent with zero, and for f_8 a_0 = 1680,
-a_3/zeta(3) = 100800.
-
-Scripts: Python 3 with mpmath (`fit_higher.py`, `numeric_*.py`); `tbasis.py` also needs numpy, scipy and sympy.
-Source: the same branch and commit, folder `AIDAN_RES/ZETA3_APPS/N2STAR`, localization subfolder (scripts and `out/`).
-The files here are those files with comments and printed labels that referred to notes not included here replaced
-(original sha256 in `localization/ORIGINAL_SHA256`); the data files are unchanged, and `out/fit_higher.txt`, rerun
-here, differs from the original output only in those two printed labels.

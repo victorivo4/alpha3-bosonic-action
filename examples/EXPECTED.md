@@ -95,12 +95,10 @@ estimate 1.0e+07; groups `eight` +9.4708902672e+14, `sevenfit` -8.4052154979e+14
 Stored results and their sources: `iib/n2star/README.md`.
 
     cd examples/iib/n2star && python3 -B verify.py                               # 2 s
-    cd examples/iib/n2star/localization && python3 -B scripts/fit_higher.py     # 3 s
 
 Expected: `verify.py` ends with ALL PASS: Ktilde_6 = 173717.529002007 (u1 = 0.3) and 173717.4222708126 (u1 = 0.6),
 X6 = -2160.00026894 +- 0.00133 (relative 6.1e-7), the contributions per number of fields of the paper's table, and
-the term counts 796, 9784, 69886, 124341, 61494 (checked against `action/iib/sectors/`). `fit_higher.py` prints
-`localization/out/fit_higher.txt`; for f_6 the best blind fit gives a_3/zeta(3) = -2159.9999610268 (rel. dev. -1.8e-8).
+the term counts 796, 9784, 69886, 124341, 61494 (checked against `action/iib/sectors/`).
 
 ### Thermal BMN: b2
 
