@@ -40,6 +40,7 @@ black branes, the black D0 brane, the AdS5 vacua, N=2* super Yang-Mills on S^4 (
 | folder | what |
 |---|---|
 | `conventions/` | `CONVENTIONS.md`: fields, normalisations, signs, epsilon, frames, and translations from other conventions. Read this first. |
+| `amplitudes/` | the generator of the tree-level type IIA and IIB closed-string amplitudes at order zeta(3), 4-8 points, all bosonic states (Appendix B of the paper): KLT double copy of SYM amplitudes with the zeta(3) disk matrix; the string side of `checks/iia_string_amplitudes/` |
 | `action/iia/` | the IIA action, exact rationals, one file per sector: **C10** and **C7** (`action/iia/FORMAT.md`) |
 | `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T), the Weyl^4 invariant with the five-form tensor T added to the Weyl tensor C (`action/iib/FORMAT.md`, `conventions/CONVENTIONS.md` §3.6); at 7-8 fields every basis coefficient is listed, zeros included (F5^8 aside: a term list plus the F5^8 part of W(C,T)), those equal to 0 that the sector files do not list being in `action/iib/zero_terms/` (407 coefficients) |
 | `action/pdf/` | both actions printed term by term, every nonzero coefficient, as PDFs to read (IIA in both forms; IIB in four files by number of fields) |
@@ -86,6 +87,7 @@ From the top of the repository (times on 2 cores; details and expected outputs i
 | eps10 eps10 R^4 coefficient from the five-graviton T-duality equations | `cd checks/lovelock_five_graviton && python3 -B verify.py` | PASS (rank 6, then 7, at 4 primes; 0 equations violated) | 1 s |
 | eps10 eps10 R^4 coefficient against the five-graviton string amplitude | `cd checks/five_graviton_string_amplitude && python3 -B run.py 1 1` | ratio_action 1 to 1e-15; ratio_t8t8_only 1.00056 | 90 s |
 | IIA action against the IIA string amplitudes, 4-8 points | `cd checks/iia_string_amplitudes && python3 -B verify.py` | PASS (stored comparisons; largest deviation 7.3e-5, at 8 points) | 1 s |
+| IIA string amplitudes recomputed from (states, seed) | `cd amplitudes && python3 -B verify.py` | PASS (stored values at 4-7 points; `amplitudes/README.md`) | 10 s |
 | N=2* on S^4: Ktilde_6 = 55296 pi, X6 = -2160 | `cd examples/iib/n2star/exact && python3 -B check_j6.py` | ALL PASS (exact) | 1 s |
 | N=2* on S^4: numerical bulk integral | `cd examples/iib/n2star && python3 -B verify.py` | ALL PASS (Ktilde_6 = 173717.529 +- 0.107, agrees with 55296 pi) | 2 s |
 | N=2* on S^4: X6 from localization | `cd examples/iib/n2star/localization && python3 -B verify.py` | ALL PASS (X6 = -2160 to 5.3e-10 in all 70 fits) | 15 s |
