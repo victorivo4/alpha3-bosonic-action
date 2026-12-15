@@ -9,7 +9,8 @@ Two complete forms of the same action, as exact rational tables, one file per se
 
 Each C7 table is a complete basis of its sector and parity: of the sector's catalog of monomials (`n_cols`, from
 `C7.B.basis`), the `basis_dimension` columns independent at a point on any background were kept (the others are
-combinations of them by algebraic identities), and J8 was solved exactly for all of their coefficients. A coefficient
+combinations of them by algebraic identities), and J8 was solved exactly for all of their coefficients. The number of independent monomials of every sector is also counted exactly by group theory, without
+evaluating any monomial, in `basis_count/` (382 of 382 tables, 450,567 monomials). A coefficient
 0 means J8 has no component along that monomial (27,796 of the 450,567).
 
 C10 is C7 reduced with the two-derivative field equations and by partial integration. Each C10 table is a complete
