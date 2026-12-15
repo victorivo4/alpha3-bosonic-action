@@ -40,10 +40,11 @@ black branes, the black D0 brane, the AdS5 vacua, N=2* super Yang-Mills on S^4 (
 | `conventions/` | `CONVENTIONS.md`: fields, normalisations, signs, epsilon, frames, and translations from other conventions. Read this first. |
 | `action/iia/` | the IIA action, exact rationals, one file per sector: **C10** and **C7** (`action/iia/FORMAT.md`) |
 | `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T), the Weyl^4 invariant with the five-form tensor T added to the Weyl tensor C (`action/iib/FORMAT.md`, `conventions/CONVENTIONS.md` §3.6); at 7-8 fields every basis coefficient is listed, zeros included (F5^8 aside: a term list plus the F5^8 part of W(C,T)), those equal to 0 that the sector files do not list being in `action/iib/zero_terms/` (407 coefficients) |
+| `action/pdf/` | both actions printed term by term, every nonzero coefficient, as PDFs to read (IIA in both forms; IIB in four files by number of fields) |
 | `action/basis/` | the minimal on-shell basis of the IIB action: the number of independent terms of every class (group-theory count) and the classes with no term, with reasons |
 | `checks/` | the agreement of the two IIB determinations, per number of fields and per class; the eps10 eps10 R^4 coefficient from five gravitons; the IIA action against the IIA string amplitudes at 4-8 points (`checks/iia_string_amplitudes/`) |
 | `source/j8/` | the J8 density (89,966 terms, 173 field-polynomial templates, format, manifest with sha256 sums) from which the IIA tables are written |
-| `tools/` | the evaluators: `C7/J` (IIA) and `iibj` (IIB), with their manuals and tests |
+| `tools/` | the evaluators: `C7/J` (IIA) and `iibj` (IIB), with their manuals and tests; `action_pdf/`, the scripts that print `action/pdf/` |
 | `examples/` | example scripts, with expected output and time (`examples/EXPECTED.md`); stored results and checks for N=2* on S^4 (`examples/iib/n2star/`) thermal BMN (`examples/iia/bmn_thermal/`) and ABJM on the squashed sphere (`examples/iia/abjm_squashed/`) |
 | `checking-kit/` | the stored rows of two eight-field IIB sectors (1201 and 2798 columns) and a script that re-solves the T-duality equations on them and recovers the coefficients |
 
