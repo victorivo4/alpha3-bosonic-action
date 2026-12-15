@@ -19,9 +19,10 @@ scripts below from the stored exact values:
 (Run the scripts from this folder.)
 
 The inputs use the C10 tables of this repository (action/iia/c10) and their
-evaluator, as archived in frozen_iiaabjm_sq0.tgz. Its MD5 is 10ec87271c84b26525c481d2508c26f0.
-The four parts are in the GitHub folder
-https://github.com/CCPP-strings-and-fields/R4/tree/main/code/iiaabjm_tq_2026-12-02
+evaluator, as archived in frozen_iiaabjm_sq0.tgz (MD5 10ec87271c84b26525c481d2508c26f0),
+which is kept in the authors' private working repository (folder
+code/iiaabjm_tq_2026-12-02). The replay scripts below start from the stored exact
+values and need nothing from that archive.
 
 Arithmetic replay
 

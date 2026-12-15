@@ -1,4 +1,4 @@
-# sha256 of the source files (alpha3-string-corrections @ cd8f7668c) before the path and docstring edits described in README.md
+# sha256 of the source files (authors' private working repository alpha3-string-corrections @ cd8f7668c) before the path and docstring edits described in README.md
 4486a68ed14b6f161f66e4ef4f604a1afbc99e7e1035f595c6dee427128b5345  scripts/bmn_b2_total.py
 bea51dce43fc78436b529f315c00ac12068b1fa12d1ab5182eb75df9c497dd9d  scripts/bmn_coefficients.py
 15bb4f8b5fbb593d8707cf18dc545874d40b51ace783a14810f3ff83e1f61a7c  scripts/bmn_jets.py

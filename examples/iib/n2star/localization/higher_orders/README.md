@@ -40,6 +40,6 @@ quotes the row `1 1000 33 10` (finer resolution, all 33 points, J = 10):
 
 ## Source
 
-Repository alpha3-string-corrections, branch `yifan/x8x10-fit`, commit 96e8dca, folder `research/x8x10-fit/`
+The authors' private working repository (alpha3-string-corrections), branch `yifan/x8x10-fit`, commit 96e8dca, folder `research/x8x10-fit/`
 (15 December 2026). The copy differs only in the first and third comment lines of `saddle.cpp` and the first comment
 line of `tbasis_results.txt`.
