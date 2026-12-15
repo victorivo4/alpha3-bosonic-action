@@ -42,9 +42,9 @@ check('nodes.txt: 33 values of lambda from 1000 to 100000, two resolutions, f2..
       len(nodes) == 66 and len(refined) == 33 and refined[0][0] == 1000 and refined[-1][0] == 100000)
 
 # The solver against the independent 34-digit table of ../data/f2k_table.txt at the shared values of lambda.
-aidan = {r[0]: r[1:5] for r in rows(os.path.join(HERE, '..', 'data', 'f2k_table.txt'))}
-worst = max(abs(r[5 + k] / aidan[r[0]][k] - 1) for r in refined if r[0] in aidan for k in range(4))
-shared = sorted(int(r[0]) for r in refined if r[0] in aidan)
+table = {r[0]: r[1:5] for r in rows(os.path.join(HERE, '..', 'data', 'f2k_table.txt'))}
+worst = max(abs(r[5 + k] / table[r[0]][k] - 1) for r in refined if r[0] in table for k in range(4))
+shared = sorted(int(r[0]) for r in refined if r[0] in table)
 print('f2..f8 against ../data/f2k_table.txt at lambda = %s: largest relative difference %.1e' % (shared, worst))
 check('the solver agrees with the independent table to double precision (below 1e-13)', len(shared) == 2 and worst < D('1e-13'))
 
