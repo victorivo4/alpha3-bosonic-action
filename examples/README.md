@@ -10,6 +10,9 @@ One script per result below; commands, expected outputs and times in `EXPECTED.m
 | `iib/` | AdS5 x S5 and AdS5 x T^{1,1} vacua | `vacuum_check.py S5`, `vacuum_check.py T11` |
 | `iib/` | AdS5 black brane x S5, x T^{1,1} | `run_free_energy.py S5 ...`, `run_free_energy.py T11 ...` |
 | `iib/lm_pw/` | Lunin-Maldacena, Pilch-Warner | stored results; `pw_one_point.py` |
+| `iib/n2star/` | N=2* on S^4, order m^6: Ktilde_6, X6 | stored results; `verify.py` |
+| `iia/bmn_thermal/` | thermal BMN, order mu^2: b2 | stored results; `verify.py`, `scripts/` |
+| `iia/abjm_squashed/` | ABJM on the squashed sphere: j2 = 294912 f^2, j4, j6, j8 | stored exact values; `integrate.py`, `integrate_ball.py`, `verify_records.py`, `mps_conformal.py` (README.txt) |
 
 The drivers find `tools/` from their own location (override: `C7J_ROOT`, `IIBJ_ROOT`). `abjm_black_brane.py` and
 `black_d0.py` run the radial loop and the integration.

@@ -89,3 +89,23 @@ Stored results and the PW one-point recompute: `iib/lm_pw/README.md`.
 Expected: `L = 1.963123200897e+12`, stored (independent code) 1.963123124551e+12, relative difference 3.9e-08, error
 estimate 1.0e+07; groups `eight` +9.4708902672e+14, `sevenfit` -8.4052154979e+14, `seven` -1.4067183079e+14,
 `low6` +3.6067419202e+13 (each equal to the stored value to 1e-10 or better).
+
+### N=2* on S^4: the coefficient of (ma)^6
+
+Stored results and their sources: `iib/n2star/README.md`.
+
+    cd examples/iib/n2star && python3 -B verify.py                               # 2 s
+
+Expected: `verify.py` ends with ALL PASS: Ktilde_6 = 173717.529002007 (u1 = 0.3) and 173717.4222708126 (u1 = 0.6),
+X6 = -2160.00026894 +- 0.00133 (relative 6.1e-7), the contributions per number of fields of the paper's table, and
+the term counts 796, 9784, 69886, 124341, 61494 (checked against `action/iib/sectors/`).
+
+### Thermal BMN: b2
+
+Stored results and their sources: `iia/bmn_thermal/README.md`.
+
+    cd examples/iia/bmn_thermal && python3 -B verify.py                         # 10 s
+
+Expected: ALL PASS; the closed-form integral I = 0.2723056192471354209 equals the stored bulk result to 1e-20;
+b0 = 3.43760586546291, b2 = -0.00120997657642068, -72 b2/5 = 0.01742. Rerunning `scripts/bmn_shapes.py` on
+`results/points.jsonl` (2.4 min) reproduces `results/shapes.json` exactly.

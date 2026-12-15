@@ -1,0 +1,175 @@
+{
+ "quantity": "Ktilde_6, the radial integral of j_6 (coefficient of (ma)^6 of the density), eq. (N2star-split) of the paper; real part, the imaginary part is roundoff",
+ "runA": {
+  "total": [
+   "173717.5290020070205988852279390048015304",
+   "-2.193934436430418903537453929358680443781e-33"
+  ],
+  "head": [
+   "149992105497425.1693626252787614939324536",
+   "-2.193934436430418903537453929358680443781e-33"
+  ],
+  "tail": [
+   "-149992105323707.6403606182581626087045146",
+   "0.0"
+  ],
+  "err_estimate": "0.02962428247755859668846053826776584809395",
+  "err_conservative": "1.256846162784484047992025342131258707577",
+  "budget_items": {
+   "rounding_forecast": "0.00000001253858617361575159617853000067642264901",
+   "angular_gate_iv": "0.00000000539327428747349797408878085898323543611",
+   "head_truncation": "0.02162951443266021612383096412769582169328",
+   "tail_rule": "0.01109814909021832278336598952937378569081",
+   "series_truncation": "0.0"
+  },
+  "budget_quadrature_sum": "0.02431059044576163066236126341204194975707",
+  "plan_params": {
+   "N": 48,
+   "dps": 50,
+   "n": 6,
+   "n_check": 16,
+   "n_tail": 20,
+   "panels": [
+    "0",
+    "1"
+   ],
+   "pmax": 16,
+   "r_extra": 0,
+   "reflect": true,
+   "s": "1",
+   "u1": "0.3"
+  },
+  "failed_attempts": 0,
+  "first_finished": "2026-12-07 20:17:32",
+  "last_finished": "2026-12-07 22:47:36",
+  "evaluations_computed": 840,
+  "evaluations_reused": 120
+ },
+ "runB": {
+  "total": [
+   "173717.4222708126153798216209239531772267",
+   "-1.73968039520570134705970506962038958076e-33"
+  ],
+  "head": [
+   "-17126363829598.80159723337809324501900364",
+   "-1.73968039520570134705970506962038958076e-33"
+  ],
+  "tail": [
+   "17126364003316.22386804599347306663992759",
+   "0.0"
+  ],
+  "err_estimate": "0.2081253934634641282026787840178252716392",
+  "err_conservative": "13.631302306511957760926546346166842285",
+  "budget_items": {
+   "rounding_forecast": "0.0000000177097262573917422050528852981533815447",
+   "angular_gate_iv": "0.000000007718171634769678283246284802525379968417",
+   "head_truncation": "0.0852147655659299096886658749313030512409",
+   "tail_rule": "0.000000001005718578785158603436533210693979568735",
+   "series_truncation": "0.0"
+  },
+  "budget_quadrature_sum": "0.08521476556593210541170090279245402346039",
+  "plan_params": {
+   "N": 64,
+   "dps": 50,
+   "n": 6,
+   "n_check": 16,
+   "n_tail": 20,
+   "panels": [
+    "0",
+    "1"
+   ],
+   "pmax": 16,
+   "r_extra": 0,
+   "reflect": true,
+   "s": "1",
+   "u1": "0.6"
+  },
+  "failed_attempts": 0,
+  "first_finished": "2026-12-07 22:48:12",
+  "last_finished": "2026-12-08 00:49:28",
+  "evaluations_computed": 1036,
+  "evaluations_reused": 148
+ },
+ "value": "173717.5290020070205988852279390048015304",
+ "uncertainty": "0.1067311944052190636070150516243037",
+ "rule": "value = total of run A (u1 = 0.3, the smaller error estimate); uncertainty = max(|A - B|, error estimate of A, quadrature sum of the error-budget items of A) = |A - B|. Fixed before the totals were computed.",
+ "uncertainty_candidates": {
+  "two_radius_difference": "0.1067311944052190636070150516243037",
+  "err_estimate_chosen": "0.02962428247755859668846053826776584809395",
+  "budget_quadrature_sum_chosen": "0.02431059044576163066236126341204194975707"
+ },
+ "evaluator_md5": {
+  "evalpoint_md5": "e81cc0f7347b431d548c38d57d306052",
+  "libbefp_md5": "e5dda7f54e6f6958277c8fee15dd37b5"
+ },
+ "groups_runA": {
+  "eight": {
+   "fields": 8,
+   "total": [
+    "-10115180640353130.18868130716319942580801",
+    "1.328008865369725200690140259244145943287e-33"
+   ]
+  },
+  "extra": {
+   "fields": 8,
+   "total": [
+    "-1584538.581792087329732567532938785629879",
+    "-2.109234448501714655154397768767981760803e-41"
+   ]
+  },
+  "low4": {
+   "fields": 4,
+   "total": [
+    "-18986961.92009409213310821820797775038759",
+    "2.221583552878956863815707788108250786628e-42"
+   ]
+  },
+  "low5": {
+   "fields": 5,
+   "total": [
+    "1315488862.355915656053502598544824674355",
+    "-1.403921695050033128480498805069834854278e-39"
+   ]
+  },
+  "low6": {
+   "fields": 6,
+   "total": [
+    "-391797219220535.7476964956774215307727056",
+    "8.08887050159586591420986829676057807049e-35"
+   ]
+  },
+  "low7": {
+   "fields": 7,
+   "total": [
+    "3.238015836517985764266765248713478005217e-21",
+    "-1.005940913297400909965002264978990542044e-71"
+   ]
+  },
+  "macro8": {
+   "fields": 8,
+   "total": [
+    "4.970270808897583568246286727482251327052e-122",
+    "-1.076120141225108360183239013516444873654e-172"
+   ]
+  },
+  "seven": {
+   "fields": 7,
+   "total": [
+    "-1184508955057454.224646871195667951976742",
+    "-1.49499371537578525263463912803925205305e-34"
+   ]
+  },
+  "sevenfit": {
+   "fields": 7,
+   "total": [
+    "11691485519887475.83599720446622647507837",
+    "-2.369044294873205352059872867656225049249e-33"
+   ]
+  }
+ },
+ "groups_note": "contributions of run A by group of terms of the action, with the number of fields of each group: low4, low5, low6 (all 4-, 5-, 6-field terms), seven and sevenfit (7 fields), eight and extra (8 fields; extra = the two F5^8 terms), low7 and macro8 (small groups of 7 and 8 fields whose contributions are zero to the working precision). The groups sum to the run-A total.",
+ "linear_form_total_runA": [
+  "173717.5290020070205988852279403891251706",
+  "-9.103498450508123376713083238863959427299e-34"
+ ]
+}

@@ -2,8 +2,9 @@
 
 Companion material for the paper on the complete tree-level bosonic alpha'^3 action of type II string theory:
 both actions as exact machine-readable tables, the evaluators that compute them on any background, the comparison of
-the two independent determinations of the IIB action, and scripts that reproduce the paper's results for ABJM on S^3,
-the ABJM and AdS5 black branes, the black D0 brane and the AdS5 vacua.
+the two independent determinations of the IIB action, the comparison of the IIA action with the IIA string amplitudes
+at 4 to 8 points, and scripts and stored results that reproduce the paper's results for ABJM on S^3, the ABJM and AdS5
+black branes, the black D0 brane, the AdS5 vacua, N=2* super Yang-Mills on S^4 (order m^6) and thermal BMN (order mu^2).
 
 ## The results
 
@@ -37,10 +38,10 @@ the ABJM and AdS5 black branes, the black D0 brane and the AdS5 vacua.
 | `action/iia/` | the IIA action, exact rationals, one file per sector: **C10** and **C7** (`action/iia/FORMAT.md`) |
 | `action/iib/` | the IIB action, 4-8 fields, scheme U: 656 sector files, 266,301 terms, exact rationals, plus the F5^8 part of W(C,T), the Weyl^4 invariant with the five-form tensor T added to the Weyl tensor C (`action/iib/FORMAT.md`, `conventions/CONVENTIONS.md` §3.6); at 7-8 fields every basis coefficient is listed, zeros included (F5^8 aside: a term list plus the F5^8 part of W(C,T)), those equal to 0 that the sector files do not list being in `action/iib/zero_terms/` (407 coefficients) |
 | `action/basis/` | the minimal on-shell basis of the IIB action: the number of independent terms of every class (group-theory count) and the classes with no term, with reasons |
-| `checks/` | the agreement of the two IIB determinations, per number of fields and per class |
+| `checks/` | the agreement of the two IIB determinations, per number of fields and per class; the eps10 eps10 R^4 coefficient from five gravitons; the IIA action against the IIA string amplitudes at 4-8 points (`checks/iia_string_amplitudes/`) |
 | `source/j8/` | the J8 density (89,966 terms, 173 field-polynomial templates, format, manifest with sha256 sums) from which the IIA tables are written |
 | `tools/` | the evaluators: `C7/J` (IIA) and `iibj` (IIB), with their manuals and tests |
-| `examples/` | example scripts, with expected output and time (`examples/EXPECTED.md`) |
+| `examples/` | example scripts, with expected output and time (`examples/EXPECTED.md`); stored results and checks for N=2* on S^4 (`examples/iib/n2star/`) thermal BMN (`examples/iia/bmn_thermal/`) and ABJM on the squashed sphere (`examples/iia/abjm_squashed/`) |
 | `checking-kit/` | the stored rows of two eight-field IIB sectors (1201 and 2798 columns) and a script that re-solves the T-duality equations on them and recovers the coefficients |
 
 Normalisations in one line each (full statement and signs: `conventions/CONVENTIONS.md`):
@@ -78,6 +79,10 @@ From the top of the repository (times on 2 cores; details and expected outputs i
 | the two IIB determinations agree | `checks/README.md` | 396 classes, no difference found (status: first lines of `checks/README.md`) | (tables) |
 | eps10 eps10 R^4 coefficient from the five-graviton T-duality equations | `cd checks/lovelock_five_graviton && python3 -B verify.py` | PASS (rank 6, then 7, at 4 primes; 0 equations violated) | 1 s |
 | eps10 eps10 R^4 coefficient against the five-graviton string amplitude | `cd checks/five_graviton_string_amplitude && python3 -B run.py 1 1` | ratio_action 1 to 1e-15; ratio_t8t8_only 1.00056 | 90 s |
+| IIA action against the IIA string amplitudes, 4-8 points | `cd checks/iia_string_amplitudes && python3 -B verify.py` | PASS (stored comparisons; largest deviation 7.3e-5, at 8 points) | 1 s |
+| N=2* on S^4: Ktilde_6, X6 | `cd examples/iib/n2star && python3 -B verify.py` | ALL PASS (Ktilde_6 = 173717.529 +- 0.107, X6 = -2160.0003 +- 0.0013) | 2 s |
+| thermal BMN, b2 | `cd examples/iia/bmn_thermal && python3 -B verify.py` | ALL PASS (b2 = -0.00120997657642068) | 10 s |
+| ABJM on the squashed sphere: j2 = 294912 f^2, c1..c4, a1 = a2 = a3 = 0 | `cd examples/iia/abjm_squashed && python3 integrate.py && python3 integrate_ball.py` | the values in `RESULTS.txt` | 1 min |
 
 ## What was verified for this version
 

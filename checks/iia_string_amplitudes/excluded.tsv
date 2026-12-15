@@ -1,0 +1,12 @@
+n	states	seed	source	reason
+6	C1,C1,C1,C1,C1,C3	1	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	C1,C1,C1,C1,C1,C3	2	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	dilaton,dilaton,C1,C1,C1,C3	1	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	dilaton,dilaton,C1,C1,C1,C3	2	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	graviton,B,C1,C1,C1,C1	1	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	graviton,B,C1,C1,C1,C1	2	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	graviton,dilaton,C1,C1,C1,C3	1	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	graviton,dilaton,C1,C1,C1,C3	2	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	graviton,graviton,C1,C1,C1,C3	1	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	graviton,graviton,C1,C1,C1,C3	2	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
+6	graviton,graviton,graviton,graviton,C1,C3	2	torch_iia6b	computed before the fix of 1 Dec 2026 (states with C3, or with C1 and B, whose F4 is nonzero)
