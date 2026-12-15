@@ -44,6 +44,9 @@ Counts per number of fields (a table whose coefficients are all 0, or that has n
 with h = exp(-2 phi/3) g_str, rho = exp(2 phi/3), F4 = dC3 + B ^ F2, epsilon_{0...9} = +1 in the order of the
 coordinates (see `conventions/CONVENTIONS.md`). Letters: R (Riemann tensor of h), H, F2, F4, and P
 (the dilaton: P with k derivatives is the k-th covariant derivative of phi).
+In both C7 and C10, curvatures, covariant derivatives and all index contractions are those of h. This is neither
+the Einstein frame (g_E = e^{-phi/2} g_str, used for the IIB action) nor the string frame; written in either of
+those, the action has additional terms with derivatives of phi.
 
 Why the powers of rho: J8 is computed in eleven-dimensional variables, ds_11^2 = h + rho^2 (dz + C1)^2, where
 rho = e^{2 phi/3} is the radius of the M-theory circle (so rho = (e^{phi})^{2/3}, the string coupling to the power 2/3, for constant dilaton). In components
