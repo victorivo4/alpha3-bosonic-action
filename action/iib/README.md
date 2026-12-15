@@ -100,7 +100,7 @@ its term lists; they have no bearing on the coefficients. The sector G^2 Gb^2 F5
 
 **F5^8, counted once.** The F5^8 sector is the term list `extra:F5x8` (2 terms) plus the F5^8 part of the full
 W(C,T) (`macro8:W(C,T)`). This sum equals the T-duality solution of the sector on its basis of 7 terms, exactly, in all
-7 coefficients. P^4 F5^4 has all coefficients zero and is not loaded (its 4 basis terms, with coefficient 0, are in
+7 coefficients. `U_hhhF5F5`, `U6_hhF5F5F5F5` and `extra:F5x8` together convert K(R^4), written with the Riemann tensor, to K(C^4) with the Weyl tensor; the stored metric + F5 action therefore equals 768 Re W(C,T). P^4 F5^4 has all coefficients zero and is not loaded (its 4 basis terms, with coefficient 0, are in
 `zero_terms/`).
 
 **The F5^8 part of W(C,T).** From the frame components of F5, iibj builds the rank-6 tensor
