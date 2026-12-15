@@ -23,6 +23,12 @@ coefficients and a script that recomputes these numbers are in `lovelock_five_gr
 confirmed directly by the five-graviton string amplitude, which differs from the action without the eps10 eps10 term
 (`five_graviton_string_amplitude/`).
 
+**The IIA action against the IIA string amplitudes.** The n-point amplitudes of the IIA action (C10), computed
+exactly, equal the zeta(3) part of the IIA tree-level closed-string amplitudes at 4 to 8 points, for every combination
+of external states (graviton, dilaton, B, C1, C3) that was computed, with no fitted coefficient: string / action is the
+fixed normalisation constant s_n = 16 x (-1/6) x 4^(n-4) at every point. The comparisons, the runs they come from, those
+left out and why, and a script that recomputes the table are in `iia_string_amplitudes/`.
+
 Unit: a conjugate class (a sector together with its P <-> Pb, G <-> Gb swap); 396 classes = 703 sectors at 4-8 fields.
 The per-class record is the column "agreement of the two methods" of `../action/basis/minimal_basis_table.tsv`.
 
