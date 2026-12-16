@@ -30,3 +30,8 @@ preferred-citation:
     - family-names: "Wang"
       given-names: "Yifan"
   year: 2026
+  doi: "10.48550/arXiv.2612.25096"
+  url: "https://arxiv.org/abs/2612.25096"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.25096"
