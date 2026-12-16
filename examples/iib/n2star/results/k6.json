@@ -1,5 +1,5 @@
 {
- "quantity": "Ktilde_6, the radial integral of j_6 (coefficient of (ma)^6 of the density), eq. (N2star-split) of the paper; real part, the imaginary part is roundoff",
+ "quantity": "Ktilde_6, the radial integral of j_6 (coefficient of (ma)^6 of the density), eq. (N2star-density) of the paper; real part, the imaginary part is roundoff",
  "runA": {
   "total": [
    "173717.5290020070205988852279390048015304",
