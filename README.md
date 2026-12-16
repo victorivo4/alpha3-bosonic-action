@@ -1,7 +1,7 @@
 # alpha3-bosonic-action
 
 Companion material for the paper *Completing the Leading Stringy Corrections to Type II Supergravity*, by Aidan
-Herderschee, Victor Ivo, Henry W. Lin and Yifan Wang (2026), on the complete tree-level bosonic alpha'^3 action of type
+Herderschee, Victor Ivo, Henry W. Lin and Yifan Wang, [arXiv:2612.25096](https://arxiv.org/abs/2612.25096), on the complete tree-level bosonic alpha'^3 action of type
 II string theory:
 both actions as exact machine-readable tables, the evaluators that compute them on any background, the comparison of
 the two independent determinations of the IIB action, the comparison of the IIA action with the IIA string amplitudes
@@ -116,4 +116,4 @@ From the top of the repository (times on 2 cores; details and expected outputs i
 
 ## License and citation
 
-Code: MIT (`LICENSE`). Data and notes: CC BY 4.0 (`LICENSE-DATA.md`). Cite as in `CITATION.cff`.
+Code: MIT (`LICENSE`). Data and notes: CC BY 4.0 (`LICENSE-DATA.md`). Please cite the paper, [arXiv:2612.25096](https://arxiv.org/abs/2612.25096) (details in `CITATION.cff`).
