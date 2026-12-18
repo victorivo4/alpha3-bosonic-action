@@ -1,8 +1,8 @@
 """IIB letters (reference conventions) of a background given as functions of coordinates, at one point.
 
-Reuses the series layer of the IIA engine C7/J (branch c7/background-eval, read-only: Basis, FExpand, fmul,
-fbder, fbmul, fmatmul, fcovariant); nothing there is edited.  The folder that contains `C7/` is found by _find_c7j()
-(env C7J_ROOT first).  Extended precision: Point(..., dps=k) (see iibj/prec.py).
+Reuses the series layer of the IIA engine C7/J (Basis, FExpand, fmul, fbder, fbmul, fmatmul, fcovariant).
+The folder that contains `C7/` is found by _find_c7j() (env C7J_ROOT first).  Extended precision: Point(..., dps=k)
+(see iibj/prec.py); the zero tests of the series layer are given the working threshold FL.TOL in every call.
 
 A background (class Background below, sympy expressions):
     coordinates : ten symbols, time first if Lorentzian
@@ -393,8 +393,8 @@ class Point:
                 delta[k] = dd
         X = dict(C0)
         for _ in range(N if delta else 0):
-            Z = FL.fmatmul(B, C0, FL.fmatmul(B, delta, X, N), N)
-            acc = FL.Sum()
+            Z = FL.fmatmul(B, C0, FL.fmatmul(B, delta, X, N, FL.TOL), N, FL.TOL)
+            acc = FL.Sum(FL.TOL)
             for k, v in C0.items():
                 acc.add(k, v)
             for k, v in Z.items():
@@ -408,7 +408,7 @@ class Point:
             out = FL.fbder(B, series[None, :], self.place[c], n)[0]
             return out if out.any() else None
         self._d = d
-        lower = FL.Sum()
+        lower = FL.Sum(FL.TOL)
         for k in range(10):
             for a in range(10):
                 for b in range(a, 10):
@@ -421,7 +421,7 @@ class Point:
         by_k = {}
         for (k, a, b), s in lower.items():
             by_k.setdefault(k, []).append((a, b, s))
-        gam = FL.Sum()
+        gam = FL.Sum(FL.TOL)
         for (m, k), g in hinv.items():
             for a, b, s in by_k.get(k, ()):
                 t = FL.fmul(B, g, s, N - 1)
@@ -434,7 +434,7 @@ class Point:
             self.gamma.setdefault(a, []).append((m, b, s))
         self.fields = {}
         n = N - 2
-        up = FL.Sum()
+        up = FL.Sum(FL.TOL)
         for (e, dd, b), s in gam.items():
             for c in range(10):
                 t = d(s, c, N - 1)
@@ -453,7 +453,7 @@ class Point:
         by_e = {}
         for (e, b, c, dd), s in up.items():
             by_e.setdefault(e, []).append((b, c, dd, s))
-        low = FL.Sum()
+        low = FL.Sum(FL.TOL)
         for (a, e), g in h.items():
             for b, c, dd, s in by_e.get(e, ()):
                 low.add((a, b, c, dd), FL.fmul(B, g, s, n))
@@ -552,7 +552,7 @@ class Point:
                         ns.append(size[rows] * abs(E[mu, a]))
             # companion repository: C7/J here is the 30 Nov version, whose fcombine takes the size per coefficient
             # ([rows, coefficients]); iibj was written against the earlier one (size per row).  One column here.
-            keys, data, size = FL.fcombine(np.concatenate(nk), np.concatenate(nd), np.concatenate(ns)[:, None])
+            keys, data, size = FL.fcombine(np.concatenate(nk), np.concatenate(nd), np.concatenate(ns)[:, None], FL.TOL)
             size = size[:, 0]
         values = data[:, 0]
         keep = np.abs(values) > FL.TOL * size
@@ -581,7 +581,7 @@ class Point:
             data = np.stack([v[:B.count[top]] for v in comp.values()])
             if self.dps is None:
                 data = data.astype(np.complex128)
-            keys, data, size = FL.fcombine(keys, data, FL.rows_size(data))
+            keys, data, size = FL.fcombine(keys, data, FL.rows_size(data), FL.TOL)
             q = CHARGE[name]
             empty = np.zeros(0, np.complex128) if self.dps is None else np.zeros(0, dtype=object)
             for nd in range(top + 1):
@@ -596,14 +596,14 @@ class Point:
                         break
                     continue
                 m = top - nd                                              # the series are valid to degree m here
-                k2, d2, s2 = FL.fcovariant(B, keys, data, size, rank + nd, m, self.gamma, self.place, 0)
+                k2, d2, s2 = FL.fcovariant(B, keys, data, size, rank + nd, m, self.gamma, self.place, 0, FL.TOL)
                 if q and self.Qs:                                         # D = nabla - i q Q
                     pk, pd = [k2], [d2]
                     for c, Qc in self.Qs.items():
                         pk.append((keys << np.int64(4)) | c)
                         pd.append(-1j * q * FL.fbmul(B, data, Qc, m - 1))
                     blk = np.concatenate(pd)
-                    k2, d2, s2 = FL.fcombine(np.concatenate(pk), blk, FL.rows_size(blk))
+                    k2, d2, s2 = FL.fcombine(np.concatenate(pk), blk, FL.rows_size(blk), FL.TOL)
                 keys, data, size = k2, d2, s2
         return out
 
