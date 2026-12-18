@@ -9,7 +9,11 @@ is badly conditioned), so near the AdS boundary the computed value is noise. Wit
 Thresholds: every 'this sum cancelled to roundoff, set it to zero' threshold of the double code (C7/J FL.TOL, the
 contraction's ZERO_TOL and LEAF_NOISE, the Weyl and F5^8 cuts) is scaled by unit(dps) / unit(None), so it sits at
 the same distance above the working roundoff.  Inside `working(dps)` these module constants are set; outside they
-are the double values (nothing changes for dps=None).
+are the double values (nothing changes for dps=None).  The series layer of C7/J takes its threshold as an argument
+whose default was fixed when C7/J was imported, so iibj.letters passes FL.TOL in every call.
+
+Error estimate: inside `working(dps)` the contraction carries the letters' error allowance apart from the magnitudes
+(contract.EXCESS), because 10^-dps times a magnitude cannot be added to that magnitude in doubles.
 """
 import contextlib
 
@@ -45,17 +49,18 @@ def working(dps):
     FL, C = _modules()
     if not _BASE:
         _BASE.update(FL_TOL=FL.TOL, ZERO_TOL=C.ZERO_TOL, LEAF_NOISE=C.LEAF_NOISE, C_TOL=C.TOL)
-    saved = (FL.TOL, C.ZERO_TOL, C.LEAF_NOISE, C.TOL, mpmath.mp.prec)
+    saved = (FL.TOL, C.ZERO_TOL, C.LEAF_NOISE, C.TOL, mpmath.mp.prec, C.EXCESS)
     s = scale(dps)
     FL.TOL = _BASE['FL_TOL'] * s
     C.ZERO_TOL = _BASE['ZERO_TOL'] * s
     C.LEAF_NOISE = _BASE['LEAF_NOISE'] * s
     C.TOL = _BASE['C_TOL'] * s
+    C.EXCESS = True
     mpmath.mp.dps = dps
     try:
         yield
     finally:
-        FL.TOL, C.ZERO_TOL, C.LEAF_NOISE, C.TOL, mpmath.mp.prec = saved
+        FL.TOL, C.ZERO_TOL, C.LEAF_NOISE, C.TOL, mpmath.mp.prec, C.EXCESS = saved
 
 
 def number(e, dps):

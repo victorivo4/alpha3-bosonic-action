@@ -326,7 +326,11 @@ def evaluate(letters, srcs, lorentzian=True, log=None, macro8=True):
 #                                         |coordinate component| x |frame vectors|); cond = loss of digits in the LDL
 #                                         pivots of the frame (1 for a diagonal metric, 1/sin^2 near a T11 pole)
 # + (extended precision only) 2^-52 |L|: the final rounding of the mp total to complex doubles
-# u = unit roundoff of the working precision.  Calibrated in tests/d3_boundary.py and tests/precision_t11.py.
+# u = unit roundoff of the working precision.  Calibrated in tests_iibj/d3_boundary.py, precision_t11.py and
+# precision_dps.py.
+# In extended precision the allowance (u = 10^-dps) is far below the spacing of the doubles that hold the magnitudes,
+# so emag - magnitude is carried as a quantity of its own from the leaves on (contract.EXCESS) instead of being
+# formed at the end, where it would be zero.
 ERROR_FACTOR = 1.0
 LETTER_FACTOR = 1.0
 
@@ -344,7 +348,7 @@ def _evaluate(letters, srcs, lorentzian, log, macro8, dps):
     def leaf(key, ix, v, size=None):
         t = S.T(ix, v)
         allow = LETTER_FACTOR * u * cond[None, :] * (np.asarray(size, dtype=np.float64).reshape(t.mag.shape) if size is not None and np.size(size) == t.mag.size else t.mag)
-        t.emag = t.mag + allow                     # leaf error allowance (frame conditioning included via the sizes)
+        t.emag = allow if S.EXCESS else t.mag + allow   # leaf error allowance (frame conditioning included via the sizes)
         return t
     TEN = {k: leaf(k, ix, v, sizes.get(k)) for k, (ix, v) in letters.items()}
     present = {k[0] for k, (ix, v) in letters.items() if len(v)}
@@ -403,7 +407,7 @@ def _evaluate(letters, srcs, lorentzian, log, macro8, dps):
                 ac = abs(complex(cc if not isinstance(v, int) else PR.coefficient(c, None)))
                 magacc = magacc + ac * vm
                 if ve is not None:
-                    errlet = errlet + ac * np.maximum(ve - vm, 0)
+                    errlet = errlet + ac * (ve if S.EXCESS else np.maximum(ve - vm, 0))
         st['seconds'] = round(time.time() - t0, 2)
         absacc = np.asarray(absacc).astype(np.float64) if not isinstance(absacc, float) else absacc
         st['abs_sum'] = absacc if isinstance(absacc, float) else absacc.tolist()
