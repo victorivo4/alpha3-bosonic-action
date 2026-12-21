@@ -24,7 +24,8 @@ gates ALL PASS (screw 2835/2, AdS4 x CP3 -442368 with every sector equal to the 
 check_program ALL EQUAL; blackbrane 8640.000000001863 (the 1.9e-9 is the roundoff of the scheme-U cancellation, the same
 number as in the original build). Further tests: `python3 -B -m C7.J.gates_c10` (C10 against C7 on solutions, 6 min),
 `python3 -B -m C7.J.tests_fixes --quick`, and in `tests_iibj/`: `unit_letters.py` (Bianchi identities, commutators;
-1e-15), `unit_eps.py`, `selfdual_f5.py`, `b48_sparse.py`, `d3_boundary.py`, `precision_t11.py`, `bb_points.py`,
+1e-15), `unit_eps.py`, `selfdual_f5.py`, `b48_sparse.py`, `d3_boundary.py`, `precision_t11.py`, `precision_dps.py`
+(the error estimate in extended precision, 20 to 50 digits, near a coordinate pole), `bb_points.py`,
 `integrate_restart.py`. Run for this version: `unit_letters`, `unit_eps` (2e-15), `selfdual_f5`, `b48_sparse` and
 `precision_t11` pass.
 

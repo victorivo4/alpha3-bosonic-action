@@ -12,6 +12,13 @@ TOL = 1e-13
 # a value below ZERO_TOL * magnitude is a cancellation to roundoff level and is set to exactly zero, per column
 LEAF_NOISE = 1e-14
 ZERO_TOL = 1e-10
+# How the error magnitude T.emag is carried (prec.working sets EXCESS in extended precision):
+#   EXCESS False (doubles): emag = the magnitude with every leaf replaced by |leaf| + its error allowance; the effect
+#       of the leaves' errors is emag - mag.
+#   EXCESS True (extended precision): emag = that difference itself, carried apart from mag.  There the allowance is
+#       far below the spacing of the doubles that hold mag, so mag + allowance would round back to mag and the
+#       difference would be lost.
+EXCESS = False
 
 
 class T:
@@ -30,8 +37,8 @@ class T:
                 a = a.astype(np.float64)
             mag = a + LEAF_NOISE * (a.max(axis=0) if len(a) else 0)
         self.mag = np.asarray(mag, dtype=np.float64).reshape(self.val.shape)
-        # optional error magnitude: sum of products of (|leaf| + leaf error allowance), carried like mag; used only for
-        # error estimates (never for the zero cuts, so values do not depend on it)
+        # optional error magnitude: sum of products of (|leaf| + leaf error allowance), carried like mag (or its excess
+        # over mag, see EXCESS); used only for error estimates (never for the zero cuts, so values do not depend on it)
         self.emag = None if emag is None else np.asarray(emag, dtype=np.float64).reshape(self.val.shape)
 
     @classmethod
@@ -58,6 +65,12 @@ def _key(idx):
     for j in range(idx.shape[1]):
         k = k * D + idx[:, j]
     return k
+
+
+def _emul(ma, ea, mb, eb):
+    """error magnitude of a product: magnitudes ma, mb with error magnitudes ea, eb.  As excesses (EXCESS):
+    (ma + ea)(mb + eb) - ma mb, written out so that no difference of nearly equal numbers is taken."""
+    return ea * mb + ma * eb + ea * eb if EXCESS else ea * eb
 
 
 def _dedupe(idx, val, mag, emag=None):
@@ -119,8 +132,9 @@ def join(a, la, b, lb):
         off = np.arange(cnt.sum()) - np.repeat(np.cumsum(cnt) - cnt, cnt)
         ib = o[np.repeat(lo, cnt) + off]
     val = a.val[ia] * b.val[ib]
-    mag = a.mag[ia] * b.mag[ib]
-    emag = a.emag[ia] * b.emag[ib] if (a.emag is not None and b.emag is not None) else None
+    ma, mb = a.mag[ia], b.mag[ib]
+    mag = ma * mb
+    emag = _emul(ma, a.emag[ia], mb, b.emag[ib]) if (a.emag is not None and b.emag is not None) else None
     if sh:
         nz = (a.idx[ia][:, pa] == 0).sum(axis=1)
         if val.dtype == object:              # integer signs: an mpmath number times a double is a conversion
@@ -155,21 +169,22 @@ def join_distinct(a, la, b, lb):
     """join of two open parts (no shared labels) keeping rows whose indices are pairwise different."""
     na, nb = len(a.val), len(b.val)
     # bitmask of the indices used by each row
-    ma = np.bitwise_or.reduce(np.left_shift(1, a.idx), axis=1) if a.idx.shape[1] else np.zeros(na, np.int64)
-    mb = np.bitwise_or.reduce(np.left_shift(1, b.idx), axis=1) if b.idx.shape[1] else np.zeros(nb, np.int64)
+    mask_a = np.bitwise_or.reduce(np.left_shift(1, a.idx), axis=1) if a.idx.shape[1] else np.zeros(na, np.int64)
+    mask_b = np.bitwise_or.reduce(np.left_shift(1, b.idx), axis=1) if b.idx.shape[1] else np.zeros(nb, np.int64)
     outi, outv, outm, oute = [], [], [], []
     track = a.emag is not None and b.emag is not None
     step = max(1, int(4e6 // max(1, nb)))
     for s0 in range(0, na, step):
         blk = slice(s0, min(na, s0 + step))
-        ok = (ma[blk, None] & mb[None, :]) == 0
+        ok = (mask_a[blk, None] & mask_b[None, :]) == 0
         ia, ib = np.nonzero(ok)
         ia = ia + s0
         outi.append(np.concatenate([a.idx[ia], b.idx[ib]], axis=1))
         outv.append(a.val[ia] * b.val[ib])
-        outm.append(a.mag[ia] * b.mag[ib])
+        ma, mb = a.mag[ia], b.mag[ib]
+        outm.append(ma * mb)
         if track:
-            oute.append(a.emag[ia] * b.emag[ib])
+            oute.append(_emul(ma, a.emag[ia], mb, b.emag[ib]))
     idx = np.concatenate(outi) if outi else np.zeros((0, a.idx.shape[1] + b.idx.shape[1]), np.int64)
     val = np.concatenate(outv) if outv else np.zeros((0, a.val.shape[1]), np.complex128)
     mag = np.concatenate(outm) if outm else np.zeros((0, a.val.shape[1]))
@@ -202,7 +217,8 @@ def contract_mag(factors, eps=None):
 
 def contract_full(factors, eps=None):
     """-> value, magnitude, error magnitude (the magnitude with every leaf replaced by |leaf| + its error allowance
-    T.emag; None if a leaf has no emag).  emag - mag bounds, to first order, the effect of the leaves' errors."""
+    T.emag; None if a leaf has no emag).  emag - mag bounds, to first order, the effect of the leaves' errors; with
+    EXCESS the leaves' emag are the allowances themselves and the third value is that difference."""
     items = []
     eset = set(eps) if eps is not None else set()
     for t, l in factors:
@@ -212,7 +228,7 @@ def contract_full(factors, eps=None):
         items.append((t2, l2))
     total = 1
     tmag = 1.0
-    temag = 1.0 if all(t.emag is not None for t, _ in factors) else None
+    temag = (0.0 if EXCESS else 1.0) if all(t.emag is not None for t, _ in factors) else None
     open_parts = []
     while items:
         cur, lc = items.pop(min(range(len(items)), key=lambda i: len(items[i][0].val)))
@@ -234,9 +250,9 @@ def contract_full(factors, eps=None):
                 return 0, 0, 0
             tv, tm = cur.val.sum(axis=0), cur.mag.sum(axis=0)
             total = total * np.where(_absf(tv) > ZERO_TOL * tm, tv, 0)
-            tmag = tmag * tm
             if temag is not None:
-                temag = temag * cur.emag.sum(axis=0) if cur.emag is not None else None
+                temag = _emul(tmag, temag, tm, cur.emag.sum(axis=0)) if cur.emag is not None else None
+            tmag = tmag * tm
     if eps is None:
         assert not open_parts
         return total, tmag, temag
@@ -256,7 +272,7 @@ def contract_full(factors, eps=None):
     ev = (cur.val * sg[:, None]).sum(axis=0)
     em = (cur.mag * np.abs(sg)[:, None]).sum(axis=0)
     ev = np.where(_absf(ev) > ZERO_TOL * em, ev, 0)
-    eem = None if (temag is None or cur.emag is None) else temag * (cur.emag * np.abs(sg)[:, None]).sum(axis=0)
+    eem = None if (temag is None or cur.emag is None) else _emul(tmag, temag, em, (cur.emag * np.abs(sg)[:, None]).sum(axis=0))
     return (-total if LORENTZIAN else total) * ev, tmag * em, eem
 
 

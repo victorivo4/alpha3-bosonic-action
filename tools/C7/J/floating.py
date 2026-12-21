@@ -138,7 +138,7 @@ def rows_size(block):
     return np.abs(block)
 
 
-def fcovariant(B, keys, data, size, rank, n, gamma, active, r=0):
+def fcovariant(B, keys, data, size, rank, n, gamma, active, r=0, tol=TOL):
     """One covariant derivative (the new index first), valid to degree n - 1; as background.covariant."""
     M1 = B.count[n - 1]
     npairs = int(B.kstart[M1])
@@ -170,11 +170,11 @@ def fcovariant(B, keys, data, size, rank, n, gamma, active, r=0):
                         part_data.append(fbmul(B, data[src[rows]], g, n - 1) * -sign[rows, None])
         if part_keys:
             block = np.concatenate(part_data)
-            out.append(fcombine(np.concatenate(part_keys), block, rows_size(block)))
+            out.append(fcombine(np.concatenate(part_keys), block, rows_size(block), tol))
     if not out:
         return np.zeros(0, dtype=np.int64), np.zeros((0, M1), dtype=data.dtype), np.zeros((0, M1))
     keys, data, size = (np.concatenate([o[j] for o in out]) for j in range(3))
-    return fcombine(keys, data, size) if pieces else (keys, data, size)   # pieces of one direction meet again here
+    return fcombine(keys, data, size, tol) if pieces else (keys, data, size)   # pieces of one direction meet again here
 
 
 def ftrace(B, keys, data, i, j, n, hinv, tol=TOL):
