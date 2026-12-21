@@ -169,14 +169,14 @@ def join_distinct(a, la, b, lb):
     """join of two open parts (no shared labels) keeping rows whose indices are pairwise different."""
     na, nb = len(a.val), len(b.val)
     # bitmask of the indices used by each row
-    ma = np.bitwise_or.reduce(np.left_shift(1, a.idx), axis=1) if a.idx.shape[1] else np.zeros(na, np.int64)
-    mb = np.bitwise_or.reduce(np.left_shift(1, b.idx), axis=1) if b.idx.shape[1] else np.zeros(nb, np.int64)
+    mask_a = np.bitwise_or.reduce(np.left_shift(1, a.idx), axis=1) if a.idx.shape[1] else np.zeros(na, np.int64)
+    mask_b = np.bitwise_or.reduce(np.left_shift(1, b.idx), axis=1) if b.idx.shape[1] else np.zeros(nb, np.int64)
     outi, outv, outm, oute = [], [], [], []
     track = a.emag is not None and b.emag is not None
     step = max(1, int(4e6 // max(1, nb)))
     for s0 in range(0, na, step):
         blk = slice(s0, min(na, s0 + step))
-        ok = (ma[blk, None] & mb[None, :]) == 0
+        ok = (mask_a[blk, None] & mask_b[None, :]) == 0
         ia, ib = np.nonzero(ok)
         ia = ia + s0
         outi.append(np.concatenate([a.idx[ia], b.idx[ib]], axis=1))

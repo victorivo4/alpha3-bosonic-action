@@ -2416,7 +2416,7 @@ e055ef43c2a124401f5ff8db711fc5d4  tools/action_pdf/make_pdf_iib.py
 45a1c29ff754c0c16dd5b0e9516fd555  tools/iibj/README.md
 d41d8cd98f00b204e9800998ecf8427e  tools/iibj/__init__.py
 9d8b96b7c7f7a174b28dbb6ef78deabf  tools/iibj/action.py
-c510e0ab3b64f586010cab48e3216b4b  tools/iibj/contract.py
+217e59baa306b80eb4089a0ac2899743  tools/iibj/contract.py
 ede73aa89b47e57275ae27cf9dd88839  tools/iibj/data/F5x8_D0_U_exact_terms_filing.txt
 30fa1228606afe39b69927ddc76649d6  tools/iibj/export_bundle.py
 97ebcc5b5a2a121d419589b8e17a569c  tools/iibj/integrate.py
@@ -2432,5 +2432,5 @@ ede73aa89b47e57275ae27cf9dd88839  tools/iibj/data/F5x8_D0_U_exact_terms_filing.t
 7d9bbee5c5c4d847d01d7f974491959f  tools/tests_iibj/precision_dps.py
 b7e578d2c06f1da51481d183f8cc1d34  tools/tests_iibj/precision_t11.py
 2c3bb1a9798cc738e6ce5a452eb60e5c  tools/tests_iibj/selfdual_f5.py
-5ad72e3b492b9455ab3d69bd6d17f302  tools/tests_iibj/unit_eps.py
+1cdc85b45bedbf48853d05aff3bf9473  tools/tests_iibj/unit_eps.py
 6244c665d93a4b401a2ec564ee7ca55e  tools/tests_iibj/unit_letters.py
